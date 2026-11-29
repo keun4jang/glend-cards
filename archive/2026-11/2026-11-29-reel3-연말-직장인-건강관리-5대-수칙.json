@@ -1,0 +1,106 @@
+{
+  "kind": "reel",
+  "index": "3",
+  "published_kst": "2026-11-29T20:43:25+09:00",
+  "topic": "연말 직장인 건강관리 5대 수칙",
+  "content": {
+    "topic": "연말 직장인 건강관리 5대 수칙",
+    "title": "연말 건강관리 🍷",
+    "cover": {
+      "title": "연말 술자리 가다\n<b>응급실</b> 갑니다"
+    },
+    "scenes": [
+      {
+        "narration": "연말 술자리 가다 응급실 갑니다",
+        "query": "bar counter night",
+        "bg": "https://images.pexels.com/photos/26954008/pexels-photo-26954008.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "영하의 날씨에 잦은 술자리가 겹치면서 <b>심혈관</b> 질환 위험이 급격히 치솟고 있어요.",
+        "query": "winter city street night",
+        "bg": "https://images.pexels.com/photos/19792733/pexels-photo-19792733.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "실내외 급격한 온도 차와 알코올은 혈압을 순식간에 높여 <b>돌연사</b> 위험을 키웁니다.",
+        "query": "thermometer cold weather",
+        "bg": "https://images.pexels.com/photos/10834149/pexels-photo-10834149.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "특히 평소 회식이 잦은 <b>직장인</b>들이라면 이번 연말에 각별한 주의가 필요해요.",
+        "query": "office desk calendar",
+        "bg": "https://images.pexels.com/photos/29509484/pexels-photo-29509484.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "급격한 한파 속 음주는 치료 골든타임을 놓치면 최대 <b>사망</b>에 이를 수 있습니다.",
+        "query": "hospital emergency entrance",
+        "bg": "https://images.pexels.com/photos/32768190/pexels-photo-32768190.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "외출할 때는 모자와 목도리로 체온을 철저히 보호하고 과음은 반드시 피해야 해요.",
+        "query": "winter scarf and gloves",
+        "bg": "https://images.pexels.com/photos/31084935/pexels-photo-31084935.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "술을 마실 때는 물을 자주 마시고 <b>12월 31일</b> 연말까지 방심은 금물입니다.",
+        "query": "glass of water closeup",
+        "bg": "https://images.pexels.com/photos/36700933/pexels-photo-36700933.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "숙취 해소에는 이온 음료와 따뜻한 차를 마시고 저장해두고 다시 보세요.",
+        "query": "warm tea cup wooden table",
+        "bg": "https://images.pexels.com/photos/35300053/pexels-photo-35300053.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "오늘부터 연말 술자리는 줄이고 체온을 지켜서 건강하게 한 해를 마무리하세요.",
+        "query": "korean won bills",
+        "share": "→ 술자리 많은 직장인 친구에게 공유",
+        "bg": "https://images.pexels.com/photos/35029028/pexels-photo-35029028.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "outro": true,
+        "narration": "놓치기 쉬운 <b>건강정보</b>, 매일 하나씩 알려드려요. @glend_kr 팔로우하세요!"
+      }
+    ],
+    "follow_cta": "놓치기 쉬운 <b>건강정보</b>, 매일 하나씩 알려드려요. @glend_kr 팔로우하세요!",
+    "share_target": "술자리 많은 직장인 친구",
+    "caption": "영하의 한파와 술자리가 겹치는 연말, 직장인들의 건강을 위협하는 심혈관 질환 비상등이 켜졌습니다.\n\n급격한 온도 차와 음주는 혈압을 급등시켜 돌연사 위험을 높이기 때문에 각별한 주의가 필요해요. 외출 시 체온을 철저히 보호하고 과음은 피하는 것이 상책입니다.\n\n특히 차가운 야외에서 잠드는 행동은 체온을 급격히 떨어뜨려 매우 위험합니다.\n\n이번 연말 건강하게 보내기 위해 꼭 지켜야 할 수칙들을 확인해 보세요.\n\n📌 매일 놓치기 쉬운 건강 꿀팁만 골라 올립니다 → @glend_kr\n\n📤 술자리 많은 직장인 친구에게 보내주세요\n\n#연말건강관리 #직장인건강 #심혈관질환 #한파대비 #건강관리꿀팁\n\n🎵 Music: Easy Lemon – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "factcheck": {
+      "mode": "ungrounded",
+      "verdict": "ok",
+      "reason": "",
+      "sources": [],
+      "applied": []
+    },
+    "length_variant": "mid"
+  },
+  "length_variant": "mid",
+  "article": {
+    "title": "연말 직장인 건강관리 5대 수칙, 한파 속 술자리 주의할 점",
+    "description": "영하의 한파와 잦은 술자리가 겹치는 연말, 직장인들의 심혈관 질환 위험을 예방하는 5가지 건강관리 수칙을 안내합니다.",
+    "keywords": [
+      "연말 건강관리",
+      "직장인 건강",
+      "심혈관 질환 예방",
+      "한파 음주 위험",
+      "숙취 해소법"
+    ],
+    "body_markdown": "영하의 한파와 잦은 술자리가 겹치는 연말에는 직장인들의 건강에 비상등이 켜집니다. 급격한 실내외 온도 차와 알코올 섭취는 혈압을 순식간에 높여 돌연사 위험을 키울 수 있으므로 각별한 주의가 필요합니다. 특히 회식이 잦은 직장인이라면 치료 골든타임을 놓칠 경우 치명적일 수 있는 심혈관 질환을 예방하기 위해 철저한 대비가 요구됩니다.\n\n## 연말 한파와 음주가 위험한 이유\n\n겨울철에는 영하의 추운 날씨로 인해 우리 몸의 혈관이 수축하고 혈압이 자연스럽게 상승합니다. 이 상태에서 술을 마시면 알코올이 혈관을 확장시켰다가 다시 급격하게 수축시키는 과정을 반복하게 만듭니다. 여기에 실내외의 급격한 온도 차까지 더해지면 혈압이 순식간에 요동치면서 심근경색이나 뇌졸중 등 심혈관 질환의 위험이 급격히 치솟습니다. 특히 평소 피로가 누적된 직장인들은 이러한 신체 변화에 대응하는 능력이 떨어져 더욱 위험할 수 있습니다.\n\n## 외출 시 철저한 체온 보호 방법\n\n추운 날씨 속 외출은 체온을 급격히 떨어뜨려 건강을 위협하는 주요 요인입니다. 따라서 외출할 때는 모자와 목도리, 장갑 등을 활용하여 신체 노출 부위를 최소화하고 체온을 철저히 보호해야 합니다. 특히 차가운 야외에서 장시간 머물거나 잠드는 행동은 체온을 급격히 떨어뜨려 생명이 위험해질 수 있으므로 절대 피해야 합니다. 출퇴근길이나 외출 시에는 방한 용품을 반드시 착용하여 급격한 체온 저하를 막아야 합니다.\n\n## 술자리에서 반드시 지켜야 할 수칙\n\n연말 모임을 피할 수 없다면 과음을 반드시 피하는 것이 상책입니다. 술을 마실 때는 알코올 분해를 돕고 탈수를 막기 위해 물을 자주 마시는 것이 좋습니다. 술잔을 기울이더라도 마시는 양을 스스로 조절하고, 폭음을 유도하는 분위기는 피해야 합니다. 12월 31일 연말까지 이어지는 모임 속에서도 방심하지 않고 절주하는 습관이 건강을 지키는 가장 확실한 방법입니다.\n\n## 숙취 해소와 올바른 회복 방법\n\n과음한 다음 날에는 알코올로 인해 손상된 신체 컨디션을 빠르게 회복시키는 것이 중요합니다. 숙취를 해소할 때는 이온 음료를 마셔 부족한 수분과 전해질을 보충하거나, 따뜻한 차를 마셔 속을 진정시키는 것이 도움이 됩니다. 해장을 위해 자극적이거나 기름진 음식을 찾기보다는 소화가 잘 되고 영양분이 풍부한 가벼운 식사를 선택하는 것이 무리한 신체에 부담을 줄이는 방법입니다.\n\n## 연말 건강관리를 위한 실천 제안\n\n오늘부터라도 연말 술자리는 과감하게 줄이고, 내 몸을 지키는 생활 수칙을 실천해야 합니다. 늦은 시간까지 이어지는 술자리를 자제하고 충분한 수면과 휴식을 취하는 것이 중요합니다. 주변 직장인 동료들이나 친구들과 함께 건강 정보를 공유하고, 이번 연말만큼은 안전하고 건강하게 한 해를 마무리할 수 있도록 서로 독려하는 태도가 필요합니다.\n\n## 자주 묻는 질문\n\nQ. 영하의 날씨에 음주가 왜 특히 위험한가요?\nA. 영하의 날씨와 알코올은 모두 혈관과 혈압에 큰 영향을 줍니다. 추위로 수축된 혈관에 알코올이 들어가면 혈압이 급등하여 심혈관 질환이나 돌연사 위험을 높이기 때문입니다.\n\nQ. 숙취 해소에 가장 도움이 되는 방법은 무엇인가요?\nA. 이온 음료를 통해 수분과 전해질을 보충하거나 따뜻한 차를 마셔 신진대사를 돕는 것이 좋습니다. 과도한 해장 음식은 오히려 위장에 부담을 줄 수 있으므로 주의해야 합니다.",
+    "factcheck": {
+      "mode": "ungrounded",
+      "verdict": "ok",
+      "reason": "",
+      "sources": [],
+      "applied": []
+    },
+    "chars": 1642
+  },
+  "meta": {
+    "hook_clip_sec": 3.55,
+    "total_sec": 51.9,
+    "scene_count": 10,
+    "length_variant": "mid",
+    "hook_text": "연말 술자리 가다 응급실 갑니다",
+    "ig_media_id": "18117003017132672"
+  },
+  "published": true
+}
