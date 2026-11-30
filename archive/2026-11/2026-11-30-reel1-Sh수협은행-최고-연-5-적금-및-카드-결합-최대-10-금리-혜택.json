@@ -1,0 +1,115 @@
+{
+  "kind": "reel",
+  "index": "1",
+  "published_kst": "2026-11-30T22:13:31+09:00",
+  "topic": "Sh수협은행 최고 연 5% 적금 및 카드 결합 최대 10% 금리 혜택",
+  "content": {
+    "topic": "Sh수협은행 최고 연 5% 적금 및 카드 결합 최대 10% 금리 혜택",
+    "source_no": 16,
+    "title": "💰 고금리 적금",
+    "cover": {
+      "title": "금리 5% 적금\n최대 <b>10%</b> 받기"
+    },
+    "scenes": [
+      {
+        "narration": "적금 이자 10% 못 받으면 손해입니다",
+        "query": "korean won bills calculator",
+        "bg": "https://images.pexels.com/photos/6927368/pexels-photo-6927368.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "최근 <b>Sh수협은행</b>에서 최고 연 5% 금리를 주는 특판 적금 상품을 새롭게 출시했어요.",
+        "query": "bankbook and pen desk",
+        "bg": "https://images.pexels.com/photos/7012252/pexels-photo-7012252.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "기본 금리에 특정 조건을 모두 채우면 최고 연 <b>5%</b> 이자를 받을 수 있는 고금리 상품이에요.",
+        "query": "online banking phone screen",
+        "bg": "https://images.pexels.com/photos/7621358/pexels-photo-7621358.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "가입 대상은 만 <b>19세</b> 이상 개인 고객이라면 별도의 복잡한 제한 없이 가입할 수 있어 편리해요.",
+        "query": "application form desk",
+        "bg": "https://images.pexels.com/photos/9870155/pexels-photo-9870155.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "여기에 수협 <b>신용카드</b> 이용 실적 조건을 더하면 최대 10%까지 금리를 뻥튀기할 수 있어요.",
+        "query": "korean won cash desk",
+        "bg": "https://images.pexels.com/photos/20157487/pexels-photo-20157487.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "가입은 가까운 <b>수협은행</b> 영업점을 방문하거나 파트너뱅크 앱을 통해 모바일로 바로 신청하면 돼요.",
+        "query": "smartphone bank app screen",
+        "bg": "https://images.pexels.com/photos/6969809/pexels-photo-6969809.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "판매 한도가 소진되면 조기 종료될 수 있으니 <b>12월 31일</b> 연말이 가기 전에 서둘러야 해요.",
+        "query": "calendar and pen closeup",
+        "bg": "https://images.pexels.com/photos/6823398/pexels-photo-6823398.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "조건만 맞으면 최대 <b>10%</b> 금리, 저장해두고 오늘 바로 가입해서 이자 꽉 채워 받으세요.",
+        "query": "korean won bills pile",
+        "share": "→ 적금 가입하려는 친구에게 공유",
+        "bg": "https://images.pexels.com/photos/31513716/pexels-photo-31513716.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "outro": true,
+        "narration": "놓치기 아까운 <b>금융상품</b> 소식, 매일 하나씩 알려드려요. @glend_kr 팔로우하세요!"
+      }
+    ],
+    "follow_cta": "놓치기 아까운 <b>금융상품</b> 소식, 매일 하나씩 알려드려요. @glend_kr 팔로우하세요!",
+    "share_target": "적금 가입하려는 친구",
+    "caption": "연말 갈 곳 잃은 목돈이 있다면 주목하세요!\n\nSh수협은행에서 최고 연 5% 금리를 주는 특판 적금 상품을 내놓았습니다. 여기에 지정 신용카드 이용 실적 조건을 더하면 무려 최대 10%까지 금리 혜택을 챙길 수 있어요.\n\n만 19세 이상이라면 누구나 모바일 앱이나 영업점을 통해 가입할 수 있지만, 한도가 정해져 있어 조기 종료될 수 있으니 서두르셔야 합니다.\n\n📌 매일 놓치기 쉬운 금융·재테크 정보만 골라 올립니다 → @glend_kr\n\n📤 적금 가입하려는 친구에게 보내주세요\n\n#수협은행 #고금리적금 #재테크 #적금추천 #금융정보\n\n📰 기사 출처: 리드경제\n\n🎵 Music: Easy Lemon – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "factcheck": {
+      "mode": "ungrounded",
+      "verdict": "fixed",
+      "reason": "",
+      "sources": [],
+      "applied": [
+        {
+          "id": "s4",
+          "wrong": "누구나 조건 없이",
+          "fix": "별도의 복잡한 제한 없이",
+          "why": "사실이 아닌 단정(누구나 조건 없이) 완화"
+        }
+      ]
+    },
+    "news": {
+      "title": "Sh수협은행, 최고 연 5% 적금 돌아왔다…카드 혜택 더하면 최대 10%",
+      "source": "리드경제",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IM19aWEp1RlZfXzVUQ3ZmM05uZzZSdGhMSWRYQzhOUk1ub3phdGF5ZGtTLV9Pc1JzUzdXU1FKcW5XckRjRjFENVRmWjlsdVV6a05nYzllQ3VJdVhLamg0a1EzcERuTXJTbUd0dW9kWG8?oc=5",
+      "capture": "output/reel1/news.png"
+    },
+    "length_variant": "mid"
+  },
+  "length_variant": "mid",
+  "article": {
+    "title": "Sh수협은행 최대 10% 적금 가입 조건과 신청 방법",
+    "description": "Sh수협은행의 최고 연 5% 특판 적금과 카드 결합 최대 10% 금리 혜택의 조건, 신청 방법, 주의사항을 정리했습니다.",
+    "keywords": [
+      "Sh수협은행",
+      "수협은행 적금",
+      "최대 10퍼센트 적금",
+      "고금리 특판 적금",
+      "수협은행 금리 혜택"
+    ],
+    "body_markdown": "최근 Sh수협은행에서 최고 연 5% 금리를 제공하는 특판 적금 상품을 새롭게 출시했습니다. 여기에 특정 신용카드 이용 실적 조건을 충족할 경우 최대 연 10%까지 금리 혜택을 확대할 수 있어 연말 목돈을 운용하려는 금융 소비자들의 관심을 받고 있습니다. 만 19세 이상 개인 고객이라면 복잡한 제한 없이 가입할 수 있으나, 한도 소진 시 조기 종료될 수 있으므로 정확한 조건을 확인하고 서둘러야 합니다.\n\n## 누가 가입할 수 있나요\n\n이번 Sh수협은행 특판 적금은 가입 대상을 비교적 넓게 설정하여 접근성을 높였습니다.\n\n- 연령 기준: 만 19세 이상 개인 고객\n- 가입 제한: 별도의 복잡한 가입 제한이 없어 성인이라면 누구나 대상에 포함됩니다.\n- 대상 여부 확인: 개인의 금융 거래 상황이나 기존 수협은행 이용 여부에 따른 세부 제한 사항은 영업점 및 공식 앱을 통해 최종 확인이 필요합니다.\n\n## 금리 혜택은 얼마나 되나요\n\n기본 금리와 우대 조건을 모두 충족했을 때 적용받을 수 있는 금리 구조는 다음과 같습니다.\n\n- 기본 금리 및 조건 충족 시: 최고 연 5% 금리 제공\n- 카드 결합 혜택: 지정된 수협 신용카드 이용 실적 조건을 달성할 경우 최대 연 10%까지 금리 혜택 적용 가능\n\n금리 혜택을 온전히 받기 위해서는 신용카드 이용 실적 등 추가 조건을 정확히 이해하고 달성해야 합니다. 세부 우대 조건과 카드 사용 실적 산정 기준은 상품 안내장을 통해 반드시 확인하시기 바랍니다.\n\n## 어떻게 신청하나요\n\n상품 가입은 본인의 편의에 따라 오프라인 영업점 방문 또는 모바일 비대면 채널을 통해 진행할 수 있습니다.\n\n- 모바일 신청: Sh수협은행 파트너뱅크 앱을 통해 영업점 방문 없이 비대면으로 즉시 신청할 수 있습니다.\n- 오프라인 신청: 가까운 Sh수협은행 영업점에 방문하여 창구 직원의 안내를 받아 가입할 수 있습니다.\n- 준비물: 모바일 앱 이용 시 본인 명의 스마트폰과 인증서가 필요하며, 영업점 방문 시 신분증을 지참해야 합니다.\n\n## 가입 시 주의할 점은 무엇인가요\n\n고금리 상품의 특성상 몇 가지 유의사항을 사전에 파악하는 것이 중요합니다.\n\n- 판매 한도 소진: 본 특판 상품은 정해진 판매 한도가 있어, 한도가 모두 소진되면 조기 종료될 수 있습니다.\n- 가입 기한: 연말까지 판매가 진행되나 조기 마감 가능성이 있으므로 가입을 고려하고 있다면 일정을 서두르는 것이 좋습니다.\n- 조건 확인: 최고 연 10% 금리는 카드 이용 실적 등 충족해야 하는 조건이 까다로울 수 있으므로 본인의 소비 패턴에 맞는지를 따져봐야 합니다.\n\n## 자주 묻는 질문\n\nQ. 만 19세 미만 미성년자도 가입할 수 있나요?\nA. 본 상품의 가입 대상은 만 19세 이상 개인 고객으로 한정되어 있어 미성년자는 가입이 어렵습니다.\n\nQ. 모바일 앱으로 가입할 때 별도의 서류가 필요한가요?\nA. Sh수협은행 파트너뱅크 앱을 통한 비대면 가입 시 본인 인증 절차를 거치며, 추가 서류 제출 여부는 비대면 프로세스 안내에 따라 진행됩니다.",
+    "factcheck": {
+      "mode": "ungrounded",
+      "verdict": "ok",
+      "reason": "",
+      "sources": [],
+      "applied": []
+    },
+    "chars": 1486
+  },
+  "meta": {
+    "hook_clip_sec": 3.74,
+    "total_sec": 53.4,
+    "scene_count": 9,
+    "length_variant": "mid",
+    "hook_text": "적금 이자 10% 못 받으면 손해입니다",
+    "ig_media_id": "18652724041027150"
+  },
+  "published": true
+}
