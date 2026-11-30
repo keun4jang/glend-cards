@@ -10,6 +10,7 @@ import requests
 import feedparser
 import factcheck
 import cf_image
+import news_capture
 from dotenv import load_dotenv
 from google import genai
 from recent_topics import (avoid_line, get_recent_topics, find_duplicate, dup_correction,
@@ -69,9 +70,12 @@ except Exception as _e:
     print(f"  (뉴스 RSS 수집 실패: {_e})", flush=True)
     feed = feedparser.parse(b"")
 headlines = [e.title for e in feed.entries[:25]]
+# 기사 캡처용(2026-11-30): 제목과 같은 순서의 기사 주소·매체명
+news_items = [{"title": e.title, "link": getattr(e, "link", ""),
+               "source": (getattr(e, "source", None) or {}).get("title", "")} for e in feed.entries[:25]]
 print(f"  뉴스 {len(headlines)}개 확보\n")
 
-news_text = "\n".join(f"- {h}" for h in headlines)
+news_text = "\n".join(f"{i}. {h}" for i, h in enumerate(headlines, 1))
 
 # 2) 카테고리별 페르소나
 if CATEGORY == "health":
@@ -232,6 +236,7 @@ PROMPT = f"""
 반드시 아래 JSON 형식으로만 답해. 다른 설명 금지.
 {{
   "topic": "네가 고른 주제",
+  "source_no": 주제의 바탕이 된 뉴스 제목의 번호(위 목록의 숫자 하나),
   "title": "화면 상단 고정 제목(8자 이내 + 이모지)",
   "cover": {{ "title": "1줄\\n2줄(한 줄 6자 이내, <b>포인트</b> 포함)" }},
   "scenes": [
@@ -683,6 +688,25 @@ FOLLOW_FALLBACK = {
 }[CATEGORY]
 
 
+def pick_news(d):
+    """대본의 바탕이 된 기사 — 모델이 준 번호를 쓰되, 주제와 너무 동떨어지면(번호 착오) 쓰지 않는다."""
+    try:
+        item = news_items[int(d.get("source_no")) - 1]
+    except Exception:
+        return None
+    if not item.get("link"):
+        return None
+    norm = lambda t: re.sub(r"[^0-9A-Za-z가-힣]", "", t or "")
+    a = norm(news_capture.clean_title(item["title"])[0])
+    b = norm(d.get("topic", "")) + norm(" ".join(sc.get("narration", "") for sc in d.get("scenes", [])[:4]))
+    grams = {a[i:i + 2] for i in range(len(a) - 1)}
+    hit = sum(1 for g in grams if g in b)
+    if not grams or hit / len(grams) < 0.25:
+        print(f"  [기사 캡처] 번호 {d.get('source_no')} 기사가 주제와 안 맞아 건너뜀: {item['title'][:40]}", flush=True)
+        return None
+    return item
+
+
 def follow_narration(d):
     cta = (d.get("follow_cta") or "").strip()
     if not cta or "<b>" not in cta:
@@ -710,6 +734,18 @@ if True:
     n = len(data["scenes"])
     data["scenes"].append({"outro": True, "narration": follow_narration(data)})
     print(f"  scene{n+1}(아웃트로): 로고 + 팔로우 멘트(자막 없음)")
+
+    # 실제 기사 화면 캡처(2026-11-30) — 첫 장면에 "진짜 기사"를 보여 준다. 실패하면 사진 배경 그대로.
+    news = pick_news(data)
+    data.pop("news", None)
+    if news and os.getenv("REEL_NEWS_CAPTURE", "true").strip().lower() != "false":
+        cap_path = f"output/reel{POST_INDEX}/news.png"
+        if news_capture.capture(news["link"], news["title"], os.path.join(os.path.dirname(os.path.abspath(__file__)), cap_path)):
+            head, src = news_capture.clean_title(news["title"])
+            src = news.get("source") or src
+            data["news"] = {"title": head, "source": src, "link": news["link"], "capture": cap_path}
+            if src:
+                data["caption"] = data.get("caption", "").rstrip() + f"\n\n📰 기사 출처: {src}"
 
     # 배경음악 크레딧(CC BY 4.0) — 캡션에 자동 표기
     data["caption"] = data.get("caption", "").rstrip() + \

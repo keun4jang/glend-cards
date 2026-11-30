@@ -77,6 +77,27 @@
     background: linear-gradient(180deg, rgba(0,0,0,0.42) 0%, rgba(0,0,0,0.58) 45%, rgba(0,0,0,0.80) 100%);
   }
 
+  /* 후킹 + 실제 기사 캡처(2026-11-30) — 위에 기사 카드, 아래에 후킹 문구.
+     인스타 가림 영역(위 250px·아래 420px)을 피해 280~1480px 안에 둔다. */
+  .hook.news { flex-direction: column; justify-content: flex-start; padding: 290px 90px 0; }
+  .hook.news.photo { background: linear-gradient(180deg, rgba(0,0,0,0.62) 0%, rgba(0,0,0,0.74) 50%, rgba(0,0,0,0.88) 100%); }
+  .news-card {
+    position: relative; width: 900px; height: 700px; flex: none; overflow: hidden;
+    border-radius: 28px; background: #fff; transform: rotate(-1.5deg);
+    box-shadow: 0 24px 70px rgba(0,0,0,0.6);
+  }
+  .news-card img { width: 100%; display: block; }
+  .news-card::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 120px;
+    background: linear-gradient(180deg, rgba(255,255,255,0) 0%, #fff 100%);
+  }
+  .news-src {
+    position: absolute; right: 22px; bottom: 18px; z-index: 2;
+    background: #0A0C0D; color: #fff; font-size: 28px; font-weight: 700;
+    padding: 8px 18px; border-radius: 999px;
+  }
+  .hook.news .hook-text { margin-top: 64px; font-size: 88px; line-height: 1.24; }
+
   /* 고정 제목(주제) — 자막 바로 위, 밑줄 강조 헤드라인 */
   .reel-title {
     position: absolute; left: 0; right: 0; top: 33%; z-index: 5;

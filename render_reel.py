@@ -23,6 +23,13 @@ FALLBACK = "https://images.pexels.com/photos/210607/pexels-photo-210607.jpeg"
 TITLE = re.sub(r"<[^>]+>", "", content.get("title") or content.get("topic") or "").strip()
 
 
+# 첫 장면에 깔 실제 기사 캡처(generate_reel.py가 찍어 둔 것). 없으면 예전처럼 사진 배경만.
+_news = content.get("news") or {}
+_news_file = Path(os.getenv("NEWS_CAPTURE_FILE") or (BASE / _news.get("capture", "_none_")))
+NEWS_IMG = _news_file.resolve().as_uri() if _news_file.is_file() else ""
+NEWS_SRC = re.sub(r"<[^>]+>", "", _news.get("source", "")).strip() if NEWS_IMG else ""
+
+
 def strip_notes(text):
     t = re.sub(r'\s*\(\s*\d+\s*자\s*\)\s*$', '', (text or "").strip())
     return t.replace("**", "").replace("__", "")
@@ -113,13 +120,21 @@ async def render():
                 # 회색 단색 배경은 피드에서 로딩 화면처럼 보였다. 사진이 없으면 예전 회색으로 둔다.
                 text = strip_notes(scene.get("narration", ""))
                 await page.goto(TEMPLATE)
-                await page.evaluate("""([logo, txt, bg]) => new Promise((resolve) => {
+                await page.evaluate("""([logo, txt, bg, news, src]) => new Promise((resolve) => {
                     for (const id of ['overlay','subtitle-wrap','outro'])
                         document.getElementById(id).style.display = 'none';
                     const h = document.getElementById('hook');
                     h.style.display = 'flex';
                     document.getElementById('hook-text').innerHTML = txt;
                     document.getElementById('brand-logo').src = logo;
+                    if (news) {
+                        // 실제 기사 화면을 카드로 위에, 후킹 문구를 아래에(2026-11-30)
+                        h.classList.add('news');
+                        const card = document.createElement('div');
+                        card.className = 'news-card';
+                        card.innerHTML = `<img src="${news}">` + (src ? `<span class="news-src">${src} 보도</span>` : '');
+                        h.insertBefore(card, h.firstChild);
+                    }
                     const b = document.getElementById('bg');
                     if (!bg) { b.style.display = 'none'; resolve(); return; }
                     h.classList.add('photo');
@@ -132,13 +147,13 @@ async def render():
                     img.onerror = finish;
                     img.src = bg;
                     setTimeout(finish, 12000);
-                })""", [LOGO, text, scene.get("bg", "")])
+                })""", [LOGO, text, scene.get("bg", ""), NEWS_IMG, NEWS_SRC])
                 await page.wait_for_timeout(500)
                 await page.evaluate("document.fonts.ready")
                 await page.wait_for_timeout(300)
                 out = OUTPUT / f"scene{i}_full.png"
                 await page.screenshot(path=str(out))
-                print(f"saved: {out} (후킹)")
+                print(f"saved: {out} (후킹{' + 기사 캡처' if NEWS_IMG else ''})")
                 continue
 
             # 콘텐츠 장면
