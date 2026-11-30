@@ -43,7 +43,8 @@ jobs:
           python-version: "3.12"
 
       - name: Install ffmpeg
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+        # fonts-noto-cjk: 기사 캡처에서 시스템 글꼴을 쓰는 사이트의 한글이 □로 깨졌다(11/30 첫 발행분의 버튼 글자)
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-cjk
 
       - name: Install dependencies
         run: |
