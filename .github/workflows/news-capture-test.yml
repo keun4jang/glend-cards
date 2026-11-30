@@ -1,0 +1,39 @@
+name: News capture test
+
+# 기사 캡처 시험 — 구글 뉴스 상위 기사를 캡처해 Artifacts(news-capture)로 올린다. 게시·커밋 없음.
+on:
+  pull_request:
+    paths: ["news_capture.py", "test_news_capture.py", ".github/workflows/news-capture-test.yml"]
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "기사 몇 개"
+        required: false
+        default: "5"
+
+permissions:
+  contents: read
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install playwright requests feedparser
+          python -m playwright install --with-deps chromium
+      - name: Capture
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: python test_news_capture.py ${{ github.event.inputs.count || '5' }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: news-capture
+          path: output/newscap/*.png
+          if-no-files-found: ignore
+          retention-days: 7

@@ -126,7 +126,7 @@ def _set(content, fid, text):
 def _caption_body(cap):
     # 해시태그·고정 CTA·음악 표기는 사실 주장이 아니므로 보내지 않는다(바꿔치기는 전체 캡션에서 한다).
     keep = [ln for ln in cap.split("\n")
-            if not ln.lstrip().startswith(("#", "📌", "📤", "🎵", "💾"))]
+            if not ln.lstrip().startswith(("#", "📌", "📤", "🎵", "💾", "📰"))]
     return "\n".join(keep).strip()
 
 
