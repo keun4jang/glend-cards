@@ -24,6 +24,23 @@ def clean_title(title):
     return (m.group(1).strip(), m.group(2).strip()) if m else (t, "")
 
 
+def pick_source(items, source_no, text):
+    """모델이 준 번호의 기사를 고르되, 본문(text)과 너무 동떨어지면(번호 착오) None. items: [{title, link, source}]"""
+    try:
+        item = items[int(source_no) - 1]
+    except Exception:
+        return None
+    if not item.get("link"):
+        return None
+    norm = lambda t: re.sub(r"[^0-9A-Za-z가-힣]", "", re.sub(r"<[^>]+>", "", t or ""))
+    a, b = norm(clean_title(item["title"])[0]), norm(text)
+    grams = {a[i:i + 2] for i in range(len(a) - 1)}
+    if not grams or sum(1 for g in grams if g in b) / len(grams) < 0.25:
+        print(f"  [기사 캡처] 번호 {source_no} 기사가 주제와 안 맞아 건너뜀: {item['title'][:40]}", flush=True)
+        return None
+    return item
+
+
 _FIND_HEADLINE = """(title) => {
   const norm = s => (s || '').replace(/[^0-9A-Za-z가-힣]/g, '');
   const want = norm(title);
