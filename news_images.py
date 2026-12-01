@@ -89,12 +89,20 @@ def search_videos(query, limit=6):
 
 
 MIN_OVERLAP = 4
+MIN_WORDS = 2      # 검색어의 서로 다른 낱말 2개 이상이 제목에 걸려야 한다
 
 
 def _overlap(query, title):
+    """검색어와 영상 제목이 겹치는 두 글자 묶음 수. 낱말 하나(회사·기관 이름)만 같으면 0으로 친다.
+    12/1 카드: 숙면 매트 카드에 "경동나비엔 … 과징금 5억"(회사 이름만 같은 다른 사건) 장면이 들어갔다."""
     norm = lambda t: re.sub(r"[^0-9A-Za-z가-힣]", "", t or "")
-    a, b = norm(query), norm(title)
-    return len({a[i:i + 2] for i in range(len(a) - 1)} & {b[i:i + 2] for i in range(len(b) - 1)})
+    grams = lambda t: {t[i:i + 2] for i in range(len(t) - 1)}
+    tg = grams(norm(title))
+    words = [w for w in (norm(x) for x in re.split(r"\s+", query or "")) if len(w) >= 2 and w != "뉴스"]
+    hit_words = sum(1 for w in words if grams(w) & tg)
+    if hit_words < MIN_WORDS:
+        return 0
+    return len(grams(norm(query)) & tg)
 
 
 def _frame_ok(url):
