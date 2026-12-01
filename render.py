@@ -125,14 +125,26 @@ def one_highlight(texts):
 def clean_multiline(text):
     return "\n".join(strip_char_count_notes(l) for l in text.split("\n"))
 
+# 카드1에 깔 실제 기사 캡처(generate.py가 찍어 둔 것)와 카드2·3의 뉴스 영상 장면. 없으면 예전 사진 배경.
+_news = content.get("news") or {}
+_news_file = Path(os.getenv("NEWS_CAPTURE_FILE") or (BASE / _news.get("capture", "_none_")))
+NEWS_IMG = _news_file.resolve().as_uri() if _news_file.is_file() else ""
+NEWS_SRC = re.sub(r"<[^>]+>", "", _news.get("source", "")).strip() if NEWS_IMG else ""
+
+
+def _still(card):
+    st = card.get("still") or {}
+    return {"still": st.get("url", ""), "still_src": re.sub(r"<[^>]+>", "", st.get("source", ""))}
+
+
 CARDS = [
-    {"type": "hook", "bg": content["card1"].get("bg", FALLBACK),
+    {"type": "hook", "bg": content["card1"].get("bg", FALLBACK), "news": NEWS_IMG, "news_src": NEWS_SRC,
      "title_html": sized_title(clean_multiline(content["card1"]["title"])),
      "sub_html": build_sub_html(content["card1"])},
-    {"type": "analysis", "bg": content["card2"].get("bg", FALLBACK),
+    {"type": "analysis", "bg": content["card2"].get("bg", FALLBACK), **_still(content["card2"]),
      "subtitle": clean_multiline(content["card2"]["subtitle"]),
      "lines_html": "".join(sized_lines(one_highlight(clean_lines(content["card2"]["lines"]))))},
-    {"type": "insight", "bg": content["card3"].get("bg", FALLBACK),
+    {"type": "insight", "bg": content["card3"].get("bg", FALLBACK), **_still(content["card3"]),
      "title": clean_multiline(content["card3"]["subtitle"]),
      "lines_html": "".join(sized_lines(one_highlight(clean_lines(content["card3"]["lines"]))))},
     {"type": "summary",
@@ -158,14 +170,30 @@ async def render():
                 const content = document.getElementById('content');
                 const area = document.getElementById('body-area');
 
+                // 뉴스 영상 장면: 위쪽에 16:9 화면 + "자료: 방송사", 배경은 같은 그림을 흐리게, 글은 그 아래
+                const useStill = () => {
+                    if (!c.still) return;
+                    card.classList.add('stills');
+                    bg.style.backgroundImage = `url(${c.still})`;
+                    const band = document.createElement('div');
+                    band.className = 'still-band';
+                    band.innerHTML = `<img src="${c.still}">` + (c.still_src ? `<span class="still-src">자료: ${c.still_src}</span>` : '');
+                    card.appendChild(band);
+                };
                 if (c.type === 'hook') {
                     bg.style.backgroundImage = `url(${c.bg})`;
-                    area.innerHTML = `<div class="hook-title">${c.title_html}</div><div class="hook-sub">${c.sub_html}</div>`;
+                    const newsCard = c.news
+                        ? `<div class="news-card"><img src="${c.news}">` + (c.news_src ? `<span class="news-src">${c.news_src} 보도</span>` : '') + `</div>`
+                        : '';
+                    if (c.news) card.classList.add('news');
+                    area.innerHTML = newsCard + `<div class="hook-title">${c.title_html}</div><div class="hook-sub">${c.sub_html}</div>`;
                 } else if (c.type === 'analysis') {
                     bg.style.backgroundImage = `url(${c.bg})`;
+                    useStill();
                     area.innerHTML = `<div class="ana-wrap"><div class="ana-subtitle">${c.subtitle.replace(/\\n/g,'<br>')}</div><div class="ana-body">${c.lines_html}</div></div>`;
                 } else if (c.type === 'insight') {
                     bg.style.backgroundImage = `url(${c.bg})`;
+                    useStill();
                     area.innerHTML = `<div class="ins-wrap"><div class="ins-title">${c.title.replace(/\\n/g,'<br>')}</div><div class="ins-body">${c.lines_html}</div></div>`;
                 } else if (c.type === 'summary') {
                     bg.style.display = 'none';
@@ -193,6 +221,16 @@ async def render():
                 }
             }""", [c, LOGO])
             await page.wait_for_timeout(800)
+            # 기사 캡처·뉴스 장면 그림이 다 뜬 뒤에 찍는다. 장면 그림이 없는 주소(작은 회색 그림)면 예전 배치로 되돌린다.
+            await page.evaluate("""(fallbackBg) => Promise.all([...document.images].map(im => im.complete ? 0 :
+                new Promise(r => { im.onload = im.onerror = r; setTimeout(r, 12000); }))).then(() => {
+                const im = document.querySelector('.still-band img');
+                if (im && im.naturalWidth < 600) {
+                    document.querySelector('.still-band').remove();
+                    document.getElementById('card').classList.remove('stills');
+                    document.getElementById('bg').style.backgroundImage = `url(${fallbackBg})`;
+                }
+            })""", c.get("bg", ""))
             await page.evaluate("document.fonts.ready")
             await page.wait_for_timeout(800)
 
@@ -201,7 +239,7 @@ async def render():
             # 사람 검수가 없으니 여기서 재지 않으면 발견 경로가 아예 없다.
             over = await page.evaluate("""() => {
                 const bad = [];
-                document.querySelectorAll('.line, .ana-subtitle, .ins-title, .sub1, .sub2, .sum-headline, .sum-text, .sum-label, .sum-closing, .sum-box, .cta-q, .cta-v, .cta-brand').forEach(el => {
+                document.querySelectorAll('.line, .ana-subtitle, .ins-title, .sub1, .sub2, .sum-headline, .sum-text, .sum-label, .sum-closing, .sum-box, .cta-q, .cta-v, .cta-brand, .hook-sub, .ana-wrap, .ins-wrap').forEach(el => {
                     const r = el.getBoundingClientRect();
                     if (el.scrollWidth > el.clientWidth + 1 || r.right > 1080 || r.bottom > 1350) {
                         bad.push({

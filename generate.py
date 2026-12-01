@@ -10,6 +10,8 @@ import requests
 import feedparser
 import factcheck
 import cf_image
+import news_capture
+import news_images
 from dotenv import load_dotenv
 from google import genai
 from recent_topics import (avoid_line, get_recent_topics, find_duplicate, dup_correction,
@@ -69,9 +71,12 @@ except Exception as _e:
     print(f"  (뉴스 RSS 수집 실패: {_e})", flush=True)
     feed = feedparser.parse(b"")
 headlines = [e.title for e in feed.entries[:25]]
+# 기사 캡처·뉴스 장면용(2026-12-01): 제목과 같은 순서의 기사 주소·매체명
+news_items = [{"title": e.title, "link": getattr(e, "link", ""),
+               "source": (getattr(e, "source", None) or {}).get("title", "")} for e in feed.entries[:25]]
 print(f"  뉴스 {len(headlines)}개 확보\n")
 
-news_text = "\n".join(f"- {h}" for h in headlines)
+news_text = "\n".join(f"{i}. {h}" for i, h in enumerate(headlines, 1))
 
 # 2) Gemini에게 주제 선정 + 카드 내용 + 사진 검색어 생성
 if CATEGORY == "health":
@@ -193,6 +198,7 @@ PROMPT = f"""
 반드시 아래 JSON 형식으로만 답해. 다른 설명 금지.
 {{
   "topic": "네가 고른 주제",
+  "source_no": 주제의 바탕이 된 뉴스 제목의 번호(위 목록의 숫자 하나),
   "card1": {{ "title": "1줄\\n2줄", "sub1": "설명 한 줄(<b>포인트</b> 포함)", "sub2": "짧은 마무리(<b>포인트</b> 포함)", "query": "영어 사진 검색어" }},
   "card2": {{ "subtitle": "1줄\\n2줄", "lines": ["줄1","줄2","줄3"], "query": "영어 사진 검색어" }},
   "card3": {{ "subtitle": "1줄\\n2줄", "lines": ["줄1","줄2","줄3"], "query": "영어 사진 검색어" }},
@@ -406,6 +412,33 @@ if True:
         else:
             data[cardkey]["bg"] = "https://images.pexels.com/photos/210607/pexels-photo-210607.jpeg"
             print(f"  {cardkey}: '{q}' -> 실패, 기본 사진 사용")
+    print()
+
+    # 실제 기사 화면·뉴스 영상 장면(2026-12-01, 운영자 지시 — 이용 허락은 운영자가 맡는다).
+    # 카드1에 기사 캡처, 카드2·3에 방송 뉴스 영상 장면을 넣는다. 못 구하면 위의 사진 배경 그대로 — 발행은 막지 않는다.
+    data.pop("news", None)
+    if os.getenv("CARD_NEWS_VISUALS", "true").strip().lower() != "false":
+        _text = " ".join([data.get("topic", ""), data["card1"].get("title", ""), data["card1"].get("sub1", ""),
+                          " ".join(data["card2"].get("lines", [])), " ".join(data["card3"].get("lines", []))])
+        _src = news_capture.pick_source(news_items, data.get("source_no"), _text)
+        if _src:
+            cap_path = f"output/post{POST_INDEX}/news.png"
+            if news_capture.capture(_src["link"], _src["title"],
+                                    os.path.join(os.path.dirname(os.path.abspath(__file__)), cap_path)):
+                head, srcname = news_capture.clean_title(_src["title"])
+                srcname = _src.get("source") or srcname
+                data["news"] = {"title": head, "source": srcname, "link": _src["link"], "capture": cap_path}
+                if srcname:
+                    data["caption"] = data["caption"].rstrip() + f"\n\n📰 기사 출처: {srcname}"
+        try:
+            _q = ([news_capture.clean_title(_src["title"])[0]] if _src else []) + [data.get("topic", "")]
+            stills = news_images.find_stills(_q, want=4)
+        except Exception as _e:
+            print(f"  [뉴스 장면] 실패: {str(_e)[:120]}", flush=True)
+            stills = []
+        for cardkey, st in zip(["card2", "card3"], stills):
+            data[cardkey]["still"] = st
+        print(f"  [뉴스 장면] 카드2·3에 {min(2, len(stills))}장 배정", flush=True)
     print()
 
     print("[카드1]", data["card1"]["title"].replace("\\n", " / "), "|",
