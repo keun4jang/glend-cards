@@ -11,6 +11,7 @@ import feedparser
 import factcheck
 import cf_image
 import news_capture
+import news_images
 from dotenv import load_dotenv
 from google import genai
 from recent_topics import (avoid_line, get_recent_topics, find_duplicate, dup_correction,
@@ -727,6 +728,24 @@ if True:
             src = "Pexels 없음 → AI 이미지" if photo else "실패(기본사진)"
         scene["bg"] = photo or "https://images.pexels.com/photos/210607/pexels-photo-210607.jpeg"
         print(f"  scene{i}: '{q}' -> {src} | 자막: {scene['narration']}")
+
+    # 뉴스 영상 장면(2026-12-01) — 본문 장면 배경을 스톡 사진 대신 실제 방송 뉴스 영상의 장면으로.
+    # 3장 이상 찾았을 때만 쓴다(적으면 같은 그림이 너무 자주 돈다). 못 찾으면 위의 Pexels 사진 그대로.
+    if os.getenv("REEL_NEWS_STILLS", "true").strip().lower() != "false":
+        _src = pick_news(data)
+        _queries = [news_capture.clean_title(_src["title"])[0]] if _src else []
+        _queries += [data.get("topic", ""), re.sub(r"[^0-9A-Za-z가-힣 ]", "", data.get("title", ""))]
+        try:
+            stills = news_images.find_stills(_queries, want=len(data["scenes"]))
+        except Exception as _e:
+            print(f"  [뉴스 장면] 실패: {str(_e)[:120]}", flush=True)
+            stills = []
+        if len(stills) >= 3:
+            for k, scene in enumerate(data["scenes"][1:]):      # 1번(후킹)은 기사 캡처 자리
+                scene["still"] = stills[k % len(stills)]
+            print(f"  [뉴스 장면] 본문 {len(data['scenes']) - 1}장면에 뉴스 영상 장면 {len(stills)}장 배정", flush=True)
+        else:
+            print(f"  [뉴스 장면] {len(stills)}장뿐 — 사진 배경으로 진행", flush=True)
 
     # 마지막은 '결론(본문 마지막 장면) -> 로고' 순서.
     # 팔로우 멘트는 별도 장면을 만들지 않고 로고 화면 위에 음성으로만 얹는다.

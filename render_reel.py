@@ -162,21 +162,41 @@ async def render():
 
             # 1) 배경(사진 50% 불투명, 검정 위) — 사진이 완전히 로드된 뒤 캡처
             await page.goto(TEMPLATE)
-            await page.evaluate("""(bg) => new Promise((resolve) => {
+            # 뉴스 영상 장면(still)이 있으면: 같은 그림을 흐리게 깔고, 위쪽에 선명한 16:9 화면 + "자료: 방송사"
+            still = scene.get("still") or {}
+            still_ok = await page.evaluate("""([bg, still, src]) => new Promise((resolve) => {
                 document.body.style.background = '#000';
                 for (const id of ['overlay','brand-top','subtitle-wrap','hook','outro'])
                     document.getElementById(id).style.display = 'none';
                 const b = document.getElementById('bg');
-                b.style.opacity = '0.5';
-                b.style.backgroundImage = `url(${bg})`;
-                const img = new Image();
                 let done = false;
-                const finish = () => { if (!done) { done = true; resolve(); } };
-                img.onload = finish;
-                img.onerror = finish;
-                img.src = bg;
-                setTimeout(finish, 12000);
-            })""", bg_url)
+                const finish = (v) => { if (!done) { done = true; resolve(v); } };
+                const plain = () => {
+                    b.style.filter = ''; b.style.transform = '';
+                    b.style.opacity = '0.5';
+                    b.style.backgroundImage = `url(${bg})`;
+                    const img = new Image();
+                    img.onload = () => finish(false); img.onerror = () => finish(false);
+                    img.src = bg;
+                };
+                if (!still) { plain(); setTimeout(() => finish(false), 12000); return; }
+                const im = new Image();
+                im.onload = () => {
+                    if (im.naturalWidth < 600) { plain(); return; }   // 없는 장면(작은 회색 그림)
+                    b.style.opacity = '0.45';
+                    b.style.filter = 'blur(28px)';
+                    b.style.transform = 'scale(1.15)';
+                    b.style.backgroundImage = `url(${still})`;
+                    const band = document.createElement('div');
+                    band.className = 'still-band';
+                    band.innerHTML = `<img src="${still}">` + (src ? `<span class="still-src">자료: ${src}</span>` : '');
+                    document.getElementById('card').appendChild(band);
+                    setTimeout(() => finish(true), 300);
+                };
+                im.onerror = plain;
+                im.src = still;
+                setTimeout(() => finish(false), 15000);
+            })""", [bg_url, still.get("url", ""), re.sub(r"<[^>]+>", "", still.get("source", ""))])
             await page.wait_for_timeout(400)
             bg_png = OUTPUT / f"scene{i}_bg.png"
             await page.screenshot(path=str(bg_png))
@@ -185,9 +205,10 @@ async def render():
             await page.goto(TEMPLATE)
             # 결론 장면에는 자막 아래 "→ OO에게 공유"가 붙는다(generate_reel.py의 공유 설계)
             share = strip_notes(scene.get("share", ""))
-            await page.evaluate("""([logo, sub, title, share]) => {
+            await page.evaluate("""([logo, sub, title, share, stills]) => {
                 for (const id of ['bg','hook','outro'])
                     document.getElementById(id).style.display = 'none';
+                if (stills) document.getElementById('card').classList.add('stills');
                 document.getElementById('brand-logo').src = logo;
                 document.getElementById('subtitle').innerHTML = sub;
                 if (share) {
@@ -200,14 +221,14 @@ async def render():
                     document.getElementById('reel-title').style.display = 'flex';
                     document.getElementById('reel-title-text').textContent = title;
                 }
-            }""", [LOGO, subtitle, TITLE, share])
+            }""", [LOGO, subtitle, TITLE, share, bool(still_ok)])
             await page.wait_for_timeout(500)
             await page.evaluate("document.fonts.ready")
             await page.wait_for_timeout(300)
             fg_png = OUTPUT / f"scene{i}_fg.png"
             await page.screenshot(path=str(fg_png), omit_background=True)
 
-            print(f"saved: scene{i}_bg.png + scene{i}_fg.png")
+            print(f"saved: scene{i}_bg.png + scene{i}_fg.png" + (" (뉴스 장면)" if still_ok else ""))
         await browser.close()
 
 

@@ -3,7 +3,7 @@ name: News capture test
 # 기사 캡처 시험 — 구글 뉴스 상위 기사를 캡처해 Artifacts(news-capture)로 올린다. 게시·커밋 없음.
 on:
   pull_request:
-    paths: ["news_capture.py", "test_news_capture.py", ".github/workflows/news-capture-test.yml"]
+    paths: ["news_capture.py", "news_images.py", "test_news_capture.py", ".github/workflows/news-capture-test.yml"]
   workflow_dispatch:
     inputs:
       count:
@@ -31,6 +31,10 @@ jobs:
         env:
           PYTHONUNBUFFERED: "1"
         run: python test_news_capture.py ${{ github.event.inputs.count || '5' }}
+      - name: News video stills (YouTube search)
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: python news_images.py "연말정산 환급" "전세보증보험료 환급"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
