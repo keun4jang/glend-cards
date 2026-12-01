@@ -98,6 +98,21 @@
   }
   .hook.news .hook-text { margin-top: 64px; font-size: 88px; line-height: 1.24; }
 
+  /* 뉴스 영상 장면(2026-12-01) — 위쪽에 16:9 화면(인스타 위 가림 250px 아래), 제목·자막은 그 아래로 내린다.
+     자막 끝이 아래 가림(420px) 위인 1500px 안에 들어와야 한다. */
+  .still-band {
+    position: absolute; left: 0; top: 290px; width: 1080px; height: 608px; z-index: 2; overflow: hidden;
+    box-shadow: 0 18px 60px rgba(0,0,0,0.65);
+  }
+  .still-band img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .still-src {
+    position: absolute; left: 20px; bottom: 16px;
+    background: rgba(10,12,13,0.82); color: #fff; font-size: 26px; font-weight: 700;
+    padding: 6px 16px; border-radius: 999px;
+  }
+  .stills .reel-title { top: 49.5%; }
+  .stills .subtitle-wrap { top: 57%; }
+
   /* 고정 제목(주제) — 자막 바로 위, 밑줄 강조 헤드라인 */
   .reel-title {
     position: absolute; left: 0; right: 0; top: 33%; z-index: 5;
