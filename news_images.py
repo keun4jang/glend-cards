@@ -41,7 +41,7 @@ def _seconds(text):
 
 def search_videos(query, limit=6):
     """유튜브 검색 결과에서 방송사 뉴스 영상만 [{id, title, channel}] 로."""
-    url = "https://www.youtube.com/results?search_query=" + urllib.parse.quote(query)
+    url = "https://www.youtube.com/results?search_query=" + urllib.parse.quote(query) + "&gl=KR&hl=ko"   # 러너(미국)에서도 한국 기준 결과가 나오게
     try:
         html = requests.get(url, headers=UA, timeout=25, cookies={"CONSENT": "YES+1", "SOCS": "CAI"}).text
     except Exception as e:
@@ -72,6 +72,8 @@ def search_videos(query, limit=6):
 
     walk(data)
     out = []
+    if not found:
+        print(f"  [뉴스 장면] 검색 결과 0건: {query[:40]}", flush=True)
     for v in found:
         if v["seconds"] is None or v["seconds"] > MAX_SECONDS:
             continue

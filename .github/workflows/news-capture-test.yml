@@ -34,7 +34,9 @@ jobs:
       - name: News video stills (YouTube search)
         env:
           PYTHONUNBUFFERED: "1"
-        run: python news_images.py "연말정산 환급" "전세보증보험료 환급"
+        # 검색 결과는 날마다 달라 0장일 수도 있다(그날은 사진 배경으로 발행) — 시험 자체는 실패로 치지 않는다
+        continue-on-error: true
+        run: python news_images.py "연말정산 환급액 확인 올해 달라진 점" "전세보증보험 보험료 내고 가입했는데 외면"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
