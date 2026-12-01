@@ -86,6 +86,15 @@ def search_videos(query, limit=6):
     return out
 
 
+MIN_OVERLAP = 4
+
+
+def _overlap(query, title):
+    norm = lambda t: re.sub(r"[^0-9A-Za-z가-힣]", "", t or "")
+    a, b = norm(query), norm(title)
+    return len({a[i:i + 2] for i in range(len(a) - 1)} & {b[i:i + 2] for i in range(len(b) - 1)})
+
+
 def _frame_ok(url):
     try:
         r = requests.get(url, headers=UA, timeout=15)
@@ -102,8 +111,14 @@ def find_stills(queries, want=12):
         if not q:
             continue
         for v in search_videos(q + " 뉴스"):
-            if v["id"] not in [x["id"] for x in videos]:
-                videos.append(v)
+            if v["id"] in [x["id"] for x in videos]:
+                continue
+            # 검색어와 영상 제목이 두 글자 묶음 4개 이상 겹쳐야 같은 사안으로 본다.
+            # 12/1 첫 발행분: 보행자보험 릴스에 "DB손보-얼라인 표 대결"(회사 이름만 같음) 장면이 들어갔다.
+            if _overlap(q, v["title"]) < MIN_OVERLAP:
+                print(f"  [뉴스 장면] 관련 낮아 제외: {v['title'][:40]}", flush=True)
+                continue
+            videos.append(v)
         if len(videos) * len(FRAMES) >= want:
             break
     per_video = []
