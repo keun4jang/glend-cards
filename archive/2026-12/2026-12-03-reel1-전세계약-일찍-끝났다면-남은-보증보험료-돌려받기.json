@@ -1,0 +1,149 @@
+{
+  "kind": "reel",
+  "index": "1",
+  "published_kst": "2026-12-03T21:10:05+09:00",
+  "topic": "전세계약 일찍 끝났다면 남은 보증보험료 돌려받기",
+  "content": {
+    "topic": "전세계약 일찍 끝났다면 남은 보증보험료 돌려받기",
+    "source_no": 21,
+    "title": "전세보증금 돌려받기 💸",
+    "cover": {
+      "title": "남은 보증보험료\n<b>전액</b> 돌려받기"
+    },
+    "scenes": [
+      {
+        "narration": "남은 보증보험료 못 받으면 손해",
+        "query": "korean won cash desk",
+        "bg": "https://images.pexels.com/photos/20157487/pexels-photo-20157487.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "전세 계약이 예정보다 일찍 끝났다면 낸 <b>보험</b>료 중 남은 기간분을 돌려받을 수 있어요.",
+        "query": "apartment building exterior",
+        "bg": "https://images.pexels.com/photos/14846410/pexels-photo-14846410.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/yHPZoySvvs8/maxres1.jpg",
+          "source": "SBS 뉴스",
+          "video": "yHPZoySvvs8"
+        }
+      },
+      {
+        "narration": "실제 계약 기간을 제외하고 남은 일수만큼 계산해서 매년 최대 수십만 원까지 환급받아요.",
+        "query": "calculator and documents",
+        "bg": "https://images.pexels.com/photos/8297030/pexels-photo-8297030.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/QwUIcOSKJXc/maxres1.jpg",
+          "source": "YTN",
+          "video": "QwUIcOSKJXc"
+        }
+      },
+      {
+        "narration": "HUG <b>주택도시보증공사</b>나 HF 한국주택금융공사 보증에 가입했던 세입자라면 대상이 될 수 있어요.",
+        "query": "bankbook and pen closeup",
+        "bg": "https://images.pexels.com/photos/41000009/pexels-photo-41000009.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/pbxfJrKKzag/maxres1.jpg",
+          "source": "MBCNEWS",
+          "video": "pbxfJrKKzag"
+        }
+      },
+      {
+        "narration": "조기에 계약이 해지된 날짜를 기준으로 일할 계산되어 통장으로 <b>환급금</b>이 들어온답니다.",
+        "query": "korean won bills",
+        "bg": "https://images.pexels.com/photos/35029028/pexels-photo-35029028.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/d4fJjb-ZDzA/maxres1.jpg",
+          "source": "연합뉴스TV",
+          "video": "d4fJjb-ZDzA"
+        }
+      },
+      {
+        "narration": "해지 사실을 증명할 <b>확정일자</b>가 찍힌 새로운 계약서나 이사 증빙 서류를 준비해 공사에 신청하세요.",
+        "query": "application form desk",
+        "bg": "https://images.pexels.com/photos/9870155/pexels-photo-9870155.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/yHPZoySvvs8/maxres2.jpg",
+          "source": "SBS 뉴스",
+          "video": "yHPZoySvvs8"
+        }
+      },
+      {
+        "narration": "소멸시효가 지나기 전에 청구해야 하니 계약 종료 후 미루지 말고 바로 접수하셔야 해요.",
+        "query": "calendar on wooden desk",
+        "bg": "https://images.pexels.com/photos/36239190/pexels-photo-36239190.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/QwUIcOSKJXc/maxres2.jpg",
+          "source": "YTN",
+          "video": "QwUIcOSKJXc"
+        }
+      },
+      {
+        "narration": "조건만 맞으면 <b>5분</b> 신청으로 숨은 돈을 찾으니 오늘 바로 확인하세요. 저장해두고 다시 보세요.",
+        "query": "korean won coins",
+        "share": "→ 전세 이사하는 친구에게 공유",
+        "bg": "https://images.pexels.com/photos/3222685/pexels-photo-3222685.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/pbxfJrKKzag/maxres2.jpg",
+          "source": "MBCNEWS",
+          "video": "pbxfJrKKzag"
+        }
+      },
+      {
+        "outro": true,
+        "narration": "놓치기 쉬운 <b>환급금</b> 정보, 매일 하나씩 알려드려요. @glend_kr 팔로우하세요!"
+      }
+    ],
+    "follow_cta": "놓치기 쉬운 <b>환급금</b> 정보, 매일 하나씩 알려드려요. @glend_kr 팔로우하세요!",
+    "share_target": "전세 이사하는 친구",
+    "caption": "전세 계약이 예정보다 일찍 끝났다면 주목하세요! 💸\n\n내던 전세보증보험료, 남은 기간만큼 돌려받을 수 있다는 사실 알고 계셨나요?\n\n이사 시기가 당겨졌거나 중도 해지한 세입자라면 HUG나 HF를 통해 남은 일수만큼 환급받을 수 있습니다. 자동으로 들어오지 않으니 직접 청구하셔야 해요!\n\n📌 놓치기 쉬운 환급금 정보, 매일 하나씩 알려드려요 → @glend_kr\n\n📤 전세 이사하는 친구에게 보내주세요\n\n#전세보증보험 #환급금신청 #생활정보 #재테크팁 #정부지원금\n\n📰 기사 출처: www.hidomin.com\n\n🎵 Music: Easy Lemon – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "factcheck": {
+      "mode": "ungrounded",
+      "verdict": "fixed",
+      "reason": "",
+      "sources": [],
+      "applied": [
+        {
+          "id": "s4",
+          "wrong": "HUG 주택도시보증공사나 HF 한국주택금융공사 보증에 가입했던 세입자라면 누구나 대상이에요.",
+          "fix": "HUG 주택도시보증공사나 HF 한국주택금융공사 보증에 가입했던 세입자라면 대상이 될 수 있어요.",
+          "why": "누구나라는 표현은 예외가 있을 수 있어 과도한 단정 표현임"
+        }
+      ]
+    },
+    "news": {
+      "title": "“전세계약 일찍 끝났다면 남은 보증보험료 돌려받으세요”",
+      "source": "www.hidomin.com",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OVE1Qd1VyZXBOQ1NQTWpVYXlPbnI1MW5RQkp0dmNKNGgzYlJvV0hWbURUTzlRaHJINWVLYmNYTVg1R3lvR25qYXh0NmpZdDRjZVhtaWZjNkZibERFQV9oUmxSWFdIT0dPWVE?oc=5",
+      "capture": "output/reel1/news.png"
+    },
+    "length_variant": "mid"
+  },
+  "length_variant": "mid",
+  "article": {
+    "title": "전세 계약 중도 해지 시 남은 보증보험료 환급 받는 방법",
+    "description": "전세 계약이 예정보다 일찍 끝났다면 납부한 보증보험료 중 남은 기간분을 돌려받을 수 있습니다.",
+    "keywords": [
+      "전세보증보험료 환급",
+      "전세보증보험 중도해지",
+      "HUG 보증보험 환급",
+      "HF 보증보험료 돌려받기"
+    ],
+    "body_markdown": "전세 계약이 예정보다 일찍 종료되었을 때, 이미 납부한 전세보증금반환보증 보험료 중 남은 기간에 해당하는 금액을 돌려받을 수 있습니다. 자동으로 환급되지 않으므로 세입자가 직접 조건을 확인하고 청구해야 합니다. HUG(주택도시보증공사)나 HF(한국주택금융공사) 보증에 가입했던 세입자라면 남은 일수만큼 계산하여 환급금을 받을 수 있습니다.\n\n## 누가 환급 대상이 되나요\n\n전세 계약 기간이 원래 약정된 날짜보다 앞서 종료된 세입자가 대상입니다. 이사 시기가 당겨졌거나 개인 사정, 임대인과의 합의 등으로 계약이 중도 해지된 경우가 해당됩니다. 주택도시보증공사(HUG) 또는 한국주택금융공사(HF)의 전세보증금반환보증 상품에 가입한 상태에서 계약이 조기 종료된 세입자라면 누구나 신청 자격을 검토해 볼 수 있습니다.\n\n## 얼마나 돌려받을 수 있나요\n\n환급금은 실제 계약 기간을 제외하고 남은 일수를 기준으로 계산됩니다. 조기에 계약이 해지된 날짜를 기준으로 일할 계산되어 환급금이 산정됩니다. 매년 최대 수십만 원에 달하는 금액이 될 수 있으므로, 계약을 예정보다 일찍 마쳤다면 반드시 확인해 보아야 하는 숨은 환급금입니다. 정확한 환급액은 가입한 보증 기관을 통해 산정됩니다.\n\n## 신청할 때 어떤 서류가 필요한가요\n\n보증보험료 환급을 신청하기 위해서는 계약 해지 사실을 객관적으로 증명할 수 있는 서류가 필요합니다. 일반적으로 확정일자가 찍힌 새로운 임대차계약서나 이사를 증빙할 수 있는 서류 등을 준비해야 합니다. 기관에 따라 추가 서류를 요구할 수 있으므로, 방문 또는 온라인 신청 전 해당 기관의 안내를 확인하는 것이 안전합니다.\n\n## 신청 방법과 주의할 점\n\n환급금은 기관에서 자동으로 입금해 주지 않기 때문에 본인이 직접 청구 절차를 밟아야 합니다. 조건에 부합한다면 짧은 시간 내에 신청을 완료할 수 있습니다. 다만, 보증보험료 환급 청구에도 소멸시효가 존재하므로 계약 종료 후 미루지 말고 바로 접수해야 불이익을 방지할 수 있습니다.\n\n| 구분 | 내용 |\n| :--- | :--- |\n| 대상 기관 | HUG 주택도시보증공사, HF 한국주택금융공사 등 |\n| 산정 방식 | 실제 거주 기간을 제외한 잔여 기간 일할 계산 |\n| 필수 준비물 | 계약 해지 증빙 서류 (확정일자 받은 새 계약서, 이사 증빙 등) |\n\n## 자주 묻는 질문\n\nQ. 자동 환급이 안 되나요?\nA. 네, 계약이 중도 해지되더라도 보증 기관에서 자동으로 환급금을 계좌로 넣어주지 않습니다. 세입자가 직접 해지 사실을 증명하고 청구해야만 받을 수 있습니다.\n\nQ. 보증 기관은 어디서 확인하나요?\nA. 본인이 가입할 당시 발급받은 보증서나 납부 내역을 통해 HUG(주택도시보증공사)인지, HF(한국주택금융공사)인지 확인할 수 있습니다. 해당 기관의 고객센터나 공식 홈페이지를 통해 환급 가능 여부를 문의하시면 됩니다.",
+    "factcheck": {
+      "mode": "ungrounded",
+      "verdict": "ok",
+      "reason": "",
+      "sources": [],
+      "applied": []
+    },
+    "chars": 1406
+  },
+  "meta": {
+    "hook_clip_sec": 3.36,
+    "total_sec": 53.0,
+    "scene_count": 9,
+    "length_variant": "mid",
+    "hook_text": "남은 보증보험료 못 받으면 손해",
+    "ig_media_id": "18092899289271120"
+  },
+  "published": true
+}
