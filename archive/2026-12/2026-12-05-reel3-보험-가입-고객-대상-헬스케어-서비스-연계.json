@@ -1,0 +1,144 @@
+{
+  "kind": "reel",
+  "index": "3",
+  "published_kst": "2026-12-05T03:52:29+09:00",
+  "topic": "보험 가입 고객 대상 헬스케어 서비스 연계",
+  "content": {
+    "topic": "보험 가입 고객 대상 헬스케어 서비스 연계",
+    "source_no": 10,
+    "title": "건강관리 혜택 🎁",
+    "cover": {
+      "title": "보험 들었더니\n<b>건강관리</b> 공짜"
+    },
+    "scenes": [
+      {
+        "narration": "보험 들고도 혜택 못 받으면 손해입니다",
+        "query": "insurance policy papers",
+        "bg": "https://images.pexels.com/photos/7735624/pexels-photo-7735624.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "최근 롯데손해보험이 카카오헬스케어와 손을 잡고 일상 속 맞춤형 <b>건강관리</b> 서비스를 선보였어요.",
+        "query": "digital health app",
+        "bg": "https://images.pexels.com/photos/6473732/pexels-photo-6473732.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/ty-roaSBA8U/maxres1.jpg",
+          "source": "한국경제TV뉴스",
+          "video": "ty-roaSBA8U"
+        }
+      },
+      {
+        "narration": "<b>보험</b> 가입 고객 중 일부 대상자에게 앱을 통해 혈당이나 생활 습관 같은 건강 상태를 실시간 체크할 수 있는 서비스를 제공한대요.",
+        "query": "smartphone health tracking",
+        "bg": "https://images.pexels.com/photos/4108124/pexels-photo-4108124.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/9az5LTsL8Gg/maxres1.jpg",
+          "source": "MTN 머니투데이방송",
+          "video": "9az5LTsL8Gg"
+        }
+      },
+      {
+        "narration": "이번 서비스는 롯데손보의 특정 보험 상품에 가입한 고객들을 대상으로 우선적으로 <b>제공</b>되는 혜택이에요.",
+        "query": "insurance contract desk",
+        "bg": "https://images.pexels.com/photos/7735624/pexels-photo-7735624.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/npb9wAlB1Ls/maxres1.jpg",
+          "source": "YTN 라디오",
+          "video": "npb9wAlB1Ls"
+        }
+      },
+      {
+        "narration": "병원에 가지 않고도 전문적인 건강 코칭을 받으며 매달 수만 원 상당의 <b>비용</b>을 아낄 수 있습니다.",
+        "query": "korean won cash stack",
+        "bg": "https://images.pexels.com/photos/40996029/pexels-photo-40996029.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/oyRf9JiGlYc/maxres1.jpg",
+          "source": "MTN 머니투데이방송",
+          "video": "oyRf9JiGlYc"
+        }
+      },
+      {
+        "narration": "따로 서류를 낼 필요 없이 가입한 보험사 앱에서 인증만 거치면 곧바로 <b>연동</b>해서 쓸 수 있어요.",
+        "query": "online banking phone screen",
+        "bg": "https://images.pexels.com/photos/7621358/pexels-photo-7621358.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/ty-roaSBA8U/maxres2.jpg",
+          "source": "한국경제TV뉴스",
+          "video": "ty-roaSBA8U"
+        }
+      },
+      {
+        "narration": "일부 상품은 보장 기간이나 가입 유형에 따라 이용 조건이 다를 수 있으니 가입한 <b>약관</b>을 꼭 확인하세요.",
+        "query": "magnifying glass over documents",
+        "bg": "https://images.pexels.com/photos/12719255/pexels-photo-12719255.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/9az5LTsL8Gg/maxres2.jpg",
+          "source": "MTN 머니투데이방송",
+          "video": "9az5LTsL8Gg"
+        }
+      },
+      {
+        "narration": "<b>보험</b> 가입하셨다면 숨은 건강 혜택부터 찾으세요. 저장해두고 꼭 챙겨보세요",
+        "query": "korean won bills wallet",
+        "share": "→ 보험 가입한 친구에게 공유",
+        "bg": "https://images.pexels.com/photos/4968383/pexels-photo-4968383.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/npb9wAlB1Ls/maxres2.jpg",
+          "source": "YTN 라디오",
+          "video": "npb9wAlB1Ls"
+        }
+      },
+      {
+        "outro": true,
+        "narration": "놓치기 쉬운 <b>보험혜택</b>, 매일 하나씩 알려드려요. @glend_kr 팔로우하세요!"
+      }
+    ],
+    "follow_cta": "놓치기 쉬운 <b>보험혜택</b>, 매일 하나씩 알려드려요. @glend_kr 팔로우하세요!",
+    "share_target": "보험 가입한 친구",
+    "caption": "보험 가입하고도 혜택 놓치고 계신가요?\n\n카카오헬스케어와 롯데손해보험이 손잡고 보험 가입 고객을 위한 일상 속 맞춤형 건강관리 서비스를 시작했어요.\n\n앱을 통해 혈당부터 생활 습관까지 실시간으로 체크하고 전문적인 건강 코칭까지 받을 수 있는 알짜배기 서비스랍니다.\n\n따로 복잡한 서류를 낼 필요 없이 앱 인증만 거치면 바로 연동돼서 누구나 쉽게 쓸 수 있어요.\n\n평소 건강 관리도 하고 숨은 혜택까지 알차게 챙겨보세요!\n\n📌 매일 놓치기 쉬운 금융·보험 혜택만 골라 올립니다 → @glend_kr\n\n📤 보험 가입한 친구에게 보내주세요\n\n#보험혜택 #건강관리 #카카오헬스케어 #롯데손해보험 #생활정보\n\n🎵 Music: Easy Lemon – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "factcheck": {
+      "mode": "ungrounded",
+      "verdict": "fixed",
+      "reason": "",
+      "sources": [],
+      "applied": [
+        {
+          "id": "s3",
+          "wrong": "보험 가입 고객이라면 누구나 앱을 통해 혈당이나 생활 습관 같은 건강 상태를 실시간 체크할 수 있대요.",
+          "fix": "보험 가입 고객 중 일부 대상자에게 앱을 통해 혈당이나 생활 습관 같은 건강 상태를 실시간 체크할 수 있는 서비스를 제공한대요.",
+          "why": "'누구나'라는 단정적 표현은 과장이며 일부 대상자에게 한정될 수 있음 (메디칼타임즈)"
+        }
+      ]
+    },
+    "length_variant": "mid"
+  },
+  "length_variant": "mid",
+  "article": {
+    "title": "롯데손해보험 카카오헬스케어 건강관리 서비스 이용 방법",
+    "description": "보험 가입 고객이 롯데손해보험과 카카오헬스케어의 일상 건강관리 혜택을 앱 인증만으로 쉽게 이용하는 방법을 안내합니다.",
+    "keywords": [
+      "롯데손해보험",
+      "카카오헬스케어",
+      "보험 헬스케어 서비스",
+      "건강관리 혜택",
+      "보험 부가서비스"
+    ],
+    "body_markdown": "보험에 가입하고도 매달 제공되는 부가 혜택을 놓치는 경우가 많습니다. 최근 롯데손해보험이 카카오헬스케어와 손을 잡고 보험 가입 고객을 위한 일상 속 맞춤형 건강관리 서비스를 선보였습니다. 별도의 복잡한 서류 제출 없이 가입한 보험사 앱에서 간단한 인증만 거치면 곧바로 연동하여 이용할 수 있으므로, 대상자에 해당한다면 반드시 챙겨야 할 실속 있는 혜택입니다.\n\n## 어떤 서비스가 제공되나요\n\n본 서비스는 일상에서 스스로 건강 상태를 점검하고 관리할 수 있도록 돕는 디지털 헬스케어 프로그램입니다. 주요 기능은 다음과 같습니다.\n\n* 혈당 및 주요 생활 습관 실시간 체크\n* 개인별 건강 상태에 맞춘 피드백\n* 병원에 방문하지 않고도 받을 수 있는 전문적인 건강 코칭\n\n평소 건강 관리에 관심이 많거나 만성질환 예방에 관심이 있는 가입자라면 비용 부담을 덜고 전문적인 관리를 받을 수 있는 유용한 기능입니다.\n\n## 누가 이용할 수 있나요\n\n이번 서비스는 롯데손해보험의 특정 보험 상품에 가입한 고객들을 대상으로 우선적으로 제공됩니다. 모든 보험 가입자에게 일괄적으로 적용되는 것은 아니며, 가입한 상품의 종류나 가입 유형에 따라 이용 대상 여부가 달라질 수 있습니다.\n\n따라서 자신이 가입한 상품이 해당 혜택을 지원하는 대상에 속하는지 우선적으로 확인할 필요가 있습니다. 상품별 세부 조건은 시기에 따라 달라질 수 있으므로 공식 안내를 통해 정확한 대상자 여부를 파악하는 것이 안전합니다.\n\n## 이용 방법 및 절차\n\n서비스 이용 방법은 매우 간단합니다. 별도의 종이 서류를 발급받아 제출할 필요가 없습니다.\n\n1. 본인이 가입한 롯데손해보험의 공식 애플리케이션에 접속합니다.\n2. 간단한 본인 인증 절차를 거칩니다.\n3. 카카오헬스케어 연동 메뉴를 통해 서비스를 곧바로 활성화하여 사용합니다.\n\n앱 내에서 몇 번의 터치만으로 연동이 완료되므로 디지털 기기 사용이 익숙하지 않은 분들도 쉽게 접근할 수 있습니다.\n\n## 주의해야 할 점과 확인 사항\n\n혜택을 이용하기 전에 몇 가지 사항을 점검해야 합니다.\n\n* **약관 및 상품별 조건 확인:** 보장 기간, 가입 시기, 상품 유형에 따라 혜택 이용 조건에 차이가 있을 수 있습니다. 가입한 보험의 약관이나 안내장을 다시 한번 살펴보는 것이 좋습니다.\n* **대상자 여부 재확인:** 동일한 보험사 상품이더라도 가입 시점이나 담보 구성에 따라 부가서비스 제공 여부가 다를 수 있으므로 섣부른 짐작보다는 정확한 조회가 필요합니다.\n\n## 자주 묻는 질문\n\n**Q. 서류를 제출하거나 따로 비용을 내야 하나요?**\nA. 아니오. 별도의 서류를 제출할 필요가 없으며, 가입한 보험사 앱에서 인증만 거치면 연동하여 이용할 수 있습니다.\n\n**Q. 모든 롯데손해보험 가입자가 쓸 수 있나요?**\nA. 특정 보험 상품에 가입한 고객을 대상으로 우선 제공되므로, 가입한 상품이 해당 서비스 지원 대상인지 개별적으로 확인해야 합니다.",
+    "factcheck": {
+      "mode": "ungrounded",
+      "verdict": "ok",
+      "reason": "",
+      "sources": [],
+      "applied": []
+    },
+    "chars": 1439
+  },
+  "meta": {
+    "hook_clip_sec": 3.69,
+    "total_sec": 56.1,
+    "scene_count": 9,
+    "length_variant": "mid",
+    "hook_text": "보험 들고도 혜택 못 받으면 손해입니다",
+    "ig_media_id": "18062026544799341"
+  },
+  "published": true
+}
