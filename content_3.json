@@ -1,0 +1,49 @@
+{
+  "topic": "허리디스크 통증 줄이는 척추 감압 수면 자세와 베개 활용법",
+  "source_no": 7,
+  "card1": {
+    "title": "허리 디스크\n잠자리 실수",
+    "sub1": "잘못 자면 <b>디스크</b> 압력 급증",
+    "sub2": "<b>수면자세</b> 바꾸세요",
+    "query": "bed mattress neat bedroom",
+    "bg": "https://images.pexels.com/photos/6207458/pexels-photo-6207458.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2160&h=2700"
+  },
+  "card2": {
+    "subtitle": "엎드려 자면\n압력 두 배",
+    "lines": [
+      "엎드려 자면 <b>척추뼈</b> 꺾입니다",
+      "디스크 내부 <b>압력</b> 2배 뜁니다",
+      "똑바로 누워야 <b>추간판</b> 쉽니다"
+    ],
+    "query": "spine model clinic desk",
+    "bg": "https://images.pexels.com/photos/6502020/pexels-photo-6502020.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2160&h=2700"
+  },
+  "card3": {
+    "subtitle": "무릎 아래\n베개 받쳐",
+    "lines": [
+      "<b>무릎밑</b>에 베개 하나 받치세요",
+      "옆으로 잘 땐 <b>다리사이</b> 끼우기",
+      "<b>15도</b> 무릎 굽혀 통증 줄이세요"
+    ],
+    "query": "pillow on bed closeup",
+    "bg": "https://images.pexels.com/photos/7445085/pexels-photo-7445085.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2160&h=2700"
+  },
+  "card4": {
+    "headline": "척추 감압 수면법",
+    "items": [
+      "자세 · <b>15도</b> 무릎 굴곡 수면",
+      "준비물 · <b>10cm</b> 높이 단단한 베개",
+      "금지 · <b>엎드린자세</b> 척추압박 2배",
+      "침구 · <b>중간경도</b> 탄탄한 매트리스"
+    ],
+    "closing": "허리 아픈 밤에 바로 따라 해보세요"
+  },
+  "caption": "허리 아플 때 일자로 반듯하게만 누우면 디스크 압력이 더 올라갑니다.\n\n날씨가 추워지면 척추 주변 근육이 굳어 요통이 더 심해지기 쉬운데요.\n이때 다리를 완전히 편 채로 누우면 골반이 당겨지면서 허리 디스크에 가해지는 압력이 크게 증가합니다.\n\n무릎 아래에 10cm 정도의 베개를 받쳐 무릎을 15도 정도 살짝 굽혀주면 요추의 자연스러운 곡선이 유지되며 통증이 크게 줄어듭니다.\n옆으로 누워 잘 때도 두 무릎 사이에 쿠션을 끼워야 골반 틀어짐을 막을 수 있습니다.\n\n💾 무릎 베개 높이와 바른 수면 자세는 4번째 장에 정리해뒀어요.\n\n📌 매일 놓치기 쉬운 건강 정보 받고 싶다면 @glend_kr 팔로우!\n\n평소 어떤 자세로 주무시나요? 댓글로 알려주세요 👇\n\n#건강관리 #수면건강 #허리디스크 #허리통증완화 #수면자세교정",
+  "factcheck": {
+    "mode": "ungrounded",
+    "verdict": "ok",
+    "reason": "",
+    "sources": [],
+    "applied": []
+  }
+}

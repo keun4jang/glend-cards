@@ -1,0 +1,59 @@
+{
+  "topic": "고속도로 역주행 사고 및 대처 요령",
+  "source_no": 4,
+  "card1": {
+    "title": "한밤중 고속도로\n날벼락 역주행",
+    "sub1": "마주 오는 <b>승용차</b> 충돌",
+    "sub2": "부부 <b>목숨</b> 앗아간 참사",
+    "query": "highway at night car headlights",
+    "bg": "https://images.pexels.com/photos/18472695/pexels-photo-18472695.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2160&h=2700"
+  },
+  "card2": {
+    "subtitle": "역주행 사고\n치명적인 이유",
+    "lines": [
+      "정면충돌은 <b>속도</b> 합쳐져",
+      "일반 사고보다 <b>사망률</b> 급증",
+      "피할 시간 없어 <b>참사</b> 직결"
+    ],
+    "query": "car accident highway dark",
+    "bg": "https://images.pexels.com/photos/4503846/pexels-photo-4503846.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2160&h=2700",
+    "still": {
+      "url": "https://i.ytimg.com/vi/Y4Gumy3jYUU/maxres1.jpg",
+      "source": "KBS News",
+      "video": "Y4Gumy3jYUU"
+    }
+  },
+  "card3": {
+    "subtitle": "비상 상황시\n대응 행동요령",
+    "lines": [
+      "한국도로공사 <b>1588</b> 콜센터",
+      "즉시 112 <b>긴급 신고</b> 필수",
+      "비상등 켜고 <b>갓길 대피</b> 우선"
+    ],
+    "query": "emergency phone on highway",
+    "bg": "https://images.pexels.com/photos/10165875/pexels-photo-10165875.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2160&h=2700",
+    "still": {
+      "url": "https://i.ytimg.com/vi/VZl0GXH7xlQ/maxres1.jpg",
+      "source": "JTBC News",
+      "video": "VZl0GXH7xlQ"
+    }
+  },
+  "card4": {
+    "headline": "역주행 대처법",
+    "items": [
+      "신고처 · <b>112</b> 경찰청 콜센터",
+      "도로공사 · <b>1588</b> 콜센터",
+      "행동 · 비상등 켜고 <b>갓길 대피</b>",
+      "기한 · 발견 즉시 <b>즉시 신고</b>"
+    ],
+    "closing": "운전 중 역주행 차량을 목격하면 이 카드 내용을 떠올리세요"
+  },
+  "caption": "한순간에 가정을 무너뜨리는 고속도로 역주행 사고, 마주쳤을 때 어떻게 대처해야 할까요\n\n야간이나 새벽 시간 고속도로에서 역주행 차량을 발견하면 당황해서 멈추거나 우왕좌왕하기 쉽습니다. 하지만 정면충돌은 엄청난 충격으로 이어지기 때문에 무엇보다 신속한 대피와 신고가 생명을 구합니다.\n\n즉시 비상등을 켜고 속도를 줄이며 갓길이나 안전지대로 피한 뒤, 112와 도로공사 콜센터로 위치를 알리는 것이 가장 안전한 방법입니다.\n\n💾 비상 신고처와 대처 요령은 4번째 장에 정리해뒀어요\n📌 매일 화제의 이슈 카드 받고 싶다면 @glend_kr 팔로우!\n\n여러분은 운전 중 역주행 차량을 본 적 있으신가요? 댓글로 알려주세요 👇\n\n#사건사고 #고속도로 #역주행 #교통사고 #안전수칙",
+  "factcheck": {
+    "mode": "ungrounded",
+    "verdict": "ok",
+    "reason": "",
+    "sources": [],
+    "applied": []
+  }
+}

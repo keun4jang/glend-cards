@@ -1,0 +1,128 @@
+{
+  "topic": "보건소 AI·IoT 어르신 건강관리 스마트기기 무료 지원 및 인센티브",
+  "source_no": 11,
+  "title": "부모님 건강기기 지원🩺",
+  "cover": {
+    "title": "부모님 기기\n<b>공짜</b>로 받음"
+  },
+  "scenes": [
+    {
+      "narration": "부모님 스마트밴드 그냥 받습니다",
+      "query": "smart fitness band wrist",
+      "bg": "https://images.pexels.com/photos/12893643/pexels-photo-12893643.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "겨울철 부모님 건강 걱정된다면 <b>보건복지부</b> 지원 사업을 바로 챙겨보세요.",
+      "query": "senior hand holding walking stick",
+      "bg": "https://images.pexels.com/photos/7188574/pexels-photo-7188574.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+      "still": {
+        "url": "https://i.ytimg.com/vi/dffpskfHV10/maxres1.jpg",
+        "source": "KBS대전 뉴스",
+        "video": "dffpskfHV10"
+      }
+    },
+    {
+      "narration": "스마트폰을 쓰시는 <b>65세</b> 이상 어르신이라면 사업 참여 보건소에서 신청됩니다.",
+      "query": "older hands holding smartphone screen",
+      "bg": "https://images.pexels.com/photos/11989314/pexels-photo-11989314.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+      "still": {
+        "url": "https://i.ytimg.com/vi/QGHhZ8DK-Eo/maxres1.jpg",
+        "source": "KBS News",
+        "video": "QGHhZ8DK-Eo"
+      }
+    },
+    {
+      "narration": "혈압이나 당뇨 같은 <b>만성질환</b> 관리가 필요하신 분들을 우선 선정해 줘요.",
+      "query": "digital blood pressure monitor desk",
+      "bg": "https://images.pexels.com/photos/8088866/pexels-photo-8088866.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+      "still": {
+        "url": "https://i.ytimg.com/vi/YRuKQJY3DsM/maxres1.jpg",
+        "source": "KBS NEWS 전남광주",
+        "video": "YRuKQJY3DsM"
+      }
+    },
+    {
+      "narration": "활동량 측정기와 혈압계 등 <b>20만원</b> 상당의 스마트 기기를 전액 빌려줍니다.",
+      "query": "modern electronic medical device table",
+      "bg": "https://images.pexels.com/photos/6823392/pexels-photo-6823392.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+      "still": {
+        "url": "https://i.ytimg.com/vi/h0Hy5ynIN8o/maxres1.jpg",
+        "source": "YTN",
+        "video": "h0Hy5ynIN8o"
+      }
+    },
+    {
+      "narration": "스마트폰에 <b>오늘건강</b> 앱을 깔고 관할 보건소 건강증진과로 접수하면 돼요.",
+      "query": "touching mobile app screen closeup",
+      "bg": "https://images.pexels.com/photos/3850253/pexels-photo-3850253.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+      "still": {
+        "url": "https://i.ytimg.com/vi/dffpskfHV10/maxres2.jpg",
+        "source": "KBS대전 뉴스",
+        "video": "dffpskfHV10"
+      }
+    },
+    {
+      "narration": "기기 대여 기간은 총 <b>6개월</b>이며 전담 간호사가 비대면으로 맞춤 관리해요.",
+      "query": "medical charts clipboard on desk",
+      "bg": "https://images.pexels.com/photos/7578814/pexels-photo-7578814.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+      "still": {
+        "url": "https://i.ytimg.com/vi/QGHhZ8DK-Eo/maxres2.jpg",
+        "source": "KBS News",
+        "video": "QGHhZ8DK-Eo"
+      }
+    },
+    {
+      "narration": "스마트폰이 <b>2G폰</b>이거나 본인 명의가 아니면 참여가 제한되니 주의하세요.",
+      "query": "old mobile phone on wooden desk",
+      "bg": "https://images.pexels.com/photos/265658/pexels-photo-265658.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+      "still": {
+        "url": "https://i.ytimg.com/vi/YRuKQJY3DsM/maxres2.jpg",
+        "source": "KBS NEWS 전남광주",
+        "video": "YRuKQJY3DsM"
+      }
+    },
+    {
+      "narration": "매일 걷기 미션을 달성하면 <b>상품권</b>까지 주니 저장해두고 꼭 챙겨드리세요.",
+      "query": "korean won gift certificates desk",
+      "bg": "https://images.pexels.com/photos/12899589/pexels-photo-12899589.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+      "still": {
+        "url": "https://i.ytimg.com/vi/h0Hy5ynIN8o/maxres2.jpg",
+        "source": "YTN",
+        "video": "h0Hy5ynIN8o"
+      }
+    },
+    {
+      "narration": "부모님 주소지 <b>관할보건소</b>에 오늘 바로 전화해서 잔여 수량을 확인하세요.",
+      "query": "telephone receiver hand dialing closeup",
+      "share": "→ 시골 계신 부모님에게 공유",
+      "bg": "https://images.pexels.com/photos/10397367/pexels-photo-10397367.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+      "still": {
+        "url": "https://i.ytimg.com/vi/dffpskfHV10/maxres3.jpg",
+        "source": "KBS대전 뉴스",
+        "video": "dffpskfHV10"
+      }
+    },
+    {
+      "outro": true,
+      "narration": "놓치기 쉬운 <b>노인복지혜택</b>, 매일 정확하게 짚어드려요. @glend_kr 팔로우하세요!"
+    }
+  ],
+  "follow_cta": "놓치기 쉬운 <b>노인복지혜택</b>, 매일 정확하게 짚어드려요. @glend_kr 팔로우하세요!",
+  "share_target": "시골 계신 부모님",
+  "caption": "부모님 스마트워치, 비싸게 사드리지 말고 보건소에서 무료로 받으세요!\n\n보건복지부에서 65세 이상 어르신을 대상으로 AI·IoT 어르신 건강관리 사업을 전국 보건소에서 진행하고 있습니다.\n\n혈압계, 혈당계, 스마트밴드(활동량계) 등 20만원 상당의 건강측정 기기를 무료로 대여해주고, 전담 간호사가 오늘건강 앱을 통해 매일 건강 상태를 비대면으로 집중 케어해줍니다.\n\n매일 걷기나 혈압 재기 같은 간단한 건강 미션만 달성해도 모바일 상품권 인센티브까지 지급되니 부모님 건강도 챙기고 용돈도 챙겨드릴 수 있는 알짜 제도예요.\n\n각 지역 보건소마다 선착순 예산으로 운영되니 부모님 댁 관할 보건소에 지금 바로 문의해보세요.\n\n📤 시골 계신 부모님에게 보내주세요\n📌 매일 놓치기 쉬운 시니어 복지·건강 정책만 골라 올립니다 → @glend_kr\n\n#노인복지 #부모님건강 #보건소혜택 #스마트밴드 #어르신건강관리\n\n🎵 Music: Easy Lemon – Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "factcheck": {
+    "mode": "ungrounded",
+    "verdict": "fixed",
+    "reason": "",
+    "sources": [],
+    "applied": [
+      {
+        "id": "s3",
+        "wrong": "전국 어디서나 신청됩니다.",
+        "fix": "사업 참여 보건소에서 신청됩니다.",
+        "why": "보건복지부 AI·IoT 어르신 건강관리사업은 전국 모든 보건소가 아닌 사업 공모에 선정되어 참여 중인 지자체 보건소에서만 신청 가능합니다."
+      }
+    ]
+  },
+  "length_variant": "mid"
+}
