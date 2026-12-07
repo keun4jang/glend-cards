@@ -1,0 +1,143 @@
+{
+  "kind": "reel",
+  "index": "3",
+  "published_kst": "2026-12-08T08:14:30+09:00",
+  "topic": "노인의 탄단지 비율 깨진 식사와 노쇠 위험",
+  "content": {
+    "topic": "노인의 탄단지 비율 깨진 식사와 노쇠 위험",
+    "source_no": 13,
+    "title": "노인 건강 🚨",
+    "cover": {
+      "title": "잘 먹어도\n<b>노쇠</b> 온다"
+    },
+    "scenes": [
+      {
+        "narration": "잘 먹어도 노쇠 막기 힘든 이유",
+        "query": "elderly hands holding food",
+        "bg": "https://images.pexels.com/photos/12777668/pexels-photo-12777668.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "최근 하이닥 보도에 따르면 음식을 골고루 먹어도 영양 비율이 깨지면 <b>노쇠</b> 확률이 크게 뛴다고 해요.",
+        "query": "korean traditional meal table",
+        "bg": "https://images.pexels.com/photos/15622968/pexels-photo-15622968.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/2AQlNR4BGeU/maxres1.jpg",
+          "source": "YTN 사이언스 투데이",
+          "video": "2AQlNR4BGeU"
+        }
+      },
+      {
+        "narration": "탄수화물과 단백질 그리고 지방의 균형이 무너지면 무려 <b>5.6배</b>나 위험해진다는 연구 결과가 나왔어요.",
+        "query": "nutrition pie chart graphic",
+        "bg": "https://images.pexels.com/photos/9433341/pexels-photo-9433341.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/2AQlNR4BGeU/maxres2.jpg",
+          "source": "YTN 사이언스 투데이",
+          "video": "2AQlNR4BGeU"
+        }
+      },
+      {
+        "narration": "특히 영양 섭취가 불균형한 고령층일수록 근육량이 빠르게 줄고 일상생활이 어려워질 수 있어요.",
+        "query": "elderly walking with cane",
+        "bg": "https://images.pexels.com/photos/13617724/pexels-photo-13617724.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/2AQlNR4BGeU/maxres3.jpg",
+          "source": "YTN 사이언스 투데이",
+          "video": "2AQlNR4BGeU"
+        }
+      },
+      {
+        "narration": "매 끼니마다 <b>단백질</b> 반찬과 좋은 지방을 함께 챙겨야 치료비와 병원비를 수십만 원씩 아낄 수 있어요.",
+        "query": "healthy protein food plate",
+        "bg": "https://images.pexels.com/photos/10506640/pexels-photo-10506640.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/2AQlNR4BGeU/maxres1.jpg",
+          "source": "YTN 사이언스 투데이",
+          "video": "2AQlNR4BGeU"
+        }
+      },
+      {
+        "narration": "식단을 짤 때는 탄수화물 위주로 몰아먹지 말고 고기나 생선 같은 <b>단백질</b>을 매 식단에 꼭 포함해 보세요.",
+        "query": "grilled fish and rice",
+        "bg": "https://images.pexels.com/photos/38268399/pexels-photo-38268399.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/2AQlNR4BGeU/maxres2.jpg",
+          "source": "YTN 사이언스 투데이",
+          "video": "2AQlNR4BGeU"
+        }
+      },
+      {
+        "narration": "겨울철에는 활동량이 줄어 소화 기능이 떨어지기 쉬우니 한 번에 과식하는 습관을 꼭 피해야 해요.",
+        "query": "digital kitchen scale",
+        "bg": "https://images.pexels.com/photos/10009678/pexels-photo-10009678.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/2AQlNR4BGeU/maxres3.jpg",
+          "source": "YTN 사이언스 투데이",
+          "video": "2AQlNR4BGeU"
+        }
+      },
+      {
+        "narration": "탄단지 비율 깨진 식단은 당장 고치고 <b>단백질</b>을 늘려 오늘부터 건강을 지키세요.",
+        "query": "balanced meal plate closeup",
+        "share": "→ 연세 있으신 부모님에게 공유",
+        "bg": "https://images.pexels.com/photos/12588316/pexels-photo-12588316.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/2AQlNR4BGeU/maxres1.jpg",
+          "source": "YTN 사이언스 투데이",
+          "video": "2AQlNR4BGeU"
+        }
+      },
+      {
+        "outro": true,
+        "narration": "놓치면 후회하는 <b>건강정보</b>, 매일 하나씩 알려드려요. @glend_kr 팔로우하세요!"
+      }
+    ],
+    "follow_cta": "놓치면 후회하는 <b>건강정보</b>, 매일 하나씩 알려드려요. @glend_kr 팔로우하세요!",
+    "share_target": "연세 있으신 부모님",
+    "caption": "잘 먹고 있다고 생각했는데 알고 보니 노쇠 확률이 5.6배나 높아지고 있었다면 믿으시겠어요? 밥과 나물 위주로만 먹는 식습관이 오히려 독이 될 수 있습니다.\n\n탄수화물과 단백질, 지방의 비율이 깨지면 근육량이 급격히 줄고 겨울철 건강을 심각하게 해칠 수 있어요. 매 끼니 단백질 반찬을 꼭 챙기는 것만으로도 노쇠를 예방하고 병원비를 아낄 수 있습니다.\n\n저장해두고 부모님 식단 챙길 때마다 확인해 보세요.\n\n📌 매일 놓치기 쉬운 건강 식단 정보만 골라 올립니다 → @glend_kr\n\n📤 연세 있으신 부모님께 보내주세요\n\n#노인건강 #단백질식단 #노쇠예방 #건강관리 #시니어건강\n\n📰 기사 출처: 하이닥\n\n🎵 Music: Easy Lemon – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "factcheck": {
+      "mode": "ungrounded",
+      "verdict": "ok",
+      "reason": "",
+      "sources": [],
+      "applied": []
+    },
+    "news": {
+      "title": "“잘 먹어도 ‘노쇠’는 못 막는다?”… ‘탄단지’ 비율 깨진 노인, 노쇠 확률 5.6배↑",
+      "source": "하이닥",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KU25JQ0NLalByUFNGSFJOeHRpa2d0OFFISS01bHlfMDB6U2FUX1JKclI4dXN4LXBkX0ItSmR5d1BpYUlobHIyTWlrZ3ItdTNJWWdMeFZ2MXQwbFc2MXhrUGx6SkVuNHVZc3c?oc=5",
+      "capture": "output/reel3/news.png"
+    },
+    "length_variant": "mid"
+  },
+  "length_variant": "mid",
+  "article": {
+    "title": "노인 탄단지 비율 식단과 노쇠 위험 예방 방법",
+    "description": "영양 불균형한 식단이 노인의 노쇠 위험을 높이는 이유와 매일 실천할 수 있는 올바른 식단 구성 방법을 알아봅니다.",
+    "keywords": [
+      "노인 식단",
+      "노쇠 예방",
+      "탄단지 비율",
+      "고령층 단백질",
+      "노인 건강식단"
+    ],
+    "body_markdown": "잘 먹고 있다는 생각에 안심하고 있었지만, 나이가 들면서 영양의 균형이 무너지면 건강에 큰 위협이 될 수 있습니다. 최근 보도에 따르면 음식을 골고루 섭취하더라도 탄수화물, 단백질, 지방의 비율이 깨지면 노쇠 위험이 크게 높아진다고 합니다. 특히 고령층의 경우 영양 불균형은 단순한 피로를 넘어 근육량 감소와 일상생활의 불편으로 이어질 수 있으므로 각별한 주의가 필요합니다. 본문에서는 영양 비율이 깨지는 원인과 이를 바로잡아 노쇠를 예방하는 실천 방법을 자세히 알아봅니다.\n\n## 왜 잘 먹어도 노쇠 위험이 5.6배 높아질까요?\n\n많은 고령층이 밥과 나물 중심의 한식 위주로 식사를 해결하면 '삼시 세끼 잘 챙겨 먹었다'고 생각합니다. 그러나 탄수화물 비중이 지나치게 높고 단백질과 좋은 지방의 섭취가 부족하면 영양 불균형이 발생합니다. 관련 연구 결과에 따르면 탄단지 비율이 깨진 식단을 유지할 경우 노쇠 위험이 무려 5.6배까지 높아질 수 있다고 합니다. 나이가 들면서 소화 흡수 능력이 떨어지고 단백질 합성 능력이 저하되는데, 이때 탄수화물 위주의 식사만 지속하면 체내 근육이 빠르게 소실되기 때문입니다.\n\n## 고령층 근육량 감소를 부르는 식습관의 특징\n\n영양 불균형이 초래하는 가장 큰 문제는 바로 '근육 감소증(사르코페니아)'입니다. 근육은 단순히 힘을 쓰는 조직을 넘어 우리 몸의 대사 건강을 지키는 핵심 기관입니다. 근육량이 줄어들면 보행 능력이 떨어지고, 사소한 일에도 낙상이나 골절로 이어져 병원 신세를 지게 될 수 있습니다. 다음과 같은 식습관을 가지고 있다면 주의가 필요합니다.\n\n* 밥, 떡, 빵, 국수 등 탄수화물 위주로 끼니를 때우는 경우\n* 고기, 생선, 두부, 달걀 등 단백질 반찬을 매 끼니 챙기지 않는 경우\n* 입맛이 없다는 이유로 한 끼를 대충 누룽지나 과일 등으로 때우는 경우\n* 기름진 음식은 무조건 나쁘다고 생각하여 좋은 지방 섭취를 극단적으로 제한하는 경우\n\n## 매 끼니 실천하는 올바른 탄단지 식단 구성 법\n\n노쇠를 예방하고 병원비를 아끼는 가장 확실한 방법은 매 끼니 식탁의 구성을 점검하는 것입니다. 탄수화물에 치우친 식단을 바꾸기 위해서는 의식적으로 단백질과 지방을 더해야 합니다.\n\n| 영양소 | 권장 섭취 방향 | 주요 급원 식품 |\n| :--- | :--- | :--- |\n| 탄수화물 | 과도한 섭취를 줄이고 통곡물 위주로 섭취 | 현미밥, 잡곡밥, 채소류 |\n| 단백질 | 매 끼니 손바닥 크기만큼 나누어 섭취 | 살코기, 생선, 달걀, 두부, 콩류 |\n| 지방 | 포화지방을 피하고 불포화지방산 위주로 섭취 | 견과류, 올리브유, 등푸른생선 |\n\n식사를 준비할 때 밥의 양을 평소보다 조금 줄이고, 그 빈자리를 생선구이나 두부조림, 삶은 달걀 등의 단백질 반찬으로 채우는 것이 좋습니다. \n\n## 겨울철 소화 기능을 고려한 식사 원칙\n\n계절적 요인도 식단 관리에 큰 영향을 미칩니다. 특히 겨울철에는 추위로 인해 활동량이 급격히 줄어들고, 이에 따라 장운동과 소화 기능도 함께 저하되기 쉽습니다. 소화 능력이 떨어진 상태에서 한 번에 많은 양의 음식을 과식하면 속이 더부룩할 뿐만 아니라 영양소의 흡수율도 떨어집니다. 따라서 겨울철에는 삼시 세끼 적당량을 규칙적으로 섭취하고, 한 번에 몰아먹는 습관을 반드시 피해야 합니다.\n\n## 자주 묻는 질문\n\nQ. 고기는 소화가 잘 안 되는데 꼭 먹어야 하나요?\nA. 질긴 육류가 부담스럽다면 부드러운 생선살, 두부, 연두부, 순두부, 달걀, 콩류 등 소화하기 쉬운 대체 단백질 식품을 매 끼니 나누어 섭취하는 것이 좋습니다.\n\nQ. 잡곡밥이 소화에 부담스러울 때는 어떻게 해야 하나요?\nA. 소화 기능이 약한 고령층의 경우 무리하게 100% 현미밥이나 잡곡밥을 먹기보다는 백미의 비율을 조금 높이거나 잡곡을 부드럽게 불려 섭취하는 것이 소화에 도움이 됩니다.",
+    "factcheck": {
+      "mode": "ungrounded",
+      "verdict": "ok",
+      "reason": "",
+      "sources": [],
+      "applied": []
+    },
+    "chars": 1884
+  },
+  "meta": {
+    "hook_clip_sec": 3.38,
+    "total_sec": 53.7,
+    "scene_count": 9,
+    "length_variant": "mid",
+    "hook_text": "잘 먹어도 노쇠 막기 힘든 이유",
+    "ig_media_id": "18344144383260685"
+  },
+  "published": true
+}
