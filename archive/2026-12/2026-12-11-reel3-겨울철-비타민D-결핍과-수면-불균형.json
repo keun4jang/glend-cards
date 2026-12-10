@@ -1,0 +1,150 @@
+{
+  "kind": "reel",
+  "index": "3",
+  "published_kst": "2026-12-11T03:34:06+09:00",
+  "topic": "겨울철 비타민D 결핍과 수면 불균형",
+  "content": {
+    "topic": "겨울철 비타민D 결핍과 수면 불균형",
+    "source_no": 5,
+    "title": "겨울철 건강관리 ☀️",
+    "cover": {
+      "title": "비타민D 바닥나면\n<b>면역력</b> 무너진다"
+    },
+    "scenes": [
+      {
+        "narration": "겨울철 햇빛 부족하면 몸 망친다",
+        "query": "dark winter sky",
+        "bg": "https://images.pexels.com/photos/1717207/pexels-photo-1717207.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "요즘처럼 잦은 비에 흐린 날이 이어지면 일조량이 급격히 줄어들면서 <b>비타민D</b>가 크게 부족해져요.",
+        "query": "rainy window pane",
+        "bg": "https://images.pexels.com/photos/14503515/pexels-photo-14503515.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/s_F5hoH_5cs/maxres1.jpg",
+          "source": "KBS News",
+          "video": "s_F5hoH_5cs"
+        }
+      },
+      {
+        "narration": "체내 비타민D 수치가 떨어지면 면역력이 무너지고 우울감을 느끼게 되는 <b>계절성 우울증</b>이 찾아와요.",
+        "query": "empty desk calendar",
+        "bg": "https://images.pexels.com/photos/5635111/pexels-photo-5635111.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/5eg6XTpmI0E/maxres1.jpg",
+          "source": "MBN Entertainment",
+          "video": "5eg6XTpmI0E"
+        }
+      },
+      {
+        "narration": "특히 외출이 적고 실내에만 머무르는 직장인이나 학생들은 <b>결핍 위험</b>이 훨씬 더 높아서 주의해야 해요.",
+        "query": "office building indoor",
+        "bg": "https://images.pexels.com/photos/40009524/pexels-photo-40009524.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/972kZlNbdAY/maxres1.jpg",
+          "source": "YTN 사이언스",
+          "video": "972kZlNbdAY"
+        }
+      },
+      {
+        "narration": "햇빛을 통한 합성이 어렵기 때문에 하루에 <b>10마이크로그램</b> 이상의 보충제를 따로 챙겨 먹는 게 좋아요.",
+        "query": "pill capsule bottle",
+        "bg": "https://images.pexels.com/photos/31406904/pexels-photo-31406904.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/s_F5hoH_5cs/maxres2.jpg",
+          "source": "KBS News",
+          "video": "s_F5hoH_5cs"
+        }
+      },
+      {
+        "narration": "여기에 멜라토닌 분비가 깨지면서 밤에 잠을 설치는 <b>수면 불균형</b>까지 함께 겪는 사람들이 늘고 있어요.",
+        "query": "alarm clock night",
+        "bg": "https://images.pexels.com/photos/5490735/pexels-photo-5490735.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/5eg6XTpmI0E/maxres2.jpg",
+          "source": "MBN Entertainment",
+          "video": "5eg6XTpmI0E"
+        }
+      },
+      {
+        "narration": "아침에 일어나면 커튼을 활짝 열고 <b>자연광</b>을 15분 이상 쬐어주는 것이 생체 리듬 회복에 도움이 돼요.",
+        "query": "morning sunlight window",
+        "bg": "https://images.pexels.com/photos/13009039/pexels-photo-13009039.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/972kZlNbdAY/maxres2.jpg",
+          "source": "YTN 사이언스",
+          "video": "972kZlNbdAY"
+        }
+      },
+      {
+        "narration": "흐린 날씨 탓하지 말고 오늘부터 <b>비타민D</b> 꼭 챙겨 드시고 저장해두고 다시 보세요.",
+        "query": "vitamin supplement bottle",
+        "share": "→ 실내에만 있는 친구에게 공유",
+        "bg": "https://images.pexels.com/photos/14433536/pexels-photo-14433536.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/s_F5hoH_5cs/maxres3.jpg",
+          "source": "KBS News",
+          "video": "s_F5hoH_5cs"
+        }
+      },
+      {
+        "outro": true,
+        "narration": "놓치기 쉬운 <b>건강관리 팁</b>, 매일 하나씩 알려드려요. @glend_kr 팔로우하세요!"
+      }
+    ],
+    "follow_cta": "놓치기 쉬운 <b>건강관리 팁</b>, 매일 하나씩 알려드려요. @glend_kr 팔로우하세요!",
+    "share_target": "실내에만 있는 친구",
+    "caption": "요즘처럼 잦은 비에 흐린 겨울 날씨가 계속되면 우리 몸에 비상등이 켜집니다.\n\n일조량이 줄어들면서 비타민D 결핍과 수면 불균형이 동시에 찾아오기 쉬운 시기에요. 면역력이 떨어지고 무기력증을 느낀다면 방치하지 말고 식습관과 생활 패턴을 점검해 보세요.\n\n비타민D 보충제를 챙기고 아침 자연광을 쬐는 것만으로도 생체 리듬을 되찾는 데 큰 도움이 된답니다.\n\n📌 매일 놓치기 쉬운 건강관리 정보만 골라 올립니다 → @glend_kr\n\n📤 실내에만 있는 친구에게 보내주세요\n\n#비타민D #겨울철건강 #수면불균형 #면역력관리 #건강정보\n\n📰 기사 출처: 김천신문\n\n🎵 Music: Easy Lemon – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "factcheck": {
+      "mode": "ungrounded",
+      "verdict": "fixed",
+      "reason": "",
+      "sources": [],
+      "applied": [
+        {
+          "id": "s9",
+          "wrong": "달걀노르자",
+          "fix": "달걀노른자",
+          "why": "명백한 오타 교정(국립국어원 표준국어대사전)."
+        }
+      ]
+    },
+    "news": {
+      "title": "잦은 비에 흐린 겨울 날씨, ‘비타민D 결핍·수면 불균형’ 주의해야",
+      "source": "김천신문",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WeUNtcFBvVWQ0QTNXOV9HMDl5LW9uVEpsY3U1Tm1GZEI0N3Jfam0tSzlNR0NYZ2RnQjN0WUc1OW5EUHBaNWZnN3FfRDZPMVdiVUJaMg?oc=5",
+      "capture": "output/reel3/news.png"
+    },
+    "length_variant": "mid"
+  },
+  "length_variant": "mid",
+  "article": {
+    "title": "겨울철 비타민D 결핍 증상과 수면 불균형 해결 방법",
+    "description": "겨울철 햇빛 부족으로 생기는 비타민D 결핍과 수면 불균형의 원인부터 영양제 섭취, 생체 리듬 회복 방법을 정리했습니다.",
+    "keywords": [
+      "비타민D 결핍",
+      "겨울철 수면 불균형",
+      "계절성 우울증",
+      "비타민D 보충제",
+      "생체 리듬 회복"
+    ],
+    "body_markdown": "겨울철에는 잦은 비와 흐린 날씨로 인해 일조량이 급격히 줄어들면서 체내 비타민D 수치가 떨어지고 수면 불균형을 겪는 사람들이 많아집니다. 면역력이 저하되고 무기력증이나 우울감을 느낀다면 방치하지 말고 식습관과 생활 패턴을 점검해야 합니다. 비타민D 보충제를 챙기고 아침 시간에 자연광을 쬐는 것만으로도 무너진 생체 리듬을 되찾는 데 큰 도움이 됩니다.\n\n## 겨울철 비타민D가 부족해지는 이유\n\n비타민D는 햇빛(자외선 B)을 통해 피부에서 자연적으로 합성되는 영양소입니다. 하지만 겨울철에는 다음과 같은 환경적 요인으로 인해 체내 합성이 크게 어려워집니다.\n\n* 잦은 비와 흐린 날씨로 인해 야외에서 햇빛을 마주할 시간이 부족합니다.\n* 추운 날씨로 인해 야외활동이 줄어들고 실내에 머무는 시간이 길어집니다.\n* 외출 시 두꺼운 옷과 자외선 차단제 등으로 인해 피부가 햇빛에 노출되는 면적이 줄어듭니다.\n\n특히 실내에서 주로 생활하는 직장인과 학생들은 일조량 부족의 영향을 직접적으로 받기 때문에 비타민D 결핍 위험이 훨씬 더 높습니다. 따라서 겨울철에는 의식적으로 햇빛과 영양 관리에 신경을 써야 합니다.\n\n## 비타민D 결핍이 가져오는 신체 변화\n\n체내 비타민D 수치가 떨어지면 우리 몸은 여러 가지 신호를 보냅니다. 이를 가볍게 넘기면 건강에 적신호가 켜질 수 있으므로 주의 깊게 살펴봐야 합니다.\n\n* 면역력이 저하되어 각종 바이러스나 감염 질환에 쉽게 노출됩니다.\n* 계절성 우울증이 찾아와 이유 없는 우울감, 무기력증, 피로감을 자주 느낍니다.\n* 뼈의 건강을 유지하는 칼슘 흡수가 방해를 받아 골밀도 저하로 이어질 수 있습니다.\n\n이러한 증상들은 단순한 피로로 오인하기 쉽지만, 실내 생활이 길어지는 겨울철에는 비타민D 부족이 근본적인 원인인 경우가 많습니다.\n\n## 하루 비타민D 권장 섭취량과 보충 방법\n\n겨울철에는 햇빛을 통한 자연스러운 합성이 어렵기 때문에 보충제를 통해 영양을 섭취하는 것이 효율적인 방법입니다.\n\n* 식단을 통한 섭취와 함께 하루에 10마이크로그램(㎍) 이상의 비타민D 보충제를 따로 챙겨 먹는 것을 권장합니다.\n* 보충제를 선택할 때는 본인의 건강 상태와 전문가의 안내를 참고하여 적절한 용량을 확인하는 것이 좋습니다.\n* 매일 꾸준히 섭취하여 체내 농도를 일정하게 유지하는 것이 중요합니다.\n\n## 수면 불균형을 해결하는 아침 자연광 활용법\n\n일조량 부족은 비타민D 결핍뿐만 아니라 수면을 유도하는 호르몬인 멜라토닌 분비에도 악영향을 미칩니다. 이로 인해 밤에 잠을 쉽게 이루지 못하거나 수면의 질이 떨어지는 수면 불균형을 겪게 됩니다.\n\n* 아침에 기상하면 즉시 커튼을 활짝 열어 실내로 자연광이 들어오게 합니다.\n* 창가나 야외에서 자연광을 15분 이상 쬐어주는 것이 생체 리듬 회복에 도움이 됩니다.\n* 아침 햇빛은 뇌에 낮임을 인식시켜 멜라토닌 분비를 조절하고, 밤에는 숙면을 취할 수 있도록 유도합니다.\n\n## 자주 묻는 질문\n\nQ. 비타민D 보충제는 언제 먹는 것이 좋나요?\nA. 비타민D는 지용성 비타민이므로 지방이 포함된 식사와 함께 혹은 식후에 섭취할 때 흡수율이 더 높아집니다. 구체적인 복용 시간이나 제품별 권장 사항은 제품 설명서나 전문가의 안내를 참고하시기 바랍니다.\n\nQ. 흐린 날에도 아침에 자연광을 쬐는 효과가 있나요?\nA. 직사광선이 아니더라도 구름 낀 하늘의 자연광 역시 실내 조명보다 밝기 때문에 생체 리듬을 깨우고 멜라토닌 리듬을 정상화하는 데 도움을 줍니다. 아침 시간에 창가에 머무는 것만으로도 긍정적인 효과를 기대할 수 있습니다.",
+    "factcheck": {
+      "mode": "ungrounded",
+      "verdict": "ok",
+      "reason": "",
+      "sources": [],
+      "applied": []
+    },
+    "chars": 1743
+  },
+  "meta": {
+    "hook_clip_sec": 3.62,
+    "total_sec": 54.1,
+    "scene_count": 9,
+    "length_variant": "mid",
+    "hook_text": "겨울철 햇빛 부족하면 몸 망친다",
+    "ig_media_id": "18061360502812956"
+  },
+  "published": true
+}
