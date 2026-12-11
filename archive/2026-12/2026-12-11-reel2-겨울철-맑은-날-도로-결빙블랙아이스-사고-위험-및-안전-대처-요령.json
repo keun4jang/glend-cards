@@ -1,0 +1,163 @@
+{
+  "kind": "reel",
+  "index": "2",
+  "published_kst": "2026-12-11T12:23:00+09:00",
+  "topic": "겨울철 맑은 날 도로 결빙(블랙아이스) 사고 위험 및 안전 대처 요령",
+  "content": {
+    "topic": "겨울철 맑은 날 도로 결빙(블랙아이스) 사고 위험 및 안전 대처 요령",
+    "source_no": 4,
+    "title": "❄️겨울철 도로결빙",
+    "cover": {
+      "title": "맑은 날인데\n<b>81명</b> 숨졌다"
+    },
+    "scenes": [
+      {
+        "narration": "맑은 날 운전하다 한순간에 돕니다",
+        "query": "car skid mark road",
+        "bg": "https://images.pexels.com/photos/10027911/pexels-photo-10027911.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "눈 안 오는 맑은 겨울날 도로 결빙 <b>블랙아이스</b> 사고가 잇따르고 있어요",
+        "query": "frosty asphalt winter",
+        "bg": "https://images.pexels.com/photos/6390208/pexels-photo-6390208.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/cgIpZGEZkkU/maxres1.jpg",
+          "source": "연합뉴스TV",
+          "video": "cgIpZGEZkkU"
+        }
+      },
+      {
+        "narration": "5년간 결빙 사망자 <b>81명</b> 중 76%가 눈비 없는 맑은 날 일어났대요",
+        "query": "highway black ice",
+        "bg": "https://images.pexels.com/photos/30262497/pexels-photo-30262497.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/5-gPm4N9L64/maxres1.jpg",
+          "source": "연합뉴스TV",
+          "video": "5-gPm4N9L64"
+        }
+      },
+      {
+        "narration": "그늘진 터널 입구나 교량 위 고가도로를 달리는 <b>운전자</b>가 제일 위험해요",
+        "query": "concrete bridge road",
+        "bg": "https://images.pexels.com/photos/11310493/pexels-photo-11310493.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/1eswLbcZbBE/maxres1.jpg",
+          "source": "MBCNEWS",
+          "video": "1eswLbcZbBE"
+        }
+      },
+      {
+        "narration": "빙판길은 마른 도로보다 제동거리가 최대 <b>9배</b>까지 늘어나 바로 충돌해요",
+        "query": "car speedometer winter",
+        "bg": "https://images.pexels.com/photos/35069889/pexels-photo-35069889.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/uMrfA-3EuYg/maxres1.jpg",
+          "source": "춘천MBC뉴스",
+          "video": "uMrfA-3EuYg"
+        }
+      },
+      {
+        "narration": "결빙 위험 구간에선 규정 최고속도에서 <b>50%</b> 이상 감속해야 안전해요",
+        "query": "traffic speed limit sign",
+        "bg": "https://images.pexels.com/photos/39895193/pexels-photo-39895193.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/ubWsAqDtJOg/maxres1.jpg",
+          "source": "MBN News",
+          "video": "ubWsAqDtJOg"
+        }
+      },
+      {
+        "narration": "특히 새벽과 아침 출근 시간대인 <b>오전 6시</b>부터 10시 사이에 집중돼요",
+        "query": "sunrise winter highway",
+        "bg": "https://images.pexels.com/photos/19342870/pexels-photo-19342870.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/p5J3vmePEjI/maxres1.jpg",
+          "source": "MBN News",
+          "video": "p5J3vmePEjI"
+        }
+      },
+      {
+        "narration": "차가 미끄러질 때 당황해서 <b>급브레이크</b>를 밟으면 차가 완전히 돌아버려요",
+        "query": "brake pedal foot",
+        "bg": "https://images.pexels.com/photos/5092947/pexels-photo-5092947.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/cgIpZGEZkkU/maxres2.jpg",
+          "source": "연합뉴스TV",
+          "video": "cgIpZGEZkkU"
+        }
+      },
+      {
+        "narration": "미끄러질 땐 <b>엔진브레이크</b>를 쓰고 핸들을 꺾지 마세요. 꼭 저장해두세요",
+        "query": "steering wheel hands",
+        "bg": "https://images.pexels.com/photos/3599175/pexels-photo-3599175.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/5-gPm4N9L64/maxres2.jpg",
+          "source": "연합뉴스TV",
+          "video": "5-gPm4N9L64"
+        }
+      },
+      {
+        "narration": "맑은 겨울철엔 터널과 교량에서 <b>감속운전</b> 하나로 소중한 생명을 지키세요",
+        "query": "winter highway aerial",
+        "share": "→ 출퇴근 운전하는 친구에게 공유",
+        "bg": "https://images.pexels.com/photos/8381615/pexels-photo-8381615.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+        "still": {
+          "url": "https://i.ytimg.com/vi/1eswLbcZbBE/maxres2.jpg",
+          "source": "MBCNEWS",
+          "video": "1eswLbcZbBE"
+        }
+      },
+      {
+        "outro": true,
+        "narration": "겨울철 <b>교통안전</b> 수칙과 사고 예방법, 매일 핵심만 전해드려요. @glend_kr 팔로우하세요!"
+      }
+    ],
+    "follow_cta": "겨울철 <b>교통안전</b> 수칙과 사고 예방법, 매일 핵심만 전해드려요. @glend_kr 팔로우하세요!",
+    "share_target": "출퇴근 운전하는 친구",
+    "caption": "눈도 안 오고 날씨 맑다고 방심했다가 차가 그대로 돕니다.\n\n최근 5년간 도로 결빙 교통사고로 숨진 81명 중 무려 76%가 눈이나 비가 전혀 오지 않은 맑은 날 발생했습니다.\n\n도로 표면에 얇게 얼어붙은 블랙아이스는 육안으로 마른 아스팔트와 구분이 거의 불가능합니다.\n\n특히 기온이 뚝 떨어지는 오전 6시부터 10시 사이 그늘진 터널 입출구, 교량 위, 고가도로에서 제동거리가 평소의 9배까지 늘어납니다.\n\n결빙 위험 구간을 지날 때는 도로교통법상 규정 속도의 50%까지 반드시 감속하고 차간거리를 평소 2배 이상 확보하세요.\n\n차가 미끄러질 때는 급브레이크나 급핸들 조작을 피하고 엔진브레이크를 활용해 속도를 서서히 줄여야 대형 사고를 막을 수 있습니다.\n\n📌 매일 놓치기 쉬운 생활안전·교통정보만 골라 올립니다 → @glend_kr\n\n📤 출퇴근 운전하는 친구에게 보내주세요!\n\n#블랙아이스 #겨울철운전 #도로결빙 #교통안전 #안전운전팁\n\n📰 기사 출처: 경향신문\n\n🎵 Music: Easy Lemon – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "factcheck": {
+      "mode": "ungrounded",
+      "verdict": "ok",
+      "reason": "",
+      "sources": [],
+      "applied": []
+    },
+    "news": {
+      "title": "겨울철 도로결빙 교통사고로 5년간 81명 사망···“맑은 날 더 많아”",
+      "source": "경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MaUMxclpZNGU5eGR6d0UzSTdXS1pDNkVxMTFLY09iZkpObjZqY01ad3M1ZW92NnN6VGVUUEZTRnhqX3ZVdjE3LTZJdkJwb1dRXzkwVjBwXzFVZw?oc=5",
+      "capture": "output/reel2/news.png"
+    },
+    "length_variant": "mid"
+  },
+  "length_variant": "mid",
+  "article": {
+    "title": "겨울철 블랙아이스 사고 예방법과 미끄러짐 대처 요령",
+    "description": "눈비 없는 맑은 날 발생하는 도로 결빙(블랙아이스) 위험 구간과 시간대, 제한속도 50% 감속 기준 및 차량 미끄러짐 시 올바른 대처법을 정리합니다.",
+    "keywords": [
+      "블랙아이스",
+      "도로 결빙",
+      "겨울철 안전운전",
+      "빙판길 대처법",
+      "제동거리"
+    ],
+    "body_markdown": "겨울철에는 눈이나 비가 내리지 않는 맑은 날씨에도 도로 표면이 얼어붙는 '블랙아이스' 현상으로 인해 대형 교통사고가 발생할 위험이 높습니다. 최근 5년간 도로 결빙으로 인한 사망자 중 대다수가 눈비가 없는 맑은 날에 변을 당한 만큼, 시각적인 날씨 상태만 믿고 방심해서는 안 됩니다. 결빙 위험 구간에서는 규정 최고속도에서 50% 이상 감속하고 차간거리를 충분히 확보해야 하며, 미끄러짐이 발생했을 때는 급브레이크 대신 엔진브레이크를 활용해야 안전합니다.\n\n## 맑은 날 도로 결빙이 더 위험한 이유\n\n눈이 많이 내린 날에는 운전자가 도로 상태를 직관적으로 파악하고 자연스럽게 서행 운전을 하게 됩니다. 그러나 기상 조건이 맑은 날에는 도로가 단순히 건조한 상태라고 착각하기 쉬워 평소 주행 속도를 그대로 유지하다가 사고로 이어집니다.\n\n실제로 최근 5년간 도로 결빙 교통사고로 숨진 81명 중 76%가 눈이나 비가 전혀 오지 않은 맑은 날에 사고를 당했습니다. 도로 표면에 얇은 얼음 막이 형성되는 블랙아이스는 아스팔트의 검은 색상이 그대로 비쳐 육안으로 마른 노면과 구분하기 어렵습니다. 이러한 시각적 착각 때문에 감속하지 않은 상태로 결빙 구간에 진입하여 치명적인 인명 피해가 발생하게 됩니다.\n\n## 블랙아이스 상습 발생 구간과 집중 시간대\n\n도로 결빙은 지형적 특성과 기온 변화에 크게 영향을 받습니다. 지열이 닿지 않거나 찬 공기 순환이 빠른 지점, 일조량이 부족한 구역은 주변 일반 도로보다 결빙 현상이 훨씬 일찍 시작되고 늦게 해소됩니다.\n\n* **주의가 필요한 주요 장소**\n  * **교량 위 및 고가도로:** 지열을 받지 못하고 상하좌우로 찬 바람이 통과하여 노면 온도가 급격히 떨어집니다.\n  * **터널 입구 및 출구:** 햇빛이 들지 않는 그늘이 형성되고 산골짜기에서 불어오는 바람의 영향을 직접적으로 받습니다.\n  * **산모퉁이 음지 도로:** 일조 시간이 짧아 낮 동안에도 얼어붙은 노면이 녹지 않고 유지됩니다.\n\n결빙 사고가 가장 집중되는 시간대는 기온이 가장 낮게 떨어지는 **오전 6시부터 오전 10시 사이**입니다. 새벽 사이 맺힌 습기가 얼어붙은 상태에서 아침 출근길 차량 통행량이 겹치므로 해당 시간대에 위 위험 구간을 지날 때는 각별한 주의가 필요합니다.\n\n## 제동거리 변화와 법정 감속 기준\n\n도로가 얼어붙으면 타이어와 노면 사이의 마찰력이 극도로 낮아집니다. 결빙된 노면의 제동거리는 마른 도로와 비교했을 때 최대 9배까지 길어지며, 이는 운전자가 장애물을 발견하고 제동 장치를 조작하더라도 충돌을 피하기 어려운 수준입니다.\n\n| 노면 상태 | 위험 요인 | 권장 안전 조치 |\n| :--- | :--- | :--- |\n| 마른 노면 | 통상 주행 환경 | 규정 속도 및 기본 안전거리 유지 |\n| 결빙 노면 (블랙아이스) | 제동거리 최대 9배 증가 | 최고속도 대비 50% 이상 감속, 차간거리 2배 이상 확보 |\n\n도로교통법령 기준에 따라 눈이나 얼음 등으로 도로가 결빙된 위험 구간을 운행할 때는 해당 도로의 규정 최고속도에서 50%를 감속한 속도로 주행해야 합니다. 아울러 제동거리가 급격히 늘어나는 점을 고려하여 앞차와의 거리를 평소보다 최소 2배 이상 넉넉하게 유지해야 연쇄 추돌 사고를 방지할 수 있습니다.\n\n## 차가 미끄러질 때 단계별 대처 방법\n\n주행 중 차량 후륜이나 차체 전체가 미끄러지기 시작할 때 당황하여 행하는 조작이 오히려 대형 사고를 유발할 수 있습니다. 미끄러짐 감지 시 아래의 절차에 따라 침착하게 대응해야 합니다.\n\n1. **급브레이크 사용 금지:** 차량이 미끄러지는 순간 놀라서 풋브레이크를 세게 밟으면 바퀴가 완전히 잠기면서 조향 능력을 상실하고 차체가 통제를 벗어나 회전(스핀)하게 됩니다.\n2. **급격한 조향(핸들 조작) 금지:** 차가 돌아간다고 해서 반대 방향으로 스티어링 휠을 급격하게 꺾으면 타이어의 접지력이 회복되는 순간 차량이 반작용으로 튕겨 나가 전복될 위험이 있습니다. 핸들은 차체가 미끄러지는 방향을 따라 완만하게 유지해야 합니다.\n3. **엔진브레이크를 통한 감속:** 가속 페달에서 발을 뗀 후 변속기를 저단으로 순차적으로 변경하여 엔진 저항을 이용해 차량 속도를 서서히 낮춰야 합니다.\n\n## 자주 묻는 질문\n\n**Q. 블랙아이스를 운전자가 눈으로 미리 식별할 수 있는 방법이 있나요?**\nA. 블랙아이스는 얇고 투명한 얼음 층으로 도로의 아스팔트 색상이 그대로 비치기 때문에 주행 속도 상태에서는 마른 도로와 눈으로 구분하기가 거의 불가능합니다. 따라서 식별하려고 하기보다는 기온이 영하권이거나 새벽·아침 시간대 교량, 고가도로, 터널 출입구를 지날 때 노면이 젖어 있는 것처럼 짙게 보인다면 결빙 상태로 간주하고 미리 감속하는 것이 유일한 예방법입니다.\n\n**Q. 도로가 얼어붙은 상태에서 ABS 기능이 작동하면 안전한가요?**\nA. ABS(바퀴 잠김 방지 장치)는 제동 시 바퀴가 잠기는 것을 방지하여 조향력을 유지하도록 돕는 장치일 뿐, 미끄러운 빙판길에서 제동거리를 줄여주는 장치가 아닙니다. 빙판길에서는 ABS가 작동하더라도 제동거리가 평소보다 수 배 이상 길어지므로 감속 및 차간거리 확보가 선행되어야 합니다.\n\n**Q. 미끄러질 때 왜 핸들을 반대로 꺾으면 안 되나요?**\nA. 미끄러지는 방향의 반대쪽으로 급하게 핸들을 돌리면 접지력이 순간적으로 돌아오는 지점에서 차체가 균형을 잃고 반대편 가드레일이나 차선으로 꺾여 나가는 '피시테일' 현상이 일어납니다. 차체가 미끄러지는 방향을 차분히 주시하며 핸들을 급격히 조작하지 않아야 차체 자세를 바로잡을 수 있습니다.",
+    "factcheck": {
+      "mode": "ungrounded",
+      "verdict": "ok",
+      "reason": "",
+      "sources": [],
+      "applied": []
+    },
+    "chars": 2742
+  },
+  "meta": {
+    "hook_clip_sec": 3.67,
+    "total_sec": 57.9,
+    "scene_count": 11,
+    "length_variant": "mid",
+    "hook_text": "맑은 날 운전하다 한순간에 돕니다",
+    "ig_media_id": "18191093440415591"
+  },
+  "published": true
+}
