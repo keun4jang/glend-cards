@@ -431,6 +431,9 @@ if True:
                 if srcname:
                     data["caption"] = data["caption"].rstrip() + f"\n\n📰 기사 출처: {srcname}"
         try:
+            # 뉴스 영상 장면은 2026-12-11부터 기본으로 끔(릴스에서 평균시청이 떨어졌다 — CLAUDE.md). 켜기: CARD_NEWS_STILLS=true
+            if os.getenv("CARD_NEWS_STILLS", "false").strip().lower() != "true":
+                raise RuntimeError("CARD_NEWS_STILLS 꺼짐")
             _q = ([news_capture.clean_title(_src["title"])[0]] if _src else []) + [data.get("topic", "")]
             stills = news_images.find_stills(_q, want=4)
         except Exception as _e:

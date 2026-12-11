@@ -113,12 +113,12 @@ if LENGTH_VARIANT == "mid":
     BODY_COUNT = 9            # 후킹 1 + 본문 9 = 10장면
     DURATION_DESC = "55~60초 (60초를 절대 넘기면 안 됨)"
     CHAR_RANGE = "32~38자"
-    FLOW = ("  (2) 무슨 일인지 배경·맥락  (3) 핵심 내용과 정확한 수치\n"
+    FLOW = ("  (2) 후킹이 약속한 답 — 핵심 수치·결과를 바로(\"최근 ~했어요\" 같은 뉴스 요약으로 시작하지 마라)  (3) 무슨 일인지 배경 한 줄\n"
             "  (4) 누가 대상인지 조건  (5) 얼마를 받거나 아끼는지 구체적 금액\n"
             "  (6) 신청·실행 방법과 절차  (7) 기한과 놓치기 쉬운 주의점\n"
             "  (8) 사람들이 흔히 하는 실수  (9) 함께 챙기면 좋은 추가 꿀팁\n"
             "  (10) **결론** — 오늘 내용을 한 문장으로 압축한 결론과 행동 지시")
-    SCENE_STUBS = ["본문2 배경·맥락", "본문3 핵심 수치", "본문4 대상 조건",
+    SCENE_STUBS = ["본문2 핵심 수치·결과(후킹의 답)", "본문3 배경 한 줄", "본문4 대상 조건",
                    "본문5 구체적 금액", "본문6 신청 방법", "본문7 기한·주의점",
                    "본문8 흔한 실수", "본문9 추가 꿀팁", "본문10 결론"]
     SAVE_SCENE = "9나 10"
@@ -214,10 +214,12 @@ PROMPT = f"""
   (나) 반드시 **사람 얼굴이 안 나오는 사진**으로 검색해 — 사물(돈, 계산기, 서류, 도구), 풍경(도시, 거리, 건물, 자연), 손·뒷모습 클로즈업 위주. "person", "man", "woman", "people" 같은 단어는 쓰지 마. 꼭 사람이 필요하면 "hands closeup"이나 "silhouette"처럼 얼굴 없는 형태로.
   (다) 간판·로고·상호가 크게 보이는 사진 금지 — "bank building", "bank exterior", "storefront", "shop sign", "logo", 회사·브랜드 이름은 쓰지 마
       (외국 은행·가게 간판이 나온다). 은행·금융은 "bankbook and calculator", "atm keypad closeup", "online banking phone screen"처럼 사물로.
-- scene {SAVE_SCENE} 중 하나의 narration 끝에 "저장해두고 다시 보세요" 같은 저장 유도를 자연스럽게 한 번 넣어. (저장 유도는 전체에서 딱 한 번만)
+- narration에 "저장해두고 다시 보세요" 같은 저장 유도 문장을 넣지 마라. 저장·팔로우 안내는 캡션과 마지막 화면이 맡는다 — 결론은 결론만 말해라.
 - 화면 상단에 영상 내내 고정으로 뜰 짧은 제목(title)도 만들어줘. 주제를 한눈에 보여주는 8자 이내의 간결한 키워드 (예: "운전면허 지원금", "청년 청약통장", "전기요금 절약"). 이모지 1개 붙여도 좋음.
 - 썸네일 커버(cover)도 만들어줘 — 피드에서 클릭을 부르는 카드뉴스식 후킹:
   - cover.title = 강렬한 2줄 제목, 한 줄 6자 이내 (예: "살짝 쿵 했는데\n3천만원 탄다"). 이 두 줄만으로 궁금해서 누르게 만들어.
+  - cover.title과 scene 1(후킹)은 같은 결론을 말해야 한다(하나는 "못 받는다", 다른 하나는 "받는다"처럼 엇갈리면 안 된다).
+    첫 화면의 숫자는 반드시 본문 장면에 그대로 나와야 한다 — 본문에 없는 금액을 첫 화면에 지어내지 마라.
   - cover.title 안에서 가장 중요한 핵심 명사 1개(금액·대상·제도명)만 <b>단어</b>로 감싸 강조. 동사·부사는 강조 금지 (예: "살짝 쿵 했는데\n<b>3천만원</b> 탄다").
 - 팔로우 유도 문장(follow_cta)도 만들어줘 — 마지막 로고 화면 위에 성우 목소리로만 나온다(자막 없음):
   - "이런 정보 매일 받아보세요" 같은 어느 계정에나 붙는 말은 절대 금지. 시청자가 팔로우할 이유가 안 된다.
@@ -225,7 +227,7 @@ PROMPT = f"""
   - 좋은 예: "놓치면 사라지는 <b>정부지원금</b>, 매일 하나씩 찾아드려요. @glend_kr 팔로우하세요!"
   - 좋은 예: "이런 <b>전세사기</b> 예방법, 매일 올려요. 당하기 전에 @glend_kr 팔로우하세요!"
   - 나쁜 예: "이런 정보 매일 받아보고 싶다면 팔로우 눌러주세요" (분야도 약속도 없음)
-  - 공백 포함 40~60자. 핵심 명사 1개만 <b>단어</b>로 감싸 강조.
+  - 공백 포함 25~40자(짧을수록 좋다 — 마지막 화면이 길면 끝까지 본 비율이 떨어진다). 핵심 명사 1개만 <b>단어</b>로 감싸 강조.
 - 공유 대상(share_target)도 만들어줘 — 이 영상을 보고 떠올릴, 보내줄 **한 사람**. 결론 장면 자막 아래에 "→ OO에게 공유"로 뜬다.
   - 관계 + 상황, 공백 포함 4~16자 (좋은 예: "전세 사는 친구", "시골 계신 부모님", "이번에 결혼하는 친구", "가게 하는 친구", "운전하는 부모님").
   - 나쁜 예: "주변 사람", "필요한 지인", "여러분" — 막연하면 아무도 떠오르지 않아 아무도 안 보낸다.
@@ -463,6 +465,28 @@ _HOOK_HOWTO = re.compile(r"[가-힣]+는 ?법$")
 _HOOK_COMMAND = re.compile(r"(세요|하자|해라|해요|봐요)$")
 
 
+def _won_values(text):
+    vals = set()
+    for run in re.finditer(r"(?:\d[\d,.]*\s*[억만천백]*\s*)+", re.sub(r"<[^>]+>", "", text or "")):
+        total = section = 0
+        for num, units in re.findall(r"(\d[\d,.]*)\s*([억만천백]*)", run.group(0)):
+            try:
+                n = float(num.replace(",", ""))
+            except ValueError:
+                continue
+            section += n * (1000 if "천" in units else 100 if "백" in units else 1)
+            if "만" in units:
+                total += section * 10000
+                section = 0
+            if "억" in units:
+                total += section * 100000000
+                section = 0
+        v = total + section
+        if v:
+            vals.add(round(v, 2))
+    return vals
+
+
 def _plain_hook(t):
     return re.sub(r"<[^>]+>", "", t or "").strip().rstrip(".!~… ")
 
@@ -475,8 +499,8 @@ def hook_issues(d):
     for label, t in (("후킹(scene 1)", h), ("커버", cv)):
         if not t:
             continue
-        if t.endswith("?"):
-            issues.append(f"{label} '{t}': 질문형 — 물음표로 끝내지 마라")
+        if t.endswith("?") or re.search(r"(을까|ㄹ까|일까|할까|될까|나요|는가|는지)$", t):
+            issues.append(f"{label} '{t}': 질문형 — 물음표가 없어도 묻는 말로 끝내지 마라")
         if _HOOK_COMMAND.search(t):
             issues.append(f"{label} '{t}': 명령·권유형 어미 — 결과를 단정하는 문장으로")
         if _HOOK_HOWTO.search(t):
@@ -484,6 +508,13 @@ def hook_issues(d):
         bad = [w for w in _HOOK_BAN_WORDS if w in t]
         if bad:
             issues.append(f"{label} '{t}': 광고성 표현({', '.join(bad)})")
+    # 첫 화면의 숫자는 본문이 받쳐야 한다(2026-12-11). 12/10 "후진 소리 껐다가 과태료 100만원" — 본문엔 100만원이 없었다.
+    # 커버는 발행 직전 cover_unsupported가 비우지만 후킹 자막은 그대로 나갔다. 둘 다 여기서 걸러 재생성한다.
+    body = " ".join(sc.get("narration", "") for sc in scenes[1:]) + " " + (d.get("caption") or "")
+    for label, t in (("후킹(scene 1)", h), ("커버", cv)):
+        missing = sorted(_won_values(t) - _won_values(body))
+        if missing:
+            issues.append(f"{label} '{t}': 본문·캡션에 없는 숫자 {missing} — 본문에 근거가 있는 숫자만 첫 화면에 써라")
     return issues
 
 
@@ -631,34 +662,20 @@ print(f"  [강조] 보정 {_fixed}장면 / 강조 없는 장면 {_nob}개", flus
 # 커버(썸네일) 숫자 검사 — 커버는 피드에서 가장 많이 보이는 글인데, 본문·캡션에 없는 금액을 지어낼 때가 있다.
 # 10/30 "코골이 심하면 3천만원 깬다"(본문에 3천만원 없음), 10/25 "1만2천원 준다"(본문은 1만 2000원 — 같은 값).
 # 표기만 다른 건 값으로 맞춰 보고, 본문 어디에도 없는 값이면 커버를 비워 주제 제목으로 대신 쓴다(render_reel.py).
-def _won_values(text):
-    vals = set()
-    for run in re.finditer(r"(?:\d[\d,.]*\s*[억만천백]*\s*)+", re.sub(r"<[^>]+>", "", text or "")):
-        total = section = 0
-        for num, units in re.findall(r"(\d[\d,.]*)\s*([억만천백]*)", run.group(0)):
-            try:
-                n = float(num.replace(",", ""))
-            except ValueError:
-                continue
-            section += n * (1000 if "천" in units else 100 if "백" in units else 1)
-            if "만" in units:
-                total += section * 10000
-                section = 0
-            if "억" in units:
-                total += section * 100000000
-                section = 0
-        v = total + section
-        if v:
-            vals.add(round(v, 2))
-    return vals
-
-
 def cover_unsupported(d):
     cov = (d.get("cover") or {}).get("title") or ""
     body = " ".join(sc.get("narration", "") for sc in d.get("scenes", [])) + " " + (d.get("caption") or "")
     missing = _won_values(cov) - _won_values(body)
     return sorted(missing)
 
+
+# 결론 장면 끝에 붙던 "저장해두고 다시 보세요"를 벗긴다(프롬프트에서 뺐지만 옛 습관이 남을 수 있다). 2026-12-11
+_SAVE_TAIL = re.compile(r"(?<=[.!?요다])[\s,]*(꼭\s*)?저장(해\s*두고|해\s*두시고|해\s*놓고|하고)[^.!?]*?(보세요|봐요|챙기세요|써먹으세요|확인하세요)[.!]?\s*$")
+for _sc in data["scenes"]:
+    if not _sc.get("outro") and _SAVE_TAIL.search(_sc.get("narration", "")):
+        _new = _SAVE_TAIL.sub("", _sc["narration"]).rstrip(" ,")
+        if len(re.sub(r"<[^>]+>", "", _new)) >= 12:
+            _sc["narration"] = _new if _new.endswith((".", "!", "요", "다")) else _new + "."
 
 _miss = cover_unsupported(data)
 if _miss:
@@ -730,8 +747,11 @@ if True:
         print(f"  scene{i}: '{q}' -> {src} | 자막: {scene['narration']}")
 
     # 뉴스 영상 장면(2026-12-01) — 본문 장면 배경을 스톡 사진 대신 실제 방송 뉴스 영상의 장면으로.
+    # 2026-12-11 기본값을 끔: 같은 날 짝지어 보면 뉴스 장면 있는 릴스 평균시청 2.0~3.3초 vs 없는 릴스 3.7~6.5초(12/1~12/3),
+    # 12/1 이후 뉴스 장면 릴스 8편 중앙값 2.06초(11월 전체 3.01초). 방송 화면 재사용은 인스타의 '원본 아님' 판정으로
+    # 노출이 줄 수 있고, 화면 아래 절반이 흐린 빈 공간이 된다. 다시 켜려면 저장소 변수 REEL_NEWS_STILLS=true.
     # 3장 이상 찾았을 때만 쓴다(적으면 같은 그림이 너무 자주 돈다). 못 찾으면 위의 Pexels 사진 그대로.
-    if os.getenv("REEL_NEWS_STILLS", "true").strip().lower() != "false":
+    if os.getenv("REEL_NEWS_STILLS", "false").strip().lower() == "true":
         _src = pick_news(data)
         _queries = [news_capture.clean_title(_src["title"])[0]] if _src else []
         _queries += [data.get("topic", ""), re.sub(r"[^0-9A-Za-z가-힣 ]", "", data.get("title", ""))]
