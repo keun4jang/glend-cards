@@ -41,6 +41,31 @@ def pick_source(items, source_no, text):
     return item
 
 
+# 광고가 늦게 끼어들어 제목을 밀어내면 광고가 찍힌다(12/11 카드: 기사 대신 "Let Gemini…" 광고 캡처).
+AD_HOSTS = ("doubleclick", "googlesyndication", "googleadservices", "adservice", "adnxs", "criteo", "taboola",
+            "outbrain", "dable", "mobon", "adfit", "kakao.ad", "ad.naver", "realclick", "widerplanet", "teads", "aniview")
+
+_CLEAN_ADS = """() => {
+  for (const el of document.querySelectorAll('iframe, ins, [id*="google_ads"], [class*="adsbygoogle"], [id^="div-gpt"], [class*="ad-"], [class*="_ad"], [id*="banner"], [class*="banner"]'))
+    el.remove();
+}"""
+
+# 찍기 직전 다시 확인: 제목이 화면 맨 위(0~160px)에 있고, 그 자리를 다른 요소(광고)가 덮고 있지 않아야 한다.
+_VERIFY = """(title) => {
+  const norm = s => (s || '').replace(/[^0-9A-Za-z가-힣]/g, '');
+  const want = norm(title).slice(0, 8);
+  for (const el of document.querySelectorAll('h1, h2, h3, [class*="title"], [class*="headline"], [class*="tit"]')) {
+    if (!norm(el.innerText).includes(want)) continue;
+    const r = el.getBoundingClientRect();
+    if (r.height < 16) continue;
+    window.scrollTo(0, Math.max(0, r.top + window.scrollY - 24));
+    const r2 = el.getBoundingClientRect();
+    const hit = document.elementFromPoint(Math.min(r2.left + 40, innerWidth - 5), r2.top + Math.min(r2.height / 2, 30));
+    return { ok: r2.top >= 0 && r2.top < 160 && !!hit && (el.contains(hit) || hit.contains(el)), top: Math.round(r2.top) };
+  }
+  return { ok: false, top: -1 };
+}"""
+
 _FIND_HEADLINE = """(title) => {
   const norm = s => (s || '').replace(/[^0-9A-Za-z가-힣]/g, '');
   const want = norm(title);
@@ -74,7 +99,7 @@ _FIND_HEADLINE = """(title) => {
     if ((cs.position === 'fixed' || cs.position === 'sticky') && !el.contains(bestEl)) el.style.display = 'none';
   }
   const y = bestEl.getBoundingClientRect().top + window.scrollY;
-  window.scrollTo(0, Math.max(0, y - 70));
+  window.scrollTo(0, Math.max(0, y - 24));
   return { score: bestScore, text: bestEl.innerText.slice(0, 80) };
 }"""
 
@@ -98,22 +123,36 @@ def capture(link, title, out_path, timeout_ms=25000):
                                       user_agent=UA, locale="ko-KR", is_mobile=True, has_touch=True,
                                       ignore_https_errors=bool(proxy))
             page = ctx.new_page()
+            page.route("**/*", lambda route: route.abort()
+                       if any(h in route.request.url for h in AD_HOSTS) else route.continue_())
             try:
                 page.goto(link, wait_until="domcontentloaded", timeout=timeout_ms)
                 # 구글 뉴스 링크는 자바스크립트로 실제 기사로 넘어간다
-                if "news.google.com" in page.url:
+                # 12/5~12/6 3편이 15초 안에 못 넘어가 캡처 없이 나갔다 → 기다림을 늘리고 한 번 다시 연다(2026-12-11).
+                for attempt in (1, 2):
+                    if "news.google.com" not in page.url:
+                        break
                     try:
-                        page.wait_for_url(lambda u: "google.com" not in u, timeout=15000)
+                        page.wait_for_url(lambda u: "google.com" not in u, timeout=30000)
                         page.wait_for_load_state("domcontentloaded", timeout=timeout_ms)
                     except Exception:
-                        print("  [기사 캡처] 구글 뉴스에서 기사로 넘어가지 못함", flush=True)
-                        return False
+                        if attempt == 1:
+                            page.goto(link, wait_until="load", timeout=timeout_ms)
+                if "google.com" in page.url:
+                    print("  [기사 캡처] 구글 뉴스에서 기사로 넘어가지 못함", flush=True)
+                    return False
                 page.wait_for_timeout(2500)
                 found = page.evaluate(_FIND_HEADLINE, head)
                 if (found or {}).get("score", 0) < min(MIN_MATCH, max(4, len(head) // 2)):
                     print(f"  [기사 캡처] 기사 제목을 화면에서 못 찾음 ({page.url[:70]})", flush=True)
                     return False
                 page.wait_for_timeout(1200)   # 스크롤 뒤 늦게 뜨는 사진
+                page.evaluate(_CLEAN_ADS)
+                page.wait_for_timeout(300)
+                v = page.evaluate(_VERIFY, head)
+                if not v.get("ok"):
+                    print(f"  [기사 캡처] 찍기 직전 제목이 안 보임(top={v.get('top')}) — 캡처 안 함", flush=True)
+                    return False
                 os.makedirs(os.path.dirname(os.path.abspath(out_path)), exist_ok=True)
                 page.screenshot(path=out_path)
                 print(f"  [기사 캡처] OK — {found.get('text', '')[:40]!r} ({page.url[:60]})", flush=True)

@@ -85,9 +85,13 @@ for i, scene in enumerate(scenes, start=1):
     if is_static:
         full = OUT / f"scene{i}_full.png"
         run([
-            "ffmpeg", "-y", "-loop", "1", "-t", f"{dur:.2f}", "-i", str(full),
+            # 후킹은 그림 한 장을 zoompan이 d프레임으로 늘린다(-loop를 쓰면 입력 프레임마다 d배로 불어난다).
+            "ffmpeg", "-y", *(["-i", str(full)] if is_hook else ["-loop", "1", "-t", f"{dur:.2f}", "-i", str(full)]),
             "-i", str(narr),
-            "-filter_complex", f"[0:v]scale=1080:1920,setsar=1,fps={FPS}[v]",
+            # 후킹(첫 장면)은 정지 화면이었다 — 첫 3초에 움직임이 없다. 아주 천천히 다가가는 줌을 준다(2026-12-11).
+            "-filter_complex", (f"[0:v]scale=3240:5760,zoompan=z='min(1.0+0.0012*on,1.08)':d={frames}:"
+                                f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps={FPS},setsar=1[v]")
+                               if is_hook else f"[0:v]scale=1080:1920,setsar=1,fps={FPS}[v]",
             "-map", "[v]", "-map", "1:a",
             "-c:v", "libx264", "-pix_fmt", "yuv420p", "-r", str(FPS),
             "-c:a", "aac", "-b:a", "128k", "-shortest", str(clip),
