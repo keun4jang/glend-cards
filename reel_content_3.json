@@ -1,0 +1,82 @@
+{
+  "topic": "보건소 영양플러스 사업 임산부·영유아 식재료 무료 지원",
+  "source_no": 13,
+  "title": "임산부 식비지원🍼",
+  "cover": {
+    "title": "임산부 아기\n<b>식비 지원</b>"
+  },
+  "scenes": [
+    {
+      "narration": "임산부 아기 식비 전액 무료",
+      "query": "baby food grocery box",
+      "bg": "https://images.pexels.com/photos/9898345/pexels-photo-9898345.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "매달 <b>영양식품</b>을 집 앞까지 공짜로 배달해 주는 복지 제도가 있어요.",
+      "query": "fresh milk eggs basket",
+      "bg": "https://images.pexels.com/photos/17161187/pexels-photo-17161187.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "취약계층 임산부와 아기의 결손을 막는 <b>영양플러스</b> 사업이에요.",
+      "query": "healthy organic vegetables",
+      "bg": "https://images.pexels.com/photos/40728713/pexels-photo-40728713.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "기준 중위소득 80% 이하인 <b>임산부</b>나 만 6세 미만 영유아면 돼요.",
+      "query": "baby crib quiet room",
+      "bg": "https://images.pexels.com/photos/11116576/pexels-photo-11116576.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "1인당 월 최대 <b>10만원</b> 상당의 필수 식재료 꾸러미를 지원해요.",
+      "query": "korean won cash desk",
+      "bg": "https://images.pexels.com/photos/20157487/pexels-photo-20157487.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "주민등록상 거주지 관할 <b>보건소</b>에 전화하거나 방문해서 신청해요.",
+      "query": "public health center office",
+      "bg": "https://images.pexels.com/photos/33812025/pexels-photo-33812025.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "신청자가 몰려 조기 마감되니 <b>12월</b> 안에 관할 보건소로 문의하세요.",
+      "query": "winter calendar desk",
+      "bg": "https://images.pexels.com/photos/29509533/pexels-photo-29509533.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "소득 기준만 보고 빈혈이나 <b>영양위험</b> 검사를 안 받으면 탈락해요.",
+      "query": "medical test chart",
+      "bg": "https://images.pexels.com/photos/5996745/pexels-photo-5996745.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "다자녀 가정은 소득 요건이 완화되니 <b>주민등록등본</b>을 꼭 챙기세요.",
+      "query": "paper documents desk",
+      "bg": "https://images.pexels.com/photos/12048264/pexels-photo-12048264.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "우리 가족 장바구니 부담 덜어주는 <b>보건소 혜택</b>, 바로 챙기세요.",
+      "query": "fresh food delivery package",
+      "share": "→ 아기 키우는 친구에게 공유",
+      "bg": "https://images.pexels.com/photos/7363147/pexels-photo-7363147.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "outro": true,
+      "narration": "놓치기 쉬운 <b>정부지원금</b>, 매일 찾아드려요. @glend_kr 팔로우!"
+    }
+  ],
+  "follow_cta": "놓치기 쉬운 <b>정부지원금</b>, 매일 찾아드려요. @glend_kr 팔로우!",
+  "share_target": "아기 키우는 친구",
+  "caption": "임산부나 어린 아기가 있다면 매달 식비를 아낄 수 있습니다.\n\n보건소 영양플러스 사업은 분유, 우유, 달걀, 쌀, 감자 등 필수 식재료를 패키지로 묶어 매월 집으로 직접 배송해 주는 정부 복지 제도입니다.\n\n소득 기준 중위소득 80% 이하인 임신부, 출산부, 수유부와 만 6세 미만 영유아가 대상이며, 1인당 월 최대 10만원 상당의 영양식품을 무상 지원받을 수 있습니다.\n\n지자체 예산 소진 시 마감되므로 거주지 보건소 모자보건실에 미리 확인해 보세요.\n\n📌 매일 놓치기 쉬운 정부지원금·생활 정책만 골라 올립니다 → @glend_kr\n\n📤 아기 키우는 친구에게 보내주세요\n\n#정부지원금 #영양플러스 #임산부혜택 #육아정보 #보건소혜택\n\n📰 기사 출처: 메디포뉴스\n\n🎵 Music: Easy Lemon – Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "factcheck": {
+    "mode": "ungrounded",
+    "verdict": "ok",
+    "reason": "",
+    "sources": [],
+    "applied": []
+  },
+  "news": {
+    "title": "대구 서구보건소, 영양플러스 우수사례로 복지부 장관 표창",
+    "source": "메디포뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EeGoyN1NOclBmV3N4cFM3V2IyeGxvTkNIcDJFakVzVXZLV0YwZk8zbGhxRW12XzRZdThTZ096YW42N1MyQ2hRcFBmMVVLN2VxNW1KU1ozY3RyS1R4V1NHZlZLTkU?oc=5",
+    "capture": "output/reel3/news.png"
+  },
+  "length_variant": "mid"
+}

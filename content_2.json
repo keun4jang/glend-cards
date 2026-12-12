@@ -1,0 +1,56 @@
+{
+  "topic": "금융 전산오류 피해 보상 및 대처법",
+  "source_no": 17,
+  "card1": {
+    "title": "은행 전산\n오류 났다",
+    "sub1": "<b>전산 오류</b>로 돈 빠져나갔다면",
+    "sub2": "<b>손해배상</b> 받으세요",
+    "query": "atm keypad closeup",
+    "bg": "https://images.pexels.com/photos/5497952/pexels-photo-5497952.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2160&h=2700"
+  },
+  "card2": {
+    "subtitle": "전산오류\n대처방법",
+    "lines": [
+      "<b>오류 화면</b>을 시간까지 캡처하고",
+      "고객센터 <b>상담 내역</b>을 녹음해야",
+      "금융사 과실 입증이 쉬워집니다"
+    ],
+    "query": "smartphone banking screen",
+    "bg": "https://images.pexels.com/photos/6969809/pexels-photo-6969809.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2160&h=2700"
+  },
+  "card3": {
+    "subtitle": "피해보상\n신청절차",
+    "lines": [
+      "<b>e-금융민원</b> 포털에서 접수하고",
+      "<b>거래내역서</b>와 통화 녹취를 내면",
+      "<b>분쟁조정</b>은 국번없이 1332로"
+    ],
+    "query": "application form desk",
+    "bg": "https://images.pexels.com/photos/9870155/pexels-photo-9870155.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2160&h=2700"
+  },
+  "card4": {
+    "headline": "금융사고 대처법",
+    "items": [
+      "신고처 · <b>금융감독원</b> 1332센터",
+      "서류 · <b>거래내역서</b>와 화면캡처본",
+      "신청처 · <b>e-금융민원센터</b> 누리집",
+      "기한 · 피해 안 날부터 3년 이내"
+    ],
+    "closing": "송금 오류 났을 때 바로 꺼내보세요"
+  },
+  "caption": "902일 동안 몰랐던 통장 전산 오류, 은행이 먼저 알아서 돌려주지 않습니다.\n\n연말 결제와 송금이 몰리는 겨울철에는 금융사 전산망 장애가 빈번하게 일어납니다.\n\n거래 지연이나 중복 출금 피해를 입었다면 전자금융거래법에 따라 손해배상을 요구할 수 있습니다.\n\n오류 발생 시각이 담긴 화면 캡처와 상담 녹취가 있어야 금감원 분쟁조정에서 보상받기 유리합니다.\n\n💾 보상 절차와 필수 준비물은 4번째 장에 정리해뒀어요!\n\n📌 매일 화제의 이슈 카드 받고 싶다면 @glend_kr 팔로우!\n\n은행 전산 오류로 송금 실패나 결제 오류 겪어보신 적 있나요? 댓글로 남겨주세요 👇\n\n#재테크정보 #금융사고 #전자금융 #통장관리 #금융감독원",
+  "factcheck": {
+    "mode": "ungrounded",
+    "verdict": "fixed",
+    "reason": "",
+    "sources": [],
+    "applied": [
+      {
+        "id": "c4.i4",
+        "wrong": "피해 인지 후 30일 이내",
+        "fix": "피해 안 날부터 3년 이내",
+        "why": "전자금융사고 관련 손해배상 청구권 소멸시효는 민법 제766조에 따라 손해 및 가해자를 안 날로부터 3년이며, 30일 제한 규정은 없습니다."
+      }
+    ]
+  }
+}

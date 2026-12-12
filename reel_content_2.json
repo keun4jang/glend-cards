@@ -1,0 +1,127 @@
+{
+  "topic": "겨울철 맑은 날 도로 결빙(블랙아이스) 사고 위험 및 안전 대처 요령",
+  "source_no": 4,
+  "title": "❄️겨울철 도로결빙",
+  "cover": {
+    "title": "맑은 날인데\n<b>81명</b> 숨졌다"
+  },
+  "scenes": [
+    {
+      "narration": "맑은 날 운전하다 한순간에 돕니다",
+      "query": "car skid mark road",
+      "bg": "https://images.pexels.com/photos/10027911/pexels-photo-10027911.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "눈 안 오는 맑은 겨울날 도로 결빙 <b>블랙아이스</b> 사고가 잇따르고 있어요",
+      "query": "frosty asphalt winter",
+      "bg": "https://images.pexels.com/photos/6390208/pexels-photo-6390208.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+      "still": {
+        "url": "https://i.ytimg.com/vi/cgIpZGEZkkU/maxres1.jpg",
+        "source": "연합뉴스TV",
+        "video": "cgIpZGEZkkU"
+      }
+    },
+    {
+      "narration": "5년간 결빙 사망자 <b>81명</b> 중 76%가 눈비 없는 맑은 날 일어났대요",
+      "query": "highway black ice",
+      "bg": "https://images.pexels.com/photos/30262497/pexels-photo-30262497.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+      "still": {
+        "url": "https://i.ytimg.com/vi/5-gPm4N9L64/maxres1.jpg",
+        "source": "연합뉴스TV",
+        "video": "5-gPm4N9L64"
+      }
+    },
+    {
+      "narration": "그늘진 터널 입구나 교량 위 고가도로를 달리는 <b>운전자</b>가 제일 위험해요",
+      "query": "concrete bridge road",
+      "bg": "https://images.pexels.com/photos/11310493/pexels-photo-11310493.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+      "still": {
+        "url": "https://i.ytimg.com/vi/1eswLbcZbBE/maxres1.jpg",
+        "source": "MBCNEWS",
+        "video": "1eswLbcZbBE"
+      }
+    },
+    {
+      "narration": "빙판길은 마른 도로보다 제동거리가 최대 <b>9배</b>까지 늘어나 바로 충돌해요",
+      "query": "car speedometer winter",
+      "bg": "https://images.pexels.com/photos/35069889/pexels-photo-35069889.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+      "still": {
+        "url": "https://i.ytimg.com/vi/uMrfA-3EuYg/maxres1.jpg",
+        "source": "춘천MBC뉴스",
+        "video": "uMrfA-3EuYg"
+      }
+    },
+    {
+      "narration": "결빙 위험 구간에선 규정 최고속도에서 <b>50%</b> 이상 감속해야 안전해요",
+      "query": "traffic speed limit sign",
+      "bg": "https://images.pexels.com/photos/39895193/pexels-photo-39895193.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+      "still": {
+        "url": "https://i.ytimg.com/vi/ubWsAqDtJOg/maxres1.jpg",
+        "source": "MBN News",
+        "video": "ubWsAqDtJOg"
+      }
+    },
+    {
+      "narration": "특히 새벽과 아침 출근 시간대인 <b>오전 6시</b>부터 10시 사이에 집중돼요",
+      "query": "sunrise winter highway",
+      "bg": "https://images.pexels.com/photos/19342870/pexels-photo-19342870.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+      "still": {
+        "url": "https://i.ytimg.com/vi/p5J3vmePEjI/maxres1.jpg",
+        "source": "MBN News",
+        "video": "p5J3vmePEjI"
+      }
+    },
+    {
+      "narration": "차가 미끄러질 때 당황해서 <b>급브레이크</b>를 밟으면 차가 완전히 돌아버려요",
+      "query": "brake pedal foot",
+      "bg": "https://images.pexels.com/photos/5092947/pexels-photo-5092947.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+      "still": {
+        "url": "https://i.ytimg.com/vi/cgIpZGEZkkU/maxres2.jpg",
+        "source": "연합뉴스TV",
+        "video": "cgIpZGEZkkU"
+      }
+    },
+    {
+      "narration": "미끄러질 땐 <b>엔진브레이크</b>를 쓰고 핸들을 꺾지 마세요. 꼭 저장해두세요",
+      "query": "steering wheel hands",
+      "bg": "https://images.pexels.com/photos/3599175/pexels-photo-3599175.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+      "still": {
+        "url": "https://i.ytimg.com/vi/5-gPm4N9L64/maxres2.jpg",
+        "source": "연합뉴스TV",
+        "video": "5-gPm4N9L64"
+      }
+    },
+    {
+      "narration": "맑은 겨울철엔 터널과 교량에서 <b>감속운전</b> 하나로 소중한 생명을 지키세요",
+      "query": "winter highway aerial",
+      "share": "→ 출퇴근 운전하는 친구에게 공유",
+      "bg": "https://images.pexels.com/photos/8381615/pexels-photo-8381615.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920",
+      "still": {
+        "url": "https://i.ytimg.com/vi/1eswLbcZbBE/maxres2.jpg",
+        "source": "MBCNEWS",
+        "video": "1eswLbcZbBE"
+      }
+    },
+    {
+      "outro": true,
+      "narration": "겨울철 <b>교통안전</b> 수칙과 사고 예방법, 매일 핵심만 전해드려요. @glend_kr 팔로우하세요!"
+    }
+  ],
+  "follow_cta": "겨울철 <b>교통안전</b> 수칙과 사고 예방법, 매일 핵심만 전해드려요. @glend_kr 팔로우하세요!",
+  "share_target": "출퇴근 운전하는 친구",
+  "caption": "눈도 안 오고 날씨 맑다고 방심했다가 차가 그대로 돕니다.\n\n최근 5년간 도로 결빙 교통사고로 숨진 81명 중 무려 76%가 눈이나 비가 전혀 오지 않은 맑은 날 발생했습니다.\n\n도로 표면에 얇게 얼어붙은 블랙아이스는 육안으로 마른 아스팔트와 구분이 거의 불가능합니다.\n\n특히 기온이 뚝 떨어지는 오전 6시부터 10시 사이 그늘진 터널 입출구, 교량 위, 고가도로에서 제동거리가 평소의 9배까지 늘어납니다.\n\n결빙 위험 구간을 지날 때는 도로교통법상 규정 속도의 50%까지 반드시 감속하고 차간거리를 평소 2배 이상 확보하세요.\n\n차가 미끄러질 때는 급브레이크나 급핸들 조작을 피하고 엔진브레이크를 활용해 속도를 서서히 줄여야 대형 사고를 막을 수 있습니다.\n\n📌 매일 놓치기 쉬운 생활안전·교통정보만 골라 올립니다 → @glend_kr\n\n📤 출퇴근 운전하는 친구에게 보내주세요!\n\n#블랙아이스 #겨울철운전 #도로결빙 #교통안전 #안전운전팁\n\n📰 기사 출처: 경향신문\n\n🎵 Music: Easy Lemon – Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "factcheck": {
+    "mode": "ungrounded",
+    "verdict": "ok",
+    "reason": "",
+    "sources": [],
+    "applied": []
+  },
+  "news": {
+    "title": "겨울철 도로결빙 교통사고로 5년간 81명 사망···“맑은 날 더 많아”",
+    "source": "경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MaUMxclpZNGU5eGR6d0UzSTdXS1pDNkVxMTFLY09iZkpObjZqY01ad3M1ZW92NnN6VGVUUEZTRnhqX3ZVdjE3LTZJdkJwb1dRXzkwVjBwXzFVZw?oc=5",
+    "capture": "output/reel2/news.png"
+  },
+  "length_variant": "mid"
+}
