@@ -147,6 +147,15 @@ print(f"[길이 변형] {LENGTH_VARIANT} — 목표 {DURATION_DESC}, 장면 {TOT
 RECENT_TOPICS = get_recent_topics()
 AVOID = avoid_line(RECENT_TOPICS)
 
+# 성과 되먹임(2026-12-15): 이 채널에서 실제로 오래 본·바로 넘긴 릴스의 첫 문장(매주 harvest로 갱신). 실패해도 발행은 그대로.
+try:
+    import reel_feedback
+    FEEDBACK = reel_feedback.prompt_block()
+except Exception as _e:
+    print(f"  (성과 되먹임 건너뜀: {_e})", flush=True)
+    FEEDBACK = ""
+print(f"[성과 되먹임] {'넣음' if FEEDBACK else '표본 부족 — 안 넣음'}", flush=True)
+
 # 오늘 날짜(KST)와 계절 — 프롬프트에 날짜가 없어서 모델이 계절을 짐작으로 썼다.
 # 2026-09-26 릴스가 9월에 "봄철 영농기"라고 쓴 게 실제로 나갔다(수확기가 맞다).
 _KST = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)
@@ -166,6 +175,7 @@ PROMPT = f"""
 이 중에서 대중이 가장 반응할 핵심 주제 하나를 직접 골라서, 정보가 꽉 찬 세로 릴스 대본을 만들어줘. 시청자가 이 영상 하나만 보면 그 주제를 완전히 이해하고 바로 행동할 수 있어야 해. 전체 길이는 약 {DURATION_DESC}.
 릴스는 {TOTAL_SCENES}개 장면(scene)으로 구성돼. 각 장면은 성우가 말하는 동시에 화면 중앙에 그대로 뜨는 자막 문장(narration)과 배경 사진 검색어(query)로 이뤄져.
 {AVOID}
+{FEEDBACK}
 
 주제 고르는 기준(공유 설계): 인스타는 '보내기(DM으로 친구에게 공유)'가 비팔로워에게 퍼지는 가장 강한 신호다.
 시청자가 "이거 OO한테 보내야겠다" 하고 **특정한 한 사람**을 떠올릴 주제를 우선 골라라
