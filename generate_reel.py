@@ -42,14 +42,10 @@ GEMINI_MODEL = MODEL_CHAIN[0]
 
 POST_INDEX = sys.argv[1] if len(sys.argv) > 1 else "1"
 
-# 1) 카테고리 결정 — 1번=경제, 2번=사건사고, 3번=건강
-ECONOMY_QUERIES = [
-    "정부지원금 OR 환급 OR 세금 혜택 OR 신청 마감 when:1d",
-    "금리 OR 예금 OR 적금 OR 대출 조건 when:1d",
-    "부동산 OR 청약 OR 전세 OR 임대 when:1d",
-    "카드혜택 OR 재테크 OR 절약 OR 연말정산 when:1d",
-]
-INCIDENT_QUERY = "사건 OR 사고 OR 논란 OR 충격 when:1d"
+# 1) 카테고리 결정 — 1번=지원금·환급, 2번=손해 막는 정보(2026-12-15 주제 좁힘, topics.py), 3번=건강(로테이션에서 뺌)
+import topics
+ECONOMY_QUERIES = topics.MONEY_QUERIES
+INCIDENT_QUERY = random.choice(topics.LOSS_QUERIES)
 HEALTH_QUERY = "다이어트 OR 영양 OR 수면 OR 건강관리 when:1d"
 
 CATEGORY = {"1": "economy", "2": "incident", "3": "health"}.get(POST_INDEX, "economy")
@@ -85,13 +81,13 @@ if CATEGORY == "health":
     HOOK = '"~하면 몸 망친다" 류의 경각심 자극형'
     QEX = '"healthy meal bowl", "running shoes closeup", "dark bedroom night"'
 elif CATEGORY == "incident":
-    PERSONA = "너는 'GLEND'라는 트렌드 인스타그램 릴스 채널의 전문 작가야. 자극적·공감형 사건·사고·논란을 배경부터 대처법까지 꽉 채워 전한다."
-    TOPIC_DESC = "오늘의 최신 사건·사고·논란 관련 뉴스 제목 목록"
+    PERSONA = "너는 'GLEND'라는 생활 돈 정보 인스타그램 릴스 채널의 전문 작가야. 사건·사고를 '남의 일 뉴스'가 아니라 시청자도 당할 수 있는 돈 손해·처벌로 바꿔 전한다 — 과태료·벌금, 사기 수법, 전세·계약 함정, 보험금·피해 보상. 무엇을 하면 손해를 막는지까지 꽉 채운다."
+    TOPIC_DESC = "오늘의 과태료·사기·계약 피해·보상 관련 뉴스 제목 목록"
     HOOK = '충격 사실 제시형 (질문형 아님 — 물음표로 끝내지 마라)'
     QEX = '"car accident night", "police line tape", "ambulance lights night"'
 else:
-    PERSONA = "너는 'GLEND'라는 경제·재테크 실전 꿀팁 인스타그램 릴스 채널의 전문 작가야. 이득/손해 정보를 조건·금액·절차까지 꽉 채워 전한다."
-    TOPIC_DESC = "오늘의 최신 경제/재테크 관련 뉴스 제목 목록"
+    PERSONA = "너는 'GLEND'라는 생활 돈 정보 인스타그램 릴스 채널의 전문 작가야. 전국 누구나 받을 수 있는 지원금·환급·공제를 대상·금액·신청처·마감까지 꽉 채워 전한다."
+    TOPIC_DESC = "오늘의 지원금·환급·공제 관련 뉴스 제목 목록"
     HOOK = '"~안 하면 손해" 류의 손실 회피형'
     QEX = '"korean won bills", "korean won calculator desk", "seoul apartment buildings"'
 
@@ -146,6 +142,7 @@ print(f"[길이 변형] {LENGTH_VARIANT} — 목표 {DURATION_DESC}, 장면 {TOT
 
 RECENT_TOPICS = get_recent_topics()
 AVOID = avoid_line(RECENT_TOPICS)
+SCOPE = topics.SCOPE if CATEGORY != "health" else ""
 
 # 성과 되먹임(2026-12-15): 이 채널에서 실제로 오래 본·바로 넘긴 릴스의 첫 문장(매주 harvest로 갱신). 실패해도 발행은 그대로.
 try:
@@ -176,6 +173,7 @@ PROMPT = f"""
 릴스는 {TOTAL_SCENES}개 장면(scene)으로 구성돼. 각 장면은 성우가 말하는 동시에 화면 중앙에 그대로 뜨는 자막 문장(narration)과 배경 사진 검색어(query)로 이뤄져.
 {AVOID}
 {FEEDBACK}
+{SCOPE}
 
 주제 고르는 기준(공유 설계): 인스타는 '보내기(DM으로 친구에게 공유)'가 비팔로워에게 퍼지는 가장 강한 신호다.
 시청자가 "이거 OO한테 보내야겠다" 하고 **특정한 한 사람**을 떠올릴 주제를 우선 골라라
@@ -565,10 +563,11 @@ for gen_try in range(1, TRIES + 1):
 
     dup = find_duplicate(cand.get("topic", ""), RECENT_TOPICS)
     pol = political_hit(cand)
+    narrow = topics.narrow_audience(cand.get("topic", "")) if CATEGORY != "health" else ""
     length = length_issue(cand)
     share = share_issues(cand)
     hook = hook_issues(cand)
-    if not (dup or pol or length or share or hook):
+    if not (dup or pol or narrow or length or share or hook):
         # 사실 확인 — 틀린 수치·단정은 제자리에서 고치고, 핵심 전제가 거짓이면 한 번만 다른 주제로 재생성
         fc = factcheck.check(cand, "reel", headlines)
         if fc["verdict"] == "reject" and fc_rejects == 0 and gen_try < TRIES:
@@ -586,11 +585,14 @@ for gen_try in range(1, TRIES + 1):
     est = est_seconds(trimmed)
     off = (max(0.0, MID_MIN_SEC - est, est - MID_MAX_SEC)
            + 3.0 * max(0, len(cand["scenes"]) - len(trimmed) - 2)) if LENGTH_VARIANT == "mid" else 0.0
-    score = (bool(dup or pol), off, len(hook), len(share))
+    score = (bool(dup or pol or narrow), off, len(hook), len(share))
     if best is None or score < best[0]:
         best = (score, cand)
 
-    if pol:
+    if narrow:
+        print(f"  대상이 좁은 주제({narrow}) — 재생성 {gen_try}/{TRIES}: '{cand.get('topic')}'", flush=True)
+        correction = topics.narrow_correction(narrow)
+    elif pol:
         print(f"  정치 주제('{pol}') — 재생성 {gen_try}/{TRIES}: '{cand.get('topic')}'", flush=True)
         correction = political_correction(pol)
     elif dup:
@@ -710,8 +712,8 @@ from pexels import get_photo   # 간판·로고 거르기 포함(pexels.py)
 #   전환은 "이 계정을 팔로우하면 앞으로 뭘 받는지"가 구체적일 때 일어나므로,
 #   방금 본 주제와 이어지는 약속을 매번 새로 쓰게 한다.
 FOLLOW_FALLBACK = {
-    "economy": "놓치면 사라지는 <b>지원금</b> 소식, 매일 골라 올려요. @glend_kr 팔로우하세요!",
-    "incident": "당하기 전에 알아야 할 <b>대처법</b>, 매일 올려요. @glend_kr 팔로우하세요!",
+    "economy": "놓치면 사라지는 <b>지원금·환급</b>, 매일 골라드려요. @glend_kr 팔로우!",
+    "incident": "당하기 전에 막는 <b>돈 손해</b>, 매일 짚어드려요. @glend_kr 팔로우!",
     "health": "돈 안 드는 <b>건강 관리법</b>, 매일 하나씩 알려드려요. @glend_kr 팔로우하세요!",
 }[CATEGORY]
 

@@ -42,14 +42,10 @@ GEMINI_MODEL = MODEL_CHAIN[0]
 
 POST_INDEX = sys.argv[1] if len(sys.argv) > 1 else "1"
 
-# 1) 카테고리 결정 — 1번=경제, 2번=사건사고, 3번=건강 고정
-ECONOMY_QUERIES = [
-    "정부지원금 OR 환급 OR 세금 혜택 OR 신청 마감 when:1d",
-    "금리 OR 예금 OR 적금 OR 대출 조건 when:1d",
-    "부동산 OR 청약 OR 전세 OR 임대 when:1d",
-    "카드혜택 OR 재테크 OR 절약 OR 연말정산 when:1d",
-]
-INCIDENT_QUERY = "사건 OR 사고 OR 논란 OR 충격 when:1d"
+# 1) 카테고리 결정 — 1번=지원금·환급, 2번=손해 막는 정보(2026-12-15 주제 좁힘, topics.py), 3번=건강(로테이션에서 뺌)
+import topics
+ECONOMY_QUERIES = topics.MONEY_QUERIES
+INCIDENT_QUERY = random.choice(topics.LOSS_QUERIES)
 HEALTH_QUERY = "다이어트 OR 영양 OR 수면 OR 건강관리 when:1d"
 
 CATEGORY = {"1": "economy", "2": "incident", "3": "health"}.get(POST_INDEX, "economy")
@@ -91,14 +87,14 @@ if CATEGORY == "health":
     QUERY_EXAMPLE = '건강/운동은 "healthy meal bowl", "running shoes closeup"; 수면은 "sleeping bedroom night"; 정신건강은 "calm candle interior"'
     LAST_LINE_EXAMPLE = '"<b>하루 20분</b>부터 시작하세요", "<b>3개월</b> 뒤 다시 확인하세요"'
 elif CATEGORY == "incident":
-    PERSONA = "너는 'GLEND'라는 트렌드 인스타그램 채널의 전문 카드뉴스 작가야. 단순 사건 요약이 아니라, 독자가 \"이거 진짜야?\", \"나도 이런 경험 있어\" 하고 반응할 만큼 자극적이거나 공감을 유발하는 사건·사고·논란 소재를 다룬다."
-    TOPIC_DESC = "오늘의 최신 사건·사고·논란 관련 뉴스 제목 목록"
-    PICK_DESC = '일반 대중이 가장 관심 가질 만하고, 자극적이거나 충격적이거나 공감을 유발하는 핵심 주제 하나를 직접 골라서, 5장짜리 카드뉴스 내용을 만들어줘. 단순 사실 나열보다 배경/맥락/파장을 구체적으로 담아.'
+    PERSONA = "너는 'GLEND'라는 생활 돈 정보 인스타그램 채널의 전문 카드뉴스 작가야. 사건·사고를 남의 일이 아니라 독자도 당할 수 있는 돈 손해·처벌(과태료·사기·계약 함정·보상)로 바꿔, 손해를 막는 방법까지 담는다."
+    TOPIC_DESC = "오늘의 과태료·사기·계약 피해·보상 관련 뉴스 제목 목록"
+    PICK_DESC = '독자도 당할 수 있는 돈 손해·처벌(과태료, 사기 수법, 계약 함정, 보상 기준) 중 핵심 주제 하나를 직접 골라서, 5장짜리 카드뉴스 내용을 만들어줘. 무엇을 하면 손해를 막는지(확인할 것·신고처·기한·금액)를 구체적으로 담아.'
     HOOK_STYLE = '질문형 또는 충격적 사실 제시형 후킹을 우선 고려.'
     SAVE_LINE = '4번째 장(연두색 요약)에 무엇이 정리돼 있는지 밝히는 한 줄(예: "💾 신고 절차·보상 기준은 4번째 장에 정리해뒀어요") 또는 "📤 같이 얘기하고 싶은 친구에게 공유해주세요!" 중 하나. 그냥 "저장해두세요"라고 시키지 말 것 — 무엇이 저장되는지 알아야 저장한다.'
     SAVE_GOOD = "나에게도 닥칠 수 있어 대비법이 필요한 것 (피해 예방법, 신고·구제 절차, 보상 기준, 법 개정으로 바뀐 내 권리)"
     SAVE_BAD = "읽고 나면 할 일이 없는 것 (단순 사건 요약, 남 얘기, 연예·정치 가십)"
-    FOLLOW_LINE = '"📌 매일 화제의 이슈 카드 받고 싶다면 @glend_kr 팔로우!"'
+    FOLLOW_LINE = '"📌 당하기 전에 막는 돈 손해, 매일 정리해요 → @glend_kr"'
     QUERY_EXAMPLE = '사건·사고류는 "car accident night", "police line tape", "ambulance lights night"'
     LAST_LINE_EXAMPLE = '"<b>피해 신고</b>는 국번없이 1332", "<b>계약 전</b> 반드시 확인하세요"'
 else:
@@ -109,7 +105,7 @@ else:
     SAVE_LINE = '4번째 장(연두색 요약)에 무엇이 정리돼 있는지 밝히는 한 줄(예: "💾 신청처·조건·기한은 4번째 장에 정리해뒀어요") 또는 "📤 대상자인 친구에게 공유해주세요!" 중 하나. 그냥 "저장해두세요"라고 시키지 말 것 — 무엇이 저장되는지 알아야 저장한다.'
     SAVE_GOOD = "신청 절차·자격 조건·기한·금액이 명확한 것 (지원금, 환급, 청약, 공제, 신고 방법, 제도 변경)"
     SAVE_BAD = "읽고 나면 할 일이 없는 것 (시황 분석, 전망, 금리 해설, 남 얘기)"
-    FOLLOW_LINE = '"📌 매일 놓치기 쉬운 재테크 정보 받고 싶다면 @glend_kr 팔로우!"'
+    FOLLOW_LINE = '"📌 놓치면 사라지는 지원금·환급, 매일 골라드려요 → @glend_kr"'
     QUERY_EXAMPLE = '정부지원금은 "korean won bills", "korean won calculator desk"; 부동산은 "apartment korea", "real estate contract"; 금융상품은 "bankbook desk", "korean won cash"'
     LAST_LINE_EXAMPLE = '"<b>12월 31일</b>까지 신청하세요", "<b>정부24</b>에서 바로 확인하세요"'
 
@@ -134,6 +130,7 @@ PROMPT = f"""
 
 이 중에서 {PICK_DESC}
 {AVOID}
+{topics.SCOPE if CATEGORY != 'health' else ''}
 - 정당·선거·정치인 관련 뉴스는 절대 고르지 마. 이 채널은 정치 중립 생활정보 채널이다(정부 정책·지원금 소식은 괜찮다).
 
 주제 선정의 최우선 기준 — **저장 가치**:
@@ -336,6 +333,13 @@ for gen_try in range(1, TRIES + 1):
         correction = ("\n\n[매우 중요] 직전 응답이 형식 오류로 거절됐다. "
                       "지정한 JSON 형식만, 다른 설명 없이 출력해라.")
         time.sleep(5)
+        continue
+
+    narrow = topics.narrow_audience(cand.get("topic", "")) if CATEGORY != "health" else ""
+    if narrow and gen_try < TRIES:
+        print(f"  대상이 좁은 주제({narrow}) — 재생성 {gen_try}/{TRIES}: '{cand.get('topic')}'")
+        correction = topics.narrow_correction(narrow)
+        time.sleep(3)
         continue
 
     pol = political_hit(cand)

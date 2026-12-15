@@ -10,13 +10,14 @@
 import datetime
 
 KST = datetime.timezone(datetime.timedelta(hours=9))
-CATEGORY_NAME = {"1": "경제", "2": "사건사고", "3": "건강"}
+CATEGORY_NAME = {"1": "지원금·환급", "2": "손해 막는 정보", "3": "건강"}
+# 2026-12-15: 건강을 빼고 두 갈래만 돈다(topics.py). 슬롯 0=카드, 1·2=릴스 — 하루 안에서 서로 다른 갈래, 매일 한 칸씩 밀린다.
 
 
 def topic_for_slot(slot):
     """slot(0~2)에 오늘 배정된 주제 인덱스('1'~'3') 반환"""
     doy = datetime.datetime.now(KST).timetuple().tm_yday
-    return str(((doy + slot) % 3) + 1)
+    return str(((doy + slot) % 2) + 1)
 
 
 def describe(slot):
