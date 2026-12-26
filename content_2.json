@@ -1,0 +1,55 @@
+{
+  "topic": "대출모집인 5만9천명 개인정보 유출 및 보이스피싱 2차 피해 방지법",
+  "source_no": 18,
+  "card1": {
+    "title": "대출모집인\n정보 유출",
+    "sub1": "5만9천명 <b>개인정보</b> 털렸다",
+    "sub2": "<b>금융사기</b> 비상",
+    "query": "online banking phone screen",
+    "bg": "https://images.pexels.com/photos/7621358/pexels-photo-7621358.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2160&h=2700"
+  },
+  "card2": {
+    "subtitle": "은행연합회\n해킹 피해",
+    "lines": [
+      "주민번호와 주소 포함",
+      "대출모집인 정보 유출",
+      "보이스피싱 악용 위험"
+    ],
+    "query": "bankbook and calculator",
+    "bg": "https://images.pexels.com/photos/7580756/pexels-photo-7580756.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2160&h=2700"
+  },
+  "card3": {
+    "subtitle": "2차 피해\n막는 요령",
+    "lines": [
+      "금융감독원 <b>파인</b> 접속",
+      "개인정보 노출자 등록",
+      "<b>신규대출</b> 원천 차단"
+    ],
+    "query": "keyboard and security lock",
+    "bg": "https://images.pexels.com/photos/37095097/pexels-photo-37095097.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2160&h=2700"
+  },
+  "card4": {
+    "headline": "유출 피해 방지 요약",
+    "items": [
+      "등록처 · 금융소비자정보포털 <b>파인</b>",
+      "대상 · <b>5만9천명</b> 유출 피해자",
+      "기간 · 사고 즉시 <b>24시간</b> 상시",
+      "조치 · <b>신규대출</b> 거래 제한 신청"
+    ],
+    "closing": "유출 사고 직후 이 카드만 다시 보면 됩니다"
+  },
+  "caption": "주민번호까지 털린 5만9천명, 내 정보도 유출됐다면 지금 바로 확인해야 합니다.\n\n은행연합회 해킹 사고로 대출모집인들의 개인정보가 유출되면서 보이스피싱과 대출 사기 위험이 커졌습니다.\n\n금융감독원 파인 사이트에 접속해 개인정보 노출자 사고예방 시스템에 즉시 등록하세요.\n\n등록해두면 본인도 모르게 진행되는 신규 대출과 계좌 개설을 원천 차단할 수 있습니다.\n\n💾 2차 피해 막는 등록 절차는 4번째 장에 정리해뒀어요\n\n📌 당하기 전에 막는 돈 손해, 매일 정리해요 → @glend_kr\n\n여러분 주변에도 대출모집인이 있다면 이 소식을 공유해주세요 👇\n\n#금융사기 #개인정보유출 #보이스피싱예방 #금융감독원 #파인\n\n📰 기사 출처: 더퍼블릭",
+  "factcheck": {
+    "mode": "ungrounded",
+    "verdict": "ok",
+    "reason": "",
+    "sources": [],
+    "applied": []
+  },
+  "news": {
+    "title": "은행연합회도 뚫렸다, 대출모집인 5만9000여명 정보 유출…박종복 회장 공개 사과",
+    "source": "더퍼블릭",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nOUtWRlFBSWFrVGJ2Q0tDbFY2VlBYZzJ5M3I0RHBJYUQ4LUJGNWNuYnZjejN6alRhVlhteTZzYnVhTks5OHQ3dDgybWpyeWhVdG1kRjlxY2xqMEY1TDRSZHZCVEQ1dVpZSHZN0gFvQVVfeXFMTk1CdFMwamtCaWhsOVgtbWRydW8td1lnVlRmbHhMTGphbW5wMzFVTVN6OGotLTdJQ3I0bThkVzZRT2lxTjE5VVJVS2pWUXdsRlFSTkNCWnBLTU9VbWQ1RzZpM2QwZV9zN0xhLTJPdFAw?oc=5",
+    "capture": "output/post2/news.png"
+  }
+}

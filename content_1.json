@@ -1,0 +1,55 @@
+{
+  "topic": "주거급여 1인 131만원 이하면 신청",
+  "source_no": 16,
+  "card1": {
+    "title": "올해 탈락했어도\n다시 신청하세요",
+    "sub1": "기준 완화로 <b>주거급여</b> 대상 확대",
+    "sub2": "월세 지원금 <b>지금</b> 확인",
+    "query": "korean won bills calculator desk",
+    "bg": "https://images.pexels.com/photos/6927368/pexels-photo-6927368.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2160&h=2700"
+  },
+  "card2": {
+    "subtitle": "지원 기준과\n금액 확인",
+    "lines": [
+      "1인 가구 <b>소득인정액</b> 기준",
+      "월 131만3300원 <b>이하</b> 충족",
+      "서울 월세 최대 <b>38만원</b> 지원"
+    ],
+    "query": "apartment building exterior seoul",
+    "bg": "https://images.pexels.com/photos/11851279/pexels-photo-11851279.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2160&h=2700"
+  },
+  "card3": {
+    "subtitle": "신청 방법과\n놓치면 손해",
+    "lines": [
+      "방문 신청은 <b>행정복지센터</b> 이용",
+      "온라인 신청은 <b>복지로나</b> 접속",
+      "<b>연말</b>까지 반드시 신청 완료"
+    ],
+    "query": "application form pen desk",
+    "bg": "https://images.pexels.com/photos/9870155/pexels-photo-9870155.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2160&h=2700"
+  },
+  "card4": {
+    "headline": "주거급여 핵심 요약",
+    "items": [
+      "신청처 · <b>복지로나</b> 또는 동주민센터",
+      "소득기준 · 1인 <b>131만</b> 이하",
+      "지원금액 · 서울 월세 최대 <b>38만</b>",
+      "준비서류 · 신분증 및 <b>임대차계약서</b>"
+    ],
+    "closing": "이사나 소득 변동으로 자격이 생겼을 때 다시 꺼내보세요"
+  },
+  "caption": "월세 부담 더는 주거급여, 작년에 탈락했어도 올해 기준이 바뀌었다면 다시 받을 수 있습니다.\n\n1인 가구 소득인정액이 월 131만3300원 이하라면 서울 기준 최대 38만1000원의 월세 지원을 받을 수 있습니다.\n\n이전 탈락 이력과 상관없이 재신청이 가능하니 조건에 해당한다면 놓치지 말고 신청하셔야 합니다.\n\n💾 신청처·소득기준·준비서류는 4번째 장에 정리해뒀어요\n\n📌 놓치면 사라지는 지원금·환급, 매일 골라드려요 → @glend_kr\n\n여러분 주변에 월세로 고민하는 친구가 있다면 알려주세요 👇\n\n#주거급여 #월세지원 #복지정책 #정부지원금 #생활정보\n\n📰 기사 출처: 경제시그널",
+  "factcheck": {
+    "mode": "ungrounded",
+    "verdict": "ok",
+    "reason": "",
+    "sources": [],
+    "applied": []
+  },
+  "news": {
+    "title": "주거급여 내년 1인 131만3300원 이하면 받는다, 서울 월세 38만1000원까지…올해 탈락했어도 다시 신청",
+    "source": "경제시그널",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMa3p1UnBzV2lMYjkzdnljbHpyYmpBaEVodTNGYUZNcHdJaWREbFoxOHMtaE45bVNzTHp4R2VwM3dIeEV3NDR5S0ZjSEJvWHJYWGZaMkZFVHpyejc1MVBFcm50OEdzYVVaOVk5VjEzTVlCOFk?oc=5",
+    "capture": "output/post1/news.png"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "topic": "연말정산 연금계좌 납입 세액공제",
+  "source_no": 2,
+  "title": "연말정산 💸",
+  "cover": {
+    "title": "연금저축 안 넣으면\n<b>198만원</b> 날린다"
+  },
+  "scenes": [
+    {
+      "narration": "연금저축 안 넣으면 <b>198만원</b> 날린다",
+      "query": "korean won bills and calculator",
+      "bg": "https://images.pexels.com/photos/6927368/pexels-photo-6927368.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "연말정산 연금계좌 납입으로 최대 <b>198만원</b>까지 세액공제를 받을 수 있어요",
+      "query": "tax document and calculator",
+      "bg": "https://images.pexels.com/photos/6863178/pexels-photo-6863178.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "올해가 가기 전에 본인 명의 계좌에 돈을 넣어야 세금 혜택을 온전히 챙겨요",
+      "query": "calendar page closeup",
+      "bg": "https://images.pexels.com/photos/29509484/pexels-photo-29509484.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "근로소득이 있는 직장인이라면 누구나 <b>연금</b>저축과 IRP 계좌를 활용 가능해요",
+      "query": "office desk and laptop",
+      "bg": "https://images.pexels.com/photos/3747070/pexels-photo-3747070.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "총급여 5500만원 이하면 16.5% 공제로 최대 <b>198만원</b>까지 돌려받아요",
+      "query": "korean won cash stack",
+      "bg": "https://images.pexels.com/photos/40996029/pexels-photo-40996029.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "금융사 홈피나 앱에서 올해 납입액을 확인하고 부족한 금액을 오늘 채우세요",
+      "query": "online banking phone screen",
+      "bg": "https://images.pexels.com/photos/7621358/pexels-photo-7621358.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "실제 마감은 <b>12월</b> 31일까지 납입을 완료해야 올해 공제 대상에 포함돼요",
+      "query": "desk clock closeup",
+      "bg": "https://images.pexels.com/photos/37808313/pexels-photo-37808313.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "<b>은행</b> 상품보다 세액공제 한도가 더 넓은 증권사 IRP를 놓치는 분이 많아요",
+      "query": "bankbook and pen",
+      "bg": "https://images.pexels.com/photos/7012252/pexels-photo-7012252.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "연금저축 <b>600만원</b>과 IRP 300만원을 합쳐 총 900만원까지 채우면 유리해요",
+      "query": "piggy bank and coins",
+      "bg": "https://images.pexels.com/photos/3943724/pexels-photo-3943724.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "조건만 맞으면 5분 납입으로 <b>198만원</b>, 오늘 안에 계좌를 확인하세요",
+      "query": "korean won bills and credit card",
+      "share": "→ 같이 일하는 직장인 동료에게 공유",
+      "bg": "https://images.pexels.com/photos/6289070/pexels-photo-6289070.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "outro": true,
+      "narration": "놓치면 아까운 <b>연말정산</b> 꿀팁, 매일 하나씩 알려드려요. @glend_kr 팔로우하세요!"
+    }
+  ],
+  "follow_cta": "놓치면 아까운 <b>연말정산</b> 꿀팁, 매일 하나씩 알려드려요. @glend_kr 팔로우하세요!",
+  "share_target": "같이 일하는 직장인 동료",
+  "caption": "연말정산 연금계좌 납입으로 최대 198만원 공제받는 방법, 알고 계셨나요?\n\n올해가 가기 전에 본인 명의 연금저축과 IRP 계좌에 납입하면 총급여에 따라 최대 198만원의 세액공제 혜택을 챙길 수 있습니다. 은행 상품보다 한도가 유리한 증권사를 활용하는 것도 방법입니다.\n\n실제 마감은 12월 31일 오늘까지 납입을 완료해야 하니 지금 바로 확인해 보세요.\n\n📌 매일 놓치기 쉬운 정부지원금·절세 정책만 골라 올립니다 → @glend_kr\n\n📤 같이 일하는 직장인 동료에게 보내주세요\n\n#연말정산 #연금저축 #IRP #세액공제 #절세꿀팁\n\n📰 기사 출처: 기독일보\n\n🎵 Music: Easy Lemon – Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "factcheck": {
+    "mode": "ungrounded",
+    "verdict": "ok",
+    "reason": "",
+    "sources": [],
+    "applied": []
+  },
+  "news": {
+    "title": "연말정산 연금계좌 납입으로 최대 198만원 공제",
+    "source": "기독일보",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBHSVd4Z3hCcFIydW1KU2dqQlNCVWhjZjRhVjVjM2pvenZHYUxwMlNidjJ6WWhqRVJKNW1wQjZ4dEw4RVRGekhlQ2FTU1dxN0FTZUlkMUlSc9IBXEFVX3lxTE5jVHpMV0FaREpkNUxJaWFNb2t4a2NSbHZoRFhDamJKeHItNXhKODE5bW5LRDQzOXp3WXdybGl1Tmdpc3RZcm95a0c2dS1Pdy13WkJZaF9DUmpNeXRq?oc=5",
+    "capture": "output/reel1/news.png"
+  },
+  "length_variant": "mid"
+}
