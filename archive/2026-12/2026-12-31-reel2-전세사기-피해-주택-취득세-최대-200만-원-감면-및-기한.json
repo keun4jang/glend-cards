@@ -1,0 +1,115 @@
+{
+  "kind": "reel",
+  "index": "2",
+  "published_kst": "2026-12-31T02:54:17+09:00",
+  "topic": "전세사기 피해 주택 취득세 최대 200만 원 감면 및 기한",
+  "content": {
+    "topic": "전세사기 피해 주택 취득세 최대 200만 원 감면 및 기한",
+    "source_no": 12,
+    "title": "전세사기 취득세 🏷️",
+    "cover": {
+      "title": "전세사기 당했다면\n<b>200만원</b> 감면"
+    },
+    "scenes": [
+      {
+        "narration": "전세사기 피해자 취득세 감면",
+        "query": "korean won cash desk",
+        "bg": "https://images.pexels.com/photos/20157487/pexels-photo-20157487.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "경매로 넘아간 피해주택을 직접 취득하면 <b>200만원</b>까지 세금을 아낍니다.",
+        "query": "tax document and calculator",
+        "bg": "https://images.pexels.com/photos/6863178/pexels-photo-6863178.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "정부는 전세사기 피해자의 주거 안정을 돕기 위해 특별법에 따른 세제 지원을 운영하고 있어요.",
+        "query": "government office building exterior",
+        "bg": "https://images.pexels.com/photos/19228731/pexels-photo-19228731.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "지원 대상은 전세사기피해자로 결정된 사람이 피해 주택을 낙찰받아 매입하는 경우에 해당해요.",
+        "query": "house key on wooden table",
+        "bg": "https://images.pexels.com/photos/20693249/pexels-photo-20693249.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "취득세는 주택 가액에 따라 최대 <b>200만 원</b>까지 감면되며 한도를 넘는 금액은 일반 세율이 적용돼요.",
+        "query": "korean won bills stack",
+        "bg": "https://images.pexels.com/photos/40996029/pexels-photo-40996029.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "지자체 담당 부서나 <b>주민센터</b>를 직접 방문하거나 위택스 사이트에서 온라인으로 신청하면 돼요.",
+        "query": "online banking phone screen",
+        "bg": "https://images.pexels.com/photos/7621358/pexels-photo-7621358.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "지원 기한을 넘기면 <b>감면</b> 혜택이 사라질 수 있으니 소유권 이전 등기 전에 미리 확인해야 해요.",
+        "query": "calendar and pen closeup",
+        "bg": "https://images.pexels.com/photos/6823398/pexels-photo-6823398.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "narration": "피해 주택 취득세 <b>200만원</b> 혜택, 기한 넘기기 전에 오늘 바로 신청하세요.",
+        "query": "calculator and financial report",
+        "share": "→ 전세 사는 친구에게 공유",
+        "bg": "https://images.pexels.com/photos/7580756/pexels-photo-7580756.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+      },
+      {
+        "outro": true,
+        "narration": "놓치기 쉬운 <b>정부지원금</b>, 매일 하나씩 찾아드려요. @glend_kr 팔로우하세요!"
+      }
+    ],
+    "follow_cta": "놓치기 쉬운 <b>정부지원금</b>, 매일 하나씩 찾아드려요. @glend_kr 팔로우하세요!",
+    "share_target": "전세 사는 친구",
+    "caption": "전세사기 피해 주택 취득세 최대 200만 원 감면 혜택!\n\n전세사기로 마음고생 하시는 분들이 꼭 챙겨야 할 세제 지원 소식입니다. 피해 주택을 직접 낙찰받을 때 발생하는 취득세를 최대 200만 원까지 감면받을 수 있습니다.\n\n지원 대상에 해당하신다면 등기 전 미리 확인하시고 기한 내에 신청해 세금 부담을 줄여보세요.\n\n📌 매일 놓치기 쉬운 정부지원금·정책만 골라 올립니다 → @glend_kr\n\n📤 전세 사는 친구에게 보내주세요\n\n#전세사기 #취득세감면 #정부지원금 #부동산정보 #생활정보\n\n📰 기사 출처: 리얼캐스트\n\n🎵 Music: Easy Lemon – Kevin MacLeod (incompetech.com), CC BY 4.0",
+    "factcheck": {
+      "mode": "ungrounded",
+      "verdict": "fixed",
+      "reason": "",
+      "sources": [],
+      "applied": [
+        {
+          "id": "s5",
+          "wrong": "취득세는 주택 가액에 따라 최대 200만원까지 면제되며 한도를 넘어도 전액 면제 혜택이 있어요.",
+          "fix": "취득세는 주택 가액에 따라 최대 200만 원까지 감면되며 한도를 넘는 금액은 일반 세율이 적용돼요.",
+          "why": "전세사기 피해주택 취득세 감면은 최대 200만 원 한도의 '면제(감면)'이며 한도를 넘는 금액 전체가 전액 면제되는 것은 아님"
+        }
+      ]
+    },
+    "news": {
+      "title": "전세사기 피해주택 취득세 최대 200만원 감면…해 넘기면 어떻게 되나",
+      "source": "리얼캐스트",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96MWM4enQ0bTFxUGx1bmhqZUg5dllnYTJNMkc3bWpCcTVkZzlFYS1sbTRKbG5uLWdZbXVGb1lBcGx3cVZTNF96Y182Q284RDRlQ1dzMUFZX0UzUXhkMFlCdkNOd3JfQmZf0gFsQVVfeXFMTUQyTGtiQzRPUFJZVWpzWjFISEdOWFltWVFqa2R2T3ZYODVlZ1ZUQUg4c2VUNXp6d2FOQmtOVkNIMGZDU0p0ZFZfbThvRmp1QTBDcmFid1R5VGFtTjYzN3JDQzlXRUJYSWkzT0pz?oc=5",
+      "capture": "output/reel2/news.png"
+    },
+    "length_variant": "mid"
+  },
+  "length_variant": "mid",
+  "article": {
+    "title": "전세사기 피해 주택 취득세 감면 조건과 신청 방법",
+    "description": "전세사기 피해 주택을 낙찰받을 때 취득세를 최대 200만 원까지 감면받는 방법과 지원 조건을 안내합니다.",
+    "keywords": [
+      "전세사기 피해자",
+      "취득세 감면",
+      "피해 주택 매입",
+      "지방세 감면",
+      "전세사기 특별법"
+    ],
+    "body_markdown": "전세사기 피해로 마음고생을 겪고 계신 분들을 위해 정부는 주거 안정을 위한 세제 지원 제도를 운영하고 있습니다. 경매나 공매를 통해 넘어간 살던 집을 본인이 직접 낙찰받아 취득하는 경우, 발생 비용 중 일부를 경감받을 수 있습니다. 대표적인 혜택이 바로 취득세 감면입니다. 복잡한 절차 속에서 세금 부담이라도 덜기 위해 대상자라면 반드시 챙겨야 할 정보입니다.\n\n## 누가 지원받을 수 있나요\n\n본 혜택은 아무나 받을 수 있는 것은 아니며, 관련 법령에 따른 요건을 충족해야 합니다.\n\n* 전세사기피해자로 최종 결정된 사람\n* 경매 또는 공매 절차를 통해 본인이 거주하던 피해 주택을 직접 낙찰받아 매입하는 경우\n\n지원을 받기 위해서는 우선적으로 적법한 절차를 거쳐 전세사기피해자 지위를 인정받아야 하므로, 아직 피해자 결정 전이라면 관할 기관을 통해 관련 절차를 먼저 진행해야 합니다.\n\n## 얼마나 감면받을 수 있나요\n\n취득세 감면 혜택은 주택 가액에 따라 차등 적용되며 한도가 정해져 있습니다.\n\n* 감면 한도: 최대 200만 원\n* 초과분 적용: 감면 한도인 200만 원을 초과하는 금액에 대해서는 일반적인 취득세율이 적용됩니다.\n\n주택의 가액과 산출된 세액에 따라 실제 감면받는 금액이 달라질 수 있으므로, 매입을 진행하는 주택의 정확한 세액 계산이 필요합니다.\n\n## 어떻게 신청하나요\n\n취득세 감면을 받기 위해서는 직접 신청 절차를 밟아야 합니다. 사전에 방법을 확인하고 진행하는 것이 안전합니다.\n\n* 방문 신청: 지자체 담당 부서 또는 주민센터를 직접 방문하여 신청\n* 온라인 신청: 위택스(WETAX) 공식 사이트를 통해 인터넷으로 접수\n\n신청 과정에서 요구하는 증빙 서류나 확인서가 있을 수 있으므로 방문 또는 온라인 접수 전 관할 지자체나 위택스 고객센터를 통해 필요 서류를 미리 확인하는 것이 좋습니다.\n\n## 주의해야 할 점은 무엇인가요\n\n세제 혜택을 놓치지 않기 위해 반드시 확인해야 할 기한과 주의사항이 있습니다.\n\n* 지원 기한 준수: 정해진 기한을 넘기면 감면 혜택이 사라질 수 있습니다.\n* 등기 전 확인: 소유권 이전 등기를 완료하기 전에 반드시 감면 대상 여부와 신청 기한을 미리 확인해야 합니다. 등기 이후에는 혜택 적용이 어려워질 수 있으니 매입 절차 중에 미리 챙겨야 합니다.\n\n정확한 기한이나 추가 요건에 대해서는 공식 안내를 통해 다시 한번 확인하는 것을 권장합니다.\n\n## 자주 묻는 질문\n\nQ. 전세사기피해자 결정문이 나오기 전에 주택을 먼저 낙찰받으면 어떻게 되나요?\nA. 감면 혜택은 전세사기피해자로 결정된 사람이 주택을 취득하는 경우에 적용됩니다. 따라서 공식적인 피해자 결정이 선행되어야 하며, 기한 내에 요건을 갖춰야 하므로 절차 진행 시기를 주의해야 합니다.\n\nQ. 위택스에서 온라인으로 신청할 때 별도의 서류를 스캔해서 올려야 하나요?\nA. 온라인 신청 시에도 전세사기피해자 확인서 및 주택 취득 관련 증빙 서류가 요구될 수 있습니다. 시스템 안내에 따라 필요한 파일을 첨부하여 제출하면 됩니다.",
+    "factcheck": {
+      "mode": "ungrounded",
+      "verdict": "ok",
+      "reason": "",
+      "sources": [],
+      "applied": []
+    },
+    "chars": 1488
+  },
+  "meta": {
+    "hook_clip_sec": 3.31,
+    "total_sec": 50.1,
+    "scene_count": 9,
+    "length_variant": "mid",
+    "hook_text": "전세사기 피해자 취득세 감면",
+    "ig_media_id": "18382375309209800"
+  },
+  "published": true
+}
