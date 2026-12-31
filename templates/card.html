@@ -77,6 +77,9 @@
   .card.news .hook-sub { margin-top: 44px; }
 
   /* 카드2·3 + 뉴스 영상 장면(2026-12-01) — 위쪽 16:9 화면, 배경은 같은 그림 흐림, 글은 아래 */
+  /* 카드2·3: 사진 속 글자가 제목과 겹쳐 안 읽혔다 → 사진을 흐려 글자만 지운다(2026-12-31) */
+  .card.soft .bg { filter: blur(7px); transform: scale(1.03); }
+  .card.soft { overflow: hidden; }
   .card.stills .bg { filter: blur(26px); transform: scale(1.15); }
   .card.stills .overlay { background: rgba(0,0,0,0.72); }
   .still-band { position: absolute; left: 0; top: 0; width: 1080px; height: 608px; z-index: 3; overflow: hidden; }
