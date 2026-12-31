@@ -67,7 +67,7 @@ def _blocked(photo):
 #  - 가게·계산대, 글자가 크게 찍힌 서류(카드 제목과 겹쳐 안 읽힘)
 #  - 돈을 찾았는데 설명에 돈이 없는 사진, 원화가 아닌 돈
 _SHOP_OR_TEXT = re.compile(r"\b(cashiers?|cash register|checkout|counter|shops?|stores?|supermarket|restaurant|cafe|menu|"
-                           r"charts?|graphs?|reports?|newspapers?|magazine|poster|lettering|printed|text|words|quote|letters)\b", re.I)
+                           r"charts?|graphs?|reports?|newspapers?|magazine|poster|lettering|printed|text|words|quote|letters|burnt|burned|burning|torn)\b", re.I)
 _MONEY = re.compile(r"\b(won|money|currency|banknotes?|bills?|coins?|cash|notes?)\b", re.I)
 _FOREIGN_MONEY = re.compile(r"\b(zloty|polish|peso|baht|yen|japanese|rand|rubles?|roubles?|lira|dong|vietnam\w*|rupiah|indonesian?|"
                             r"ringgit|brazilian|reais|krona|kronor|franc|hryvnia|ukrainian|chinese|indian|canadian|australian|british)\b", re.I)
@@ -142,6 +142,10 @@ def get_photo(query, w=1080, h=1920):
         # 좋은 순서: 새 사진이면서 주제에 맞음 → 주제에는 맞지만 최근에 씀 → 간판만 없는 사진
         used = recent_ids()
         fresh = [p for p in clean if str(p.get("id")) not in used]
+        if re.search(r"\bwon\b", (query or "").lower()):     # 원화를 찾았으면 설명에 한국 돈이라고 적힌 사진부터
+            korean = [p for p in clean if re.search(r"\bkorean?\b|\bwon\b|\bseoul\b", p.get("alt") or "", re.I)]
+            clean = korean or clean
+            fresh = [p for p in clean if str(p.get("id")) not in used]
         for pool, strict in ((fresh, True), (clean, True), (fresh, False), (clean, False)):
             for p in pool:
                 if strict and off_topic(p, query):
