@@ -59,8 +59,17 @@ _VERIFY = """(title) => {
     const r = el.getBoundingClientRect();
     if (r.height < 16) continue;
     window.scrollTo(0, Math.max(0, r.top + window.scrollY - 24));
-    const r2 = el.getBoundingClientRect();
-    const hit = document.elementFromPoint(Math.min(r2.left + 40, innerWidth - 5), r2.top + Math.min(r2.height / 2, 30));
+    let r2 = el.getBoundingClientRect();
+    // 제목은 제자리인데 스크롤 때 다시 나타난 머리띠가 덮는 일이 있다 — 덮은 것을 치우고 다시 본다(2026-12-31)
+    const at = () => document.elementFromPoint(Math.min(r2.left + 40, innerWidth - 5), r2.top + Math.min(r2.height / 2, 30));
+    let hit = at();
+    for (let n = 0; n < 5 && hit && !el.contains(hit) && !hit.contains(el); n++) {
+      let box = hit;
+      while (box.parentElement && !box.parentElement.contains(el)) box = box.parentElement;
+      box.style.setProperty('display', 'none', 'important');
+      r2 = el.getBoundingClientRect();
+      hit = at();
+    }
     return { ok: r2.top >= 0 && r2.top < 160 && !!hit && (el.contains(hit) || hit.contains(el)), top: Math.round(r2.top) };
   }
   return { ok: false, top: -1 };
