@@ -7,12 +7,15 @@ Pexels 배경 사진 검색 — 카드(generate.py)·릴스(generate_reel.py) �
   사진 속 글자를 직접 볼 수는 없으니, Pexels가 주는 사진 설명(alt)에 브랜드·간판 단어가 있으면
   건너뛰고 다음 후보를 쓴다. 후보가 전부 걸리면 None — 호출한 쪽이 대체 이미지로 넘어간다.
 """
+import datetime
+import glob
 import os
 import re
 
 import requests
 
-CANDIDATES = 10
+CANDIDATES = 40
+RECENT_DAYS = 21     # 이 기간에 쓴 사진은 다시 쓰지 않는다
 
 # 사진 설명(alt)에 이런 말이 있으면 쓰지 않는다 — 간판·로고·외국 브랜드·외국 돈
 _BLOCK = re.compile(
@@ -59,6 +62,53 @@ def _blocked(photo):
     return ""
 
 
+# 2026-12-31 점검: 후보 1순위만 쓰니 같은 사진이 돌았다(12월 657장 중 서로 다른 건 401장, 가게 계산대 사진 한 장이 29번).
+# "korean won cash desk" 1순위가 외국 간판이 보이는 가게 계산대였다. 최근 쓴 사진을 빼고, 아래 두 가지도 거른다.
+#  - 가게·계산대, 글자가 크게 찍힌 서류(카드 제목과 겹쳐 안 읽힘)
+#  - 돈을 찾았는데 설명에 돈이 없는 사진, 원화가 아닌 돈
+_SHOP_OR_TEXT = re.compile(r"\b(cashiers?|cash register|checkout|counter|shops?|stores?|supermarket|restaurant|cafe|menu|"
+                           r"charts?|graphs?|reports?|newspapers?|magazine|poster|lettering|printed|text|words|quote|letters)\b", re.I)
+_MONEY = re.compile(r"\b(won|money|currency|banknotes?|bills?|coins?|cash|notes?)\b", re.I)
+_FOREIGN_MONEY = re.compile(r"\b(zloty|polish|peso|baht|yen|japanese|rand|rubles?|roubles?|lira|dong|vietnam\w*|rupiah|indonesian?|"
+                            r"ringgit|brazilian|reais|krona|kronor|franc|hryvnia|ukrainian|chinese|indian|canadian|australian|british)\b", re.I)
+
+
+def off_topic(photo, query):
+    """걸린 이유(없으면 빈 문자열)."""
+    alt = photo.get("alt") or ""
+    q = (query or "").lower()
+    m = _SHOP_OR_TEXT.search(alt)
+    if m and m.group(0).lower().rstrip("s") not in q:
+        return m.group(0)
+    if re.search(r"\bwon\b", q):
+        m = _FOREIGN_MONEY.search(alt)
+        if m:
+            return m.group(0)
+        if not _MONEY.search(alt):
+            return "돈이 안 보임"
+    return ""
+
+
+_used = None
+
+
+def recent_ids():
+    """최근 RECENT_DAYS일 아카이브에서 쓴 사진 번호 + 이번 실행에서 쓴 번호."""
+    global _used
+    if _used is None:
+        _used = set()
+        base = os.path.join(os.path.dirname(os.path.abspath(__file__)), "archive")
+        since = (datetime.date.today() - datetime.timedelta(days=RECENT_DAYS)).isoformat()
+        for path in glob.glob(os.path.join(base, "*", "*.json")):
+            if os.path.basename(path)[:10] >= since:
+                try:
+                    with open(path, encoding="utf-8") as f:
+                        _used.update(re.findall(r"pexels\.com/photos/(\d+)/", f.read()))
+                except OSError:
+                    pass
+    return _used
+
+
 def sized_url(photo, w, h):
     """화면 크기에 맞춰 잘라 받은 주소. large2x는 세로 사진이 약 870×1300이라
     릴스(1080×1920)는 1.5배, 카드(2160×2700 렌더)는 2.5배 늘어나 흐릿했다(2026-10-26 점검)."""
@@ -82,12 +132,23 @@ def get_photo(query, w=1080, h=1920):
             print(f"  (사진 검색 실패: {query} -> HTTP {res.status_code})")
             return None
         photos = res.json().get("photos", [])
+        clean = []
         for i, p in enumerate(photos):
             why = blocked(p, query)
             if why:
                 print(f"    - 후보 {i + 1} 건너뜀('{why}'): {(p.get('alt') or '')[:60]}")
                 continue
-            return sized_url(p, w, h)
+            clean.append(p)
+        # 좋은 순서: 새 사진이면서 주제에 맞음 → 주제에는 맞지만 최근에 씀 → 간판만 없는 사진
+        used = recent_ids()
+        fresh = [p for p in clean if str(p.get("id")) not in used]
+        for pool, strict in ((fresh, True), (clean, True), (fresh, False), (clean, False)):
+            for p in pool:
+                if strict and off_topic(p, query):
+                    continue
+                used.add(str(p.get("id")))
+                print(f"    사진 {p.get('id')}: {(p.get('alt') or '')[:70]}")
+                return sized_url(p, w, h)
         if photos:
             print(f"  (사진 후보 {len(photos)}장이 모두 간판·로고·외국 화폐: {query})")
     except Exception as e:

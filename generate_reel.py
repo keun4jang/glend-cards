@@ -109,7 +109,7 @@ if LENGTH_VARIANT == "mid":
     BODY_COUNT = 9            # 후킹 1 + 본문 9 = 10장면
     DURATION_DESC = "55~60초 (60초를 절대 넘기면 안 됨)"
     CHAR_RANGE = "32~38자"
-    FLOW = ("  (2) 후킹이 약속한 답 — 핵심 수치·결과를 바로(\"최근 ~했어요\" 같은 뉴스 요약으로 시작하지 마라)  (3) 무슨 일인지 배경 한 줄\n"
+    FLOW = ("  (2) 후킹이 약속한 답 — 핵심 수치·결과를 바로(\"최근 ~했어요\" 같은 뉴스 요약으로 시작하지 마라). 단 '그래서 어떻게 막나·어떻게 받나'는 아직 말하지 말고 뒤에 남겨 둬라  (3) 무슨 일인지 배경 한 줄\n"
             "  (4) 누가 대상인지 조건  (5) 얼마를 받거나 아끼는지 구체적 금액\n"
             "  (6) 신청·실행 방법과 절차  (7) 기한과 놓치기 쉬운 주의점\n"
             "  (8) 사람들이 흔히 하는 실수  (9) 함께 챙기면 좋은 추가 꿀팁\n"
@@ -195,6 +195,7 @@ PROMPT = f"""
 - 후킹을 "~하세요", "~보세요" 같은 명령형으로 끝내지도 마라.
   (실측: 명령형 훅 5건 평균시청 2.52초 vs 나머지 73건 5.38초, p=0.002로 가장 강하게 유의미했다.
    표본이 작아 계속 지켜봐야 하지만, 지금까지 측정된 형식 중 가장 나쁘다. 실제 온스크린 훅에서도 같은 방향.)
+- 후킹은 궁금증 하나만 연다(한 영상에 이야기 하나). 결과는 단정하되 "왜·어떻게"는 남겨 둬서 끝까지 보게 만들고, 마지막 결론에서 닫아라.
 - 끝까지 본 후킹(평균 시청 7초 이상)은 전부 **시청자 본인에게 닥칠 결과를 단정**했다 — "다이어트약 먹다 심장 멈춥니다",
   "삼성전자 배당금 안 받으면 손해", "노령연금 신청 안 하면 못 받습니다", "수면내시경 받다 심정지 옵니다".
   2초 만에 넘긴 후킹은 남의 일 소식("스쿨존 사고 반으로 뚝", "비닐하우스 공기총 오발사고")이거나 방법 소개("~아끼는 법")였다.
@@ -662,6 +663,19 @@ def fix_emphasis(text):
     return text
 
 
+def hook_emphasis(text):
+    """첫 문장에서 가장 큰 숫자 하나를 강조한다(2026-12-31: 첫 화면이 전부 흰 글씨라 썸네일보다 약했다)."""
+    plain = re.sub(r"</?b>", "", text or "")
+    nums = [m for m in _NUM.finditer(plain) if re.search(r"\d", m.group(0))]
+    if not nums:
+        return fix_emphasis(text or "")
+    m = max(nums, key=lambda x: ("원" in x.group(0), max(_won_values(x.group(0)) or {0})))
+    tok = m.group(0).rstrip()
+    return plain[:m.start()] + f"<b>{tok}</b>" + plain[m.start() + len(tok):]
+
+
+data["scenes"][0]["narration"] = hook_emphasis(data["scenes"][0].get("narration", ""))
+
 _fixed = 0
 for _sc in data["scenes"][1:]:
     _new = fix_emphasis(_sc.get("narration", ""))
@@ -739,7 +753,8 @@ def pick_news(d):
 
 def follow_narration(d):
     cta = (d.get("follow_cta") or "").strip()
-    if not cta or "<b>" not in cta:
+    # 25~40자 지시를 자주 넘겨 마지막 화면이 7초 남짓 이어졌다(12/11 확인) — 길면 짧은 기본 문구로(2026-12-31)
+    if not cta or "<b>" not in cta or len(re.sub(r"<[^>]+>", "", cta)) > 42:
         return FOLLOW_FALLBACK
     return cta
 

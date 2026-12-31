@@ -67,6 +67,9 @@ def reel_frames(d):
         bg = Image.open(d / f"scene{i}_bg.png").convert("RGBA")
         fg = Image.open(d / f"scene{i}_fg.png").convert("RGBA")
         frames.append(Image.alpha_composite(bg, fg).convert("RGB"))
+        fg2 = d / f"scene{i}_fg2.png"      # 자막이 두 화면으로 나뉜 장면
+        if fg2.exists():
+            frames.append(Image.alpha_composite(bg, Image.open(fg2).convert("RGBA")).convert("RGB"))
     return frames
 
 
@@ -78,7 +81,7 @@ def run(script, content_name, content, photos):
         r = subprocess.run([sys.executable, script, SLOT], cwd=BASE, capture_output=True, text=True, timeout=600)
     finally:
         (BASE / content_name).unlink(missing_ok=True)
-    over = [ln for ln in r.stdout.splitlines() if "넘침" in ln]
+    over = [ln for ln in r.stdout.splitlines() if "넘침" in ln or "가림 영역" in ln]
     for ln in over:
         print("  ", ln)
     if r.returncode != 0:

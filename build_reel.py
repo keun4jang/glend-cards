@@ -62,6 +62,11 @@ def audio_duration(path):
         return 0.0
 
 
+try:
+    CUTS = json.loads((OUT / "cuts.json").read_text(encoding="utf-8"))
+except Exception:
+    CUTS = {}
+
 clip_paths = []
 hook_clip_sec = None
 for i, scene in enumerate(scenes, start=1):
@@ -89,7 +94,7 @@ for i, scene in enumerate(scenes, start=1):
             "ffmpeg", "-y", *(["-i", str(full)] if is_hook else ["-loop", "1", "-t", f"{dur:.2f}", "-i", str(full)]),
             "-i", str(narr),
             # 후킹(첫 장면)은 정지 화면이었다 — 첫 3초에 움직임이 없다. 아주 천천히 다가가는 줌을 준다(2026-12-11).
-            "-filter_complex", (f"[0:v]scale=3240:5760,zoompan=z='min(1.0+0.0012*on,1.08)':d={frames}:"
+            "-filter_complex", (f"[0:v]scale=3240:5760,zoompan=z='min(1.0+0.0005*on,1.04)':d={frames}:"
                                 f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps={FPS},setsar=1[v]")
                                if is_hook else f"[0:v]scale=1080:1920,setsar=1,fps={FPS}[v]",
             "-map", "[v]", "-map", "1:a",
@@ -103,9 +108,16 @@ for i, scene in enumerate(scenes, start=1):
             if not f.exists():
                 print(f"[중단] {f} 없음. 먼저 render_reel.py 실행 필요.")
                 raise SystemExit(1)
+        # 자막이 두 화면으로 나뉘면(render_reel.py split_subtitle) 넘어가는 순간 배경도 확 당긴다 —
+        # 6초 동안 멈춰 있던 화면에 2~4초마다 변화를 준다(2026-12-31, short-form-video 스킬의 pattern interrupt).
+        fg2 = OUT / f"scene{i}_fg2.png"
+        two = fg2.exists()
+        cut = (dur - PAD_SEC) * CUTS.get(str(i), 0.5) if two else dur
+        cf = int(cut * FPS)
         # 지터 방지: 큰 해상도로 먼저 확대한 뒤 zoompan(중앙 고정, 흔들림 없음).
-        # 장면마다 줌인/줌아웃 번갈아 (on=출력프레임번호 기반 선형 → 부드럽게).
-        if i % 2 == 1:
+        if two:
+            zexpr = f"if(lt(on,{cf}),1.0+0.0006*on,1.14+0.0006*(on-{cf}))"
+        elif i % 2 == 1:
             zexpr = "min(1.0+0.0009*on,1.12)"   # 줌인
         else:
             zexpr = "max(1.12-0.0009*on,1.0)"   # 줌아웃
@@ -113,14 +125,19 @@ for i, scene in enumerate(scenes, start=1):
             f"[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,"
             f"scale=3240:5760,"
             f"zoompan=z='{zexpr}':d={frames}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':"
-            f"s=1080x1920:fps={FPS},setsar=1[z];[z][1:v]overlay=0:0[v]"
+            f"s=1080x1920:fps={FPS},setsar=1[z];"
         )
+        inputs = ["-i", str(bg), "-loop", "1", "-t", f"{dur:.2f}", "-i", str(fg)]
+        if two:
+            inputs += ["-loop", "1", "-t", f"{dur:.2f}", "-i", str(fg2)]
+            vf += (f"[z][1:v]overlay=0:0:enable='lt(t,{cut:.3f})'[y];"
+                   f"[y][2:v]overlay=0:0:enable='gte(t,{cut:.3f})'[v]")
+        else:
+            vf += "[z][1:v]overlay=0:0[v]"
         run([
-            "ffmpeg", "-y", "-loop", "1", "-t", f"{dur:.2f}", "-i", str(bg),
-            "-loop", "1", "-t", f"{dur:.2f}", "-i", str(fg),
-            "-i", str(narr),
+            "ffmpeg", "-y", *inputs, "-i", str(narr),
             "-filter_complex", vf,
-            "-map", "[v]", "-map", "2:a",
+            "-map", "[v]", "-map", f"{3 if two else 2}:a",
             "-c:v", "libx264", "-pix_fmt", "yuv420p", "-r", str(FPS),
             "-c:a", "aac", "-b:a", "128k", "-shortest", str(clip),
         ])

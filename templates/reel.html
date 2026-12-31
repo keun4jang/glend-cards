@@ -27,12 +27,13 @@
   .bg { position: absolute; inset: 0; background-size: cover; background-position: center; z-index: 1; opacity: 0.9; }
   .overlay {
     position: absolute; inset: 0; z-index: 2;
-    background: linear-gradient(180deg, rgba(0,0,0,0.22) 0%, rgba(0,0,0,0.12) 45%, rgba(0,0,0,0.35) 100%);
+    /* 사진은 밝게 두고, 글자가 놓이는 구간(250~1500px)만 어둡게 받친다 */
+    background: linear-gradient(180deg, rgba(0,0,0,0.30) 0%, rgba(0,0,0,0.52) 16%, rgba(0,0,0,0.52) 62%, rgba(0,0,0,0.10) 82%, rgba(0,0,0,0.25) 100%);
   }
 
   /* 상단 브랜드 */
   .brand-top {
-    position: absolute; top: 150px; left: 90px; z-index: 6;
+    position: absolute; top: 280px; left: 90px; z-index: 6;   /* 위 250px은 인스타 메뉴에 가린다 */
     display: flex; align-items: center; gap: 20px;
   }
   /* 아바타 — logo.png는 가로로 긴 워드마크라 84px 원에 넣으면 글자가 안 읽혔다(2026-10-26 점검).
@@ -56,12 +57,12 @@
   .hook {
     position: absolute; inset: 0; z-index: 3;
     background: linear-gradient(155deg, #3c4046 0%, #74787e 48%, #2e3034 100%);
-    display: flex; align-items: center; justify-content: center; padding: 0 100px;
+    display: flex; align-items: center; justify-content: flex-start; padding: 250px 170px 420px 90px;
   }
   .hook-text {
-    text-align: center; max-width: 900px;
-    font-size: 96px; font-weight: 900; line-height: 1.28; letter-spacing: -0.0313em;
-    text-wrap: balance; word-break: keep-all;
+    text-align: left; max-width: 820px;
+    font-size: 132px; font-weight: 900; line-height: 1.28; letter-spacing: -0.0313em;
+    text-wrap: balance; word-break: keep-all; line-height: 1.2;
     text-shadow: 0 6px 26px rgba(0,0,0,0.55);
   }
   /* 핵심 단어는 연두 블록 위 검은 글씨(2026-11-14) — 사진 위 연두 글씨는 밝은 배경에서 묻혔다.
@@ -79,10 +80,10 @@
 
   /* 후킹 + 실제 기사 캡처(2026-11-30) — 위에 기사 카드, 아래에 후킹 문구.
      인스타 가림 영역(위 250px·아래 420px)을 피해 280~1480px 안에 둔다. */
-  .hook.news { flex-direction: column; justify-content: flex-start; padding: 290px 90px 0; }
+  .hook.news { flex-direction: column; align-items: flex-start; justify-content: flex-start; padding: 405px 170px 0 90px; }
   .hook.news.photo { background: linear-gradient(180deg, rgba(0,0,0,0.62) 0%, rgba(0,0,0,0.74) 50%, rgba(0,0,0,0.88) 100%); }
   .news-card {
-    position: relative; width: 900px; height: 700px; flex: none; overflow: hidden;
+    position: relative; width: 820px; height: 560px; flex: none; overflow: hidden;
     border-radius: 28px; background: #fff; transform: rotate(-1.5deg);
     box-shadow: 0 24px 70px rgba(0,0,0,0.6);
   }
@@ -96,7 +97,7 @@
     background: #0A0C0D; color: #fff; font-size: 28px; font-weight: 700;
     padding: 8px 18px; border-radius: 999px;
   }
-  .hook.news .hook-text { margin-top: 64px; font-size: 88px; line-height: 1.24; }
+  .hook.news .hook-text { margin-top: 56px; font-size: 108px; line-height: 1.2; }
 
   /* 뉴스 영상 장면(2026-12-01) — 위쪽에 16:9 화면(인스타 위 가림 250px 아래), 제목·자막은 그 아래로 내린다.
      자막 끝이 아래 가림(420px) 위인 1500px 안에 들어와야 한다. */
@@ -110,36 +111,38 @@
     background: rgba(10,12,13,0.82); color: #fff; font-size: 26px; font-weight: 700;
     padding: 6px 16px; border-radius: 999px;
   }
+  .stills .brand-top { top: 170px; }
   .stills .reel-title { top: 49.5%; }
   .stills .subtitle-wrap { top: 57%; }
+  .stills .subtitle, .stills .subtitle.short { font-size: 62px; }
 
   /* 고정 제목(주제) — 자막 바로 위, 밑줄 강조 헤드라인 */
   .reel-title {
-    position: absolute; left: 0; right: 0; top: 33%; z-index: 5;
-    display: flex; justify-content: center; padding: 0 90px;
+    position: absolute; left: 90px; width: 840px; top: 440px; z-index: 5; display: flex;
   }
   .reel-title span {
-    color: #FFFFFF; font-weight: 900; font-size: 60px; letter-spacing: -0.025em;
-    text-align: center; padding-bottom: 12px; border-bottom: 8px solid #CFFF04;
+    color: #FFFFFF; font-weight: 900; font-size: 66px; letter-spacing: -0.025em;
+    text-align: left; padding-bottom: 12px; border-bottom: 8px solid #CFFF04;
     text-shadow: 0 3px 12px rgba(0,0,0,0.9);
   }
 
   /* 중앙 자막(나레이션) — 박스 없이 글씨만, 강한 그림자로 가독성 */
-  .subtitle-wrap {
-    position: absolute; left: 0; right: 0; top: 41%; z-index: 5;
-    display: flex; justify-content: center; padding: 0 80px;
-  }
+  /* 가림 영역(위 250·아래 420·오른쪽 140px)을 피해 x 90~930, y 600~1500 안에 왼쪽 맞춤(2026-12-31) */
+  .subtitle-wrap { position: absolute; left: 90px; width: 840px; top: 600px; z-index: 5; }
   /* 46px → 56px(2026-10-26): 휴대폰에서 본문 자막이 화면 폭의 4%로 작았다. 평균 시청 3초라 한눈에 읽혀야 한다. */
   .subtitle {
-    max-width: 920px; text-align: center; color: #FFFFFF;
-    font-size: 56px; font-weight: 800; line-height: 1.42; letter-spacing: -0.025em;
-    text-wrap: balance; word-break: keep-all;
+    max-width: 840px; text-align: left; color: #FFFFFF;
+    font-size: 88px; font-weight: 800; line-height: 1.32; letter-spacing: -0.03em;
+    text-wrap: pretty; word-break: keep-all;
     text-shadow: 0 3px 12px rgba(0,0,0,0.95), 0 0 8px rgba(0,0,0,0.9), 0 2px 3px rgba(0,0,0,1);
   }
 
+  .subtitle.short { font-size: 108px; line-height: 1.26; }   /* 34자 이하(두 화면으로 나눈 자막은 대부분 여기) */
+  .subtitle.long { font-size: 80px; }      /* 46자 초과 */
+
   /* 결론 장면의 공유 대상 지목 — "→ 전세 사는 친구에게 공유" */
   .share-cta {
-    margin-top: 30px; font-size: 40px; font-weight: 800; color: #FFD84D;
+    margin-top: 36px; font-size: 50px; line-height: 1.3; font-weight: 800; color: #FFD84D;
     letter-spacing: -0.02em;
   }
 
@@ -166,10 +169,10 @@
   }
   .outro img { width: 780px; height: 780px; }
   /* 아웃트로 — 로고만 7초 띄우던 빈 화면을 행동 유도 화면으로(성우의 팔로우 멘트를 글로도 보여준다) */
-  .outro.cta { flex-direction: column; gap: 36px; padding: 0 110px; }
-  .outro.cta img { width: 640px; height: 640px; margin: -120px 0; }
+  .outro.cta { flex-direction: column; gap: 44px; padding: 250px 140px 420px 90px; align-items: flex-start; }
+  .outro.cta img { width: 420px; height: 420px; margin: -130px 0 -110px -50px; }
   .outro-msg {
-    color: #FFFFFF; font-size: 58px; font-weight: 800; line-height: 1.45; text-align: center;
+    color: #FFFFFF; font-size: 84px; font-weight: 800; line-height: 1.32; text-align: left;
     letter-spacing: -0.02em; word-break: keep-all; text-wrap: balance;
   }
   .outro-msg b { color: #CFFF04; font-weight: 900; }

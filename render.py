@@ -189,10 +189,12 @@ async def render():
                     area.innerHTML = newsCard + `<div class="hook-title">${c.title_html}</div><div class="hook-sub">${c.sub_html}</div>`;
                 } else if (c.type === 'analysis') {
                     bg.style.backgroundImage = `url(${c.bg})`;
+                    card.classList.add('soft');
                     useStill();
                     area.innerHTML = `<div class="ana-wrap"><div class="ana-subtitle">${c.subtitle.replace(/\\n/g,'<br>')}</div><div class="ana-body">${c.lines_html}</div></div>`;
                 } else if (c.type === 'insight') {
                     bg.style.backgroundImage = `url(${c.bg})`;
+                    card.classList.add('soft');
                     useStill();
                     area.innerHTML = `<div class="ins-wrap"><div class="ins-title">${c.title.replace(/\\n/g,'<br>')}</div><div class="ins-body">${c.lines_html}</div></div>`;
                 } else if (c.type === 'summary') {

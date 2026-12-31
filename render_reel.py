@@ -35,12 +35,34 @@ def strip_notes(text):
     return t.replace("**", "").replace("__", "")
 
 
+def split_subtitle(text):
+    """긴 자막을 앞·뒤 두 화면으로 나눈다(2026-12-31). 한 화면이 6초씩 멈춰 있었고 글씨도 작았다.
+    <b>…</b>는 쪼개지 않는다. 돌려주는 값: [(글, 이 화면이 끝나는 지점 0~1)]"""
+    toks = re.findall(r"\S*<b>.*?</b>\S*|\S+", text)
+    plain = lambda t: re.sub(r"<[^>]+>", "", t)
+    total = len(plain(text))
+    if total <= 22 or len(toks) < 4:
+        return [(text, 1.0)]
+    best = None
+    for i in range(2, len(toks) - 1):
+        a = len(plain(" ".join(toks[:i])))
+        score = abs(a / total - 0.5)
+        if re.search(r"[,.!]$|(?:면|고|서|며|지만|는데|려면|다가|라도|니까|해|돼|때|후|뒤)$", plain(toks[i - 1])):
+            score -= 0.20            # 말이 끊기는 자리에서 넘긴다
+        if best is None or score < best[0]:
+            best = (score, i, a / total)
+    _, i, at = best
+    return [(" ".join(toks[:i]), round(at, 3)), (" ".join(toks[i:]), 1.0)]
+
+
 def cover_title_html(text):
     """커버 제목: 줄별로 글자 수 비례 폰트 축소 (한 줄 6자 기준 150px)"""
     spans = []
-    for line in strip_notes(text).split("\n"):
-        n = len(re.sub(r'<[^>]+>', '', line))
-        size = 165 if n <= 7 else max(92, int(165 * 7 / n))
+    lines = strip_notes(text).split("\n")
+    # 줄마다 따로 줄이면 정작 중요한 "270만원" 줄이 더 작아졌다 — 가장 긴 줄에 맞춰 모두 같은 크기로(2026-12-31)
+    n = max((len(re.sub(r'<[^>]+>', '', ln)) for ln in lines), default=1)
+    size = 165 if n <= 7 else max(92, int(165 * 7 / n))
+    for line in lines:
         spans.append(f'<span class="line" style="font-size:{size}px">{line}</span>')
     return "".join(spans)
 
@@ -77,8 +99,23 @@ async def render_cover(page):
     print(f"saved: {out} (커버 썸네일)")
 
 
+# 인스타 릴스 화면에서 메뉴·캡션·버튼에 가리는 영역. 글자가 들어가면 로그에 남긴다.
+SAFE = {"top": 250, "bottom": 1920 - 420, "right": 1080 - 140}
+
+
+async def check_safe(page, name):
+    bad = await page.evaluate("""(s) => [...document.querySelectorAll('.brand-top,.reel-title span,.subtitle,.hook-text,.news-card,.outro-msg,.outro-cta')]
+        .filter(e => e.offsetParent !== null || getComputedStyle(e).position === 'absolute')
+        .map(e => [e.className, e.getBoundingClientRect()])
+        .filter(([c, r]) => r.width > 0 && r.height > 0 && (r.top < s.top || r.bottom > s.bottom || r.right > s.right + 12))
+        .map(([c, r]) => `${c}: 위 ${Math.round(r.top)} 아래 ${Math.round(r.bottom)} 오른쪽 ${Math.round(r.right)}`)""", SAFE)
+    for b in bad:
+        print(f"  ⚠️ 가림 영역 침범 {name} — {b}")
+
+
 async def render():
     n = len(content["scenes"])
+    cuts = {}     # 장면별 자막이 넘어가는 지점(0~1) — build_reel.py가 읽는다
     async with async_playwright() as p:
         # CHROMIUM_PATH: 로컬·샌드박스에서 이미 깔린 크롬을 쓸 때(design_preview.py). CI에선 비워 둔다.
         browser = await p.chromium.launch(executable_path=os.getenv("CHROMIUM_PATH") or None)
@@ -94,13 +131,15 @@ async def render():
                 msg = strip_notes(scene.get("narration", ""))
                 await page.goto(TEMPLATE)
                 await page.evaluate("""([logo, msg]) => {
-                    for (const id of ['bg','overlay','brand-top','subtitle-wrap','hook'])
+                    for (const id of ['bg','overlay','subtitle-wrap','hook'])
                         document.getElementById(id).style.display = 'none';
                     const o = document.getElementById('outro');
                     o.style.display = 'flex';
                     document.getElementById('outro-logo').src = logo;
                     if (msg) {
                         o.classList.add('cta');
+                        document.getElementById('outro-logo').style.display = 'none';
+                        document.getElementById('brand-top').style.zIndex = 11;
                         const m = document.getElementById('outro-msg');
                         m.innerHTML = msg;
                         m.style.display = 'block';
@@ -110,6 +149,7 @@ async def render():
                 await page.wait_for_timeout(500)
                 await page.evaluate("document.fonts.ready")
                 await page.wait_for_timeout(300)
+                await check_safe(page, f"scene{i}")
                 out = OUTPUT / f"scene{i}_full.png"
                 await page.screenshot(path=str(out))
                 print(f"saved: {out} (아웃트로)")
@@ -151,6 +191,7 @@ async def render():
                 await page.wait_for_timeout(500)
                 await page.evaluate("document.fonts.ready")
                 await page.wait_for_timeout(300)
+                await check_safe(page, f"scene{i}")
                 out = OUTPUT / f"scene{i}_full.png"
                 await page.screenshot(path=str(out))
                 print(f"saved: {out} (후킹{' + 기사 캡처' if NEWS_IMG else ''})")
@@ -173,7 +214,7 @@ async def render():
                 const finish = (v) => { if (!done) { done = true; resolve(v); } };
                 const plain = () => {
                     b.style.filter = ''; b.style.transform = '';
-                    b.style.opacity = '0.5';
+                    b.style.opacity = '0.85';
                     b.style.backgroundImage = `url(${bg})`;
                     const img = new Image();
                     img.onload = () => finish(false); img.onerror = () => finish(false);
@@ -201,35 +242,44 @@ async def render():
             bg_png = OUTPUT / f"scene{i}_bg.png"
             await page.screenshot(path=str(bg_png))
 
-            # 2) 전경(옅은 그라데이션 + 로고 + 자막) — 투명 배경
-            await page.goto(TEMPLATE)
-            # 결론 장면에는 자막 아래 "→ OO에게 공유"가 붙는다(generate_reel.py의 공유 설계)
-            share = strip_notes(scene.get("share", ""))
-            await page.evaluate("""([logo, sub, title, share, stills]) => {
-                for (const id of ['bg','hook','outro'])
-                    document.getElementById(id).style.display = 'none';
-                if (stills) document.getElementById('card').classList.add('stills');
-                document.getElementById('brand-logo').src = logo;
-                document.getElementById('subtitle').innerHTML = sub;
-                if (share) {
-                    const s = document.createElement('div');
-                    s.className = 'share-cta';
-                    s.textContent = share;
-                    document.getElementById('subtitle').appendChild(s);
-                }
-                if (title) {
-                    document.getElementById('reel-title').style.display = 'flex';
-                    document.getElementById('reel-title-text').textContent = title;
-                }
-            }""", [LOGO, subtitle, TITLE, share, bool(still_ok)])
-            await page.wait_for_timeout(500)
-            await page.evaluate("document.fonts.ready")
-            await page.wait_for_timeout(300)
-            fg_png = OUTPUT / f"scene{i}_fg.png"
-            await page.screenshot(path=str(fg_png), omit_background=True)
+            parts = split_subtitle(subtitle)
+            (OUTPUT / f"scene{i}_fg2.png").unlink(missing_ok=True)
+            cuts[str(i)] = parts[0][1]
+            for k, (part, _) in enumerate(parts, 1):
+                # 2) 전경(옅은 그라데이션 + 로고 + 자막) — 투명 배경
+                await page.goto(TEMPLATE)
+                # 결론 장면에는 자막 아래 "→ OO에게 공유"가 붙는다(generate_reel.py의 공유 설계)
+                share = strip_notes(scene.get("share", ""))
+                await page.evaluate("""([logo, sub, title, share, stills]) => {
+                    for (const id of ['bg','hook','outro'])
+                        document.getElementById(id).style.display = 'none';
+                    if (stills) document.getElementById('card').classList.add('stills');
+                    document.getElementById('brand-logo').src = logo;
+                    const st = document.getElementById('subtitle');
+                    st.innerHTML = sub;
+                    const len = st.textContent.length;
+                    if (len <= 34) st.classList.add('short'); else if (len > 46) st.classList.add('long');
+                    if (share) {
+                        const s = document.createElement('div');
+                        s.className = 'share-cta';
+                        s.textContent = share;
+                        document.getElementById('subtitle').appendChild(s);
+                    }
+                    if (title) {
+                        document.getElementById('reel-title').style.display = 'flex';
+                        document.getElementById('reel-title-text').textContent = title;
+                    }
+                }""", [LOGO, part, TITLE, share if k == len(parts) else "", bool(still_ok)])
+                await page.wait_for_timeout(500)
+                await page.evaluate("document.fonts.ready")
+                await page.wait_for_timeout(300)
+                await check_safe(page, f"scene{i}-{k}")
+                fg_png = OUTPUT / (f"scene{i}_fg.png" if k == 1 else f"scene{i}_fg{k}.png")
+                await page.screenshot(path=str(fg_png), omit_background=True)
 
             print(f"saved: scene{i}_bg.png + scene{i}_fg.png" + (" (뉴스 장면)" if still_ok else ""))
         await browser.close()
+    (OUTPUT / "cuts.json").write_text(json.dumps(cuts), encoding="utf-8")
 
 
 asyncio.run(render())
