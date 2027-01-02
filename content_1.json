@@ -1,0 +1,55 @@
+{
+  "topic": "2027년 아동수당 만 10세 미만 확대 및 신청 확인법",
+  "source_no": 25,
+  "card1": {
+    "title": "초등 2학년도\n매월 10만원",
+    "sub1": "<b>아동수당</b> 대상 10세 확대",
+    "sub2": "<b>240만원</b> 더 받는다",
+    "query": "korean won bills",
+    "bg": "https://images.pexels.com/photos/35029028/pexels-photo-35029028.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2160&h=2700"
+  },
+  "card2": {
+    "subtitle": "8세 아닌\n10세까지",
+    "lines": [
+      "만 <b>8세 미만</b>까지만 주던",
+      "아동수당이 <b>10세 미만</b>으로",
+      "2년 늘어나 <b>240만원</b> 이득"
+    ],
+    "query": "calculator on desk",
+    "bg": "https://images.pexels.com/photos/7580756/pexels-photo-7580756.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2160&h=2700"
+  },
+  "card3": {
+    "subtitle": "끊겼던 집도\n다시 지급",
+    "lines": [
+      "확인은 <b>복지로</b>와 주민센터",
+      "준비물은 <b>신분증</b>과 통장사본",
+      "<b>1월 1일</b>부터 즉시 확인해요"
+    ],
+    "query": "application form desk",
+    "bg": "https://images.pexels.com/photos/9870155/pexels-photo-9870155.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2160&h=2700"
+  },
+  "card4": {
+    "headline": "아동수당 핵심요약",
+    "items": [
+      "대상 · 8세에서 <b>10세 미만</b>",
+      "금액 · 매월 <b>10만원</b>씩 입금",
+      "서류 · 신분증+<b>통장사본</b> 지참",
+      "신청처 · <b>복지로</b> 및 행정복지센터"
+    ],
+    "closing": "자녀 나이 바뀔 때 다시 꺼내보세요"
+  },
+  "caption": "최대 240만원, 가만히 있으면 못 챙길 수도 있습니다.\n\n2027년부터 아동수당 지급 대상이 기존 만 8세 미만에서 만 10세 미만까지 대폭 확대됩니다.\n\n매월 10만 원씩 2년 동안 추가 지급되어 자녀 1인당 총 240만 원의 지원 혜택을 더 받게 됩니다.\n\n기존 수급 아동은 직권으로 자동 처리되지만, 만 8세가 넘어 지급이 이미 중단되었던 가정은 계좌 유효 여부 등을 미리 점검하셔야 누락을 막을 수 있습니다.\n\n💾 지원 대상·지급액·신청 방법은 4번째 장에 정리해뒀어요!\n\n📌 놓치면 사라지는 지원금·환급, 매일 골라드려요 → @glend_kr\n\n여러분 댁의 자녀분은 이번 확대 대상에 해당하시나요? 댓글로 알려주세요 👇\n\n#재테크 #정부지원금 #아동수당 #육아혜택 #아동수당확대\n\n📰 기사 출처: 센머니",
+  "factcheck": {
+    "mode": "ungrounded",
+    "verdict": "ok",
+    "reason": "",
+    "sources": [],
+    "applied": []
+  },
+  "news": {
+    "title": "2027년 아동수당 10세 미만 확대…기존 수급자는 직권 지급",
+    "source": "센머니",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xRTdremNYanI2bkZsTjhfN0QzMDRFZnNkY3o4Vi1XV0dWb3hjbjllTkJDa1VEeWdFYnllNzFvM3UyQk1uc0hNdEwyYzl2MlE?oc=5",
+    "capture": "output/post1/news.png"
+  }
+}

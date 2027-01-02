@@ -1,0 +1,49 @@
+{
+  "topic": "모르는 돈 입금 후 계좌 정지 협박하는 '통장묶기' 사기 대처법",
+  "source_no": 1,
+  "card1": {
+    "title": "모르는 돈\n입금됐다면",
+    "sub1": "모르는 <b>입금</b>에 계좌 묶입니다",
+    "sub2": "절대 <b>합의금</b> 금지",
+    "query": "bankbook and calculator",
+    "bg": "https://images.pexels.com/photos/6927345/pexels-photo-6927345.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2160&h=2700"
+  },
+  "card2": {
+    "subtitle": "통장묶기\n사기 수법",
+    "lines": [
+      "모르는 <b>돈</b>이 갑자기 입금된 뒤",
+      "모든 <b>금융거래</b> 전면 정지됩니다",
+      "계좌 풀려면 <b>합의금</b> 요구합니다"
+    ],
+    "query": "atm keypad closeup",
+    "bg": "https://images.pexels.com/photos/34055713/pexels-photo-34055713.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2160&h=2700"
+  },
+  "card3": {
+    "subtitle": "대처하는\n행동 요령",
+    "lines": [
+      "거래 <b>은행</b> 방문해 이의신청 접수",
+      "거래 내역과 <b>소명자료</b> 제출해요",
+      "<b>피해 신고</b> 국번없이 112 즉시"
+    ],
+    "query": "application form desk",
+    "bg": "https://images.pexels.com/photos/7979587/pexels-photo-7979587.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2160&h=2700"
+  },
+  "card4": {
+    "headline": "통장묶기 대처법",
+    "items": [
+      "신청처 · 해당 <b>은행</b> 영업점 창구",
+      "준비물 · 신분증과 <b>소명자료</b> 원본",
+      "기한 · 통지받은 날부터 <b>14일</b> 내",
+      "신고처 · 경찰청 <b>112</b> 및 금감원"
+    ],
+    "closing": "계좌 정지 통보받았을 때 꺼내보세요"
+  },
+  "caption": "계좌에 모르는 돈 10만 원 들어왔다고 뒀다간 전 재산이 묶입니다.\n\n사기범이 보이스피싱 피해금을 내 계좌로 보내고 계좌를 지급정지시키는 이른바 '통장묶기' 피해가 늘고 있습니다.\n\n계좌를 풀어주는 대가로 수백만 원의 합의금을 요구해도 절대 돈을 보내면 안 됩니다.\n\n돈을 보내도 사기범은 계좌를 풀어줄 권한이 없으며, 거래 은행에 정식으로 이의신청을 넣어야 금융거래 제한을 해제할 수 있습니다.\n\n💾 지급정지 해제 신청 절차와 준비물은 4번째 장에 정리해뒀어요.\n\n📌 당하기 전에 막는 돈 손해, 매일 정리해요 → @glend_kr\n\n모르는 돈이 내 계좌에 입금된 적 있으신가요? 댓글로 공유해주세요 👇\n\n#재테크 #금융사기 #보이스피싱 #통장묶기 #계좌지급정지",
+  "factcheck": {
+    "mode": "ungrounded",
+    "verdict": "ok",
+    "reason": "",
+    "sources": [],
+    "applied": []
+  }
+}

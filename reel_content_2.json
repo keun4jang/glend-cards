@@ -1,0 +1,82 @@
+{
+  "topic": "전세사기 피해자 주택 직접 매수 시 공공임대 최대 6년 거주 및 지원 내용",
+  "source_no": 13,
+  "title": "전세사기 대책 🏠",
+  "cover": {
+    "title": "전세사기 당해도\n최대 <b>6년</b> 산다"
+  },
+  "scenes": [
+    {
+      "narration": "전세사기 당해봐서 압니다",
+      "query": "empty room dark window",
+      "bg": "https://images.pexels.com/photos/7718474/pexels-photo-7718474.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "피해주택을 직접 사더라도 <b>공공임대</b>로 계속 살 수 있어요.",
+      "query": "apartment building exterior",
+      "bg": "https://images.pexels.com/photos/39214892/pexels-photo-39214892.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "정부가 전세사기 피해자의 주거 안정을 위해 지원 <b>제도</b>를 대폭 늘렸어요.",
+      "query": "korean won documents contract",
+      "bg": "https://images.pexels.com/photos/35221791/pexels-photo-35221791.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "국토교통부 피해자 지원 및 특별법 대상자로 최종 인정받은 임차인이 대상이에요.",
+      "query": "application form desk",
+      "bg": "https://images.pexels.com/photos/6207369/pexels-photo-6207369.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "외국인 피해자도 최대 <b>6년</b> 동안 안정적으로 거주할 수 있게 지원받아요.",
+      "query": "living room couch daytime",
+      "bg": "https://images.pexels.com/photos/5490367/pexels-photo-5490367.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "LH나 <b>지방공사</b>를 통해 피해 주택 매수 절차와 임대 전환을 신청하면 돼요.",
+      "query": "real estate office counter",
+      "bg": "https://images.pexels.com/photos/7414961/pexels-photo-7414961.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "지원 신청 기한과 자격 요건을 미리 확인하지 않으면 혜택을 놓쳐요.",
+      "query": "calendar and pen closeup",
+      "bg": "https://images.pexels.com/photos/28451254/pexels-photo-28451254.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "경매가 넘어갔다고 무작정 집을 비워주거나 포기하는 실수를 가장 많이 해요.",
+      "query": "moving boxes stack",
+      "bg": "https://images.pexels.com/photos/4553261/pexels-photo-4553261.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "피해주택 매수 시 취득세 <b>감면</b>과 저금리 대출 연계 혜택도 함께 챙기세요.",
+      "query": "calculator and piggy bank",
+      "bg": "https://images.pexels.com/photos/7111592/pexels-photo-7111592.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "narration": "피해를 입었다면 공공임대 지원부터 <b>오늘</b> 바로 신청하세요.",
+      "query": "korean won bills stack",
+      "share": "→ 전세 사는 친구에게 공유",
+      "bg": "https://images.pexels.com/photos/6266514/pexels-photo-6266514.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920"
+    },
+    {
+      "outro": true,
+      "narration": "당하기 전에 막는 <b>돈 손해</b>, 매일 짚어드려요. @glend_kr 팔로우!"
+    }
+  ],
+  "follow_cta": "이런 <b>전세사기</b> 예방법, 매일 올려요. 당하기 전에 @glend_kr 팔로우하세요!",
+  "share_target": "전세 사는 친구",
+  "caption": "전세사기 피해로 막막하셨나요? 피해주택을 직접 매수하더라도 공공임대 지원을 받아 최대 6년까지 안정적으로 거주할 수 있습니다.\n\n정부는 전세사기 피해자의 주거 안정을 위해 직접 매수한 주택도 공공임대 연계 지원을 제공하며, 외국인 피해자까지 대상을 넓혔습니다. 경매가 진행된다고 포기하지 마시고 LH와 지자체를 통해 지원 내용을 꼭 확인하세요.\n\n📌 매일 놓치기 쉬운 생활 속 손해 방지 정보만 골라 올립니다 → @glend_kr\n\n📤 전세 사는 친구에게 보내주세요\n\n#전세사기 #전세사기피해 #공공임대 #주거지원 #생활정보\n\n📰 기사 출처: 아주경제\n\n🎵 Music: Easy Lemon – Kevin MacLeod (incompetech.com), CC BY 4.0",
+  "factcheck": {
+    "mode": "ungrounded",
+    "verdict": "ok",
+    "reason": "",
+    "sources": [],
+    "applied": []
+  },
+  "news": {
+    "title": "전세사기 피해주택 직접 매수해도 공공임대 지원… 외국인은 최대 6년 거주",
+    "source": "아주경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZZHI1RVE2dHBGRS1DWTAtTjVvNUtiaHR4VVRDMndPZTFHLS1TVktEeTFsWEZiWE9DcUdHb3VJQ25rSkdNWmJjUXp5VjlUTUJOcmJCZkhDTDZCUQ?oc=5",
+    "capture": "output/reel2/news.png"
+  },
+  "length_variant": "mid"
+}
